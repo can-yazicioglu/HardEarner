@@ -176,4 +176,4 @@ See the [roadmap](docs/roadmap.md). Payment initiation and trading would require
 
 ## Author and current profile
 
-[Can Yazıcıoğlu](https://canyazicioglu.com) · [Current CV](https://canyazicioglu.com/Can_Yazicioglu_CV.pdf) · [Research](https://canyazicioglu.com/research.html) · [LinkedIn](https://www.linkedin.com/in/canyaziciogluln/) · [ORCID](https://orcid.org/0009-0002-5685-7479)
+[Can Yazıcıoğlu](https://canyazicioglu.com) · [Research](https://canyazicioglu.com/research.html) · [LinkedIn](https://www.linkedin.com/in/canyaziciogluln/) · [ORCID](https://orcid.org/0009-0002-5685-7479)
