@@ -172,3 +172,8 @@ See the [roadmap](docs/roadmap.md). Payment initiation and trading would require
 ---
 
 **Made by [Can Yazicioglu](https://canyazicioglu.com).** Publicly viewable source; proprietary software, all rights reserved. Third-party components retain their own licenses; see [LICENSE](LICENSE). Charting by [TradingView Lightweight Charts](https://github.com/tradingview/lightweight-charts).
+
+
+## Author and current profile
+
+[Can Yazıcıoğlu](https://canyazicioglu.com) · [Current CV](https://canyazicioglu.com/Can_Yazicioglu_CV.pdf) · [Research](https://canyazicioglu.com/research.html) · [LinkedIn](https://www.linkedin.com/in/canyaziciogluln/) · [ORCID](https://orcid.org/0009-0002-5685-7479)
