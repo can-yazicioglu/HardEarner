@@ -49,7 +49,7 @@ Neither tests nor CI deploy the website, sign packages, submit to Microsoft or m
 
 ## Test coverage
 
-Version 2.15 contains 206 desktop/core tests and 22 web tests. Coverage includes money validation, acquisition lots, transfer matching, fees, provider response parsing, Kraken retries, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
+The current source contains 232 desktop/core tests and 32 web tests. Coverage includes money validation, acquisition lots, transfer matching, fees, provider response parsing, Kraken retries and legacy asset names, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
 
 Research tests also cover funding percentages, open-interest side basis and history, ETF revisions, public-position changes, rate-limit isolation, liquidations, encrypted research settings and metric-alert cooldowns.
 

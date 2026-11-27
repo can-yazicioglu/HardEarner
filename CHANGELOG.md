@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- Match Kraken transfers for assets that Kraken lists under legacy names, such as XRP (XXRP), LTC (XLTC), XLM, XMR, ZEC and ETC. Deposit and withdrawal hashes now attach to these ledger movements, so cost and purchase date can follow a transfer from another connected account. Funding records saved before this change are matched as well.
+
 ## 2.16.0 — Research Lab and a calmer workspace
 
 - Add saved desktop/mobile dashboards, a 44-entry tool library, 38 optional widget definitions, seven starter templates, encrypted notebooks and a guided learning path. Catalogue entries include explicit setup states, not a claim that every integration is live.
