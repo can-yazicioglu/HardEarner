@@ -76,9 +76,11 @@ async function fetchFunding(c,{fetcher=fetch,now=Date.now()}={}){
  }catch(e){h.complete=false;h.issues=[e.message];}
  h.records=[...records.values()].sort((a,b)=>a.time-b.time);h.updatedAt=new Date(now).toISOString();return h;
 }
+// Records saved before legacy names were mapped can still hold XXRP or XLTC.
+const ledgerAsset=a=>{try{return assetSymbol(a,{})}catch{return a}};
 function withFunding(c,history){
  const h=structuredClone(history),records=c.funding?.records||[];
- if(c.kind==='kraken')h.movements=(h.movements||[]).map(m=>{const r=records.find(r=>r.refid===(m.refid||m.id.split(':')[1])&&r.asset===m.asset);return r?{...m,txid:r.txid,network:r.network,address:r.address,netQuantity:m.delta>0?m.delta:Math.max(0,-m.delta-(m.fee||0))}:m;});
+ if(c.kind==='kraken')h.movements=(h.movements||[]).map(m=>{const r=records.find(r=>r.refid===(m.refid||m.id.split(':')[1])&&ledgerAsset(r.asset)===m.asset);return r?{...m,txid:r.txid,network:r.network,address:r.address,netQuantity:m.delta>0?m.delta:Math.max(0,-m.delta-(m.fee||0))}:m;});
  else h.movements=records.map(r=>({...r}));
  h.accountingVersion=2;return h;
 }
