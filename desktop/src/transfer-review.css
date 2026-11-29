@@ -1,0 +1,15 @@
+/* Transfer review on Purchases. Theme colours come from the shared theme variables. */
+.transfer-review{margin-bottom:24px}
+.transfer-review .transfer-filters{flex-wrap:wrap;width:fit-content;max-width:calc(100% - 48px);margin:0 24px 16px}
+.transfer-review td{vertical-align:top;white-space:normal}
+.transfer-review td p{margin:7px 0 0;min-width:220px;max-width:430px;line-height:1.5}
+.transfer-status{display:inline-block;padding:3px 8px;border:1px solid currentColor;border-radius:999px;font-size:10px;font-weight:600;white-space:nowrap}
+.transfer-status.linked{color:var(--green)}.transfer-status.review{color:var(--yellow)}.transfer-status.external{color:var(--muted)}
+[data-theme=light] .transfer-status.linked{color:#11734c}
+/* Phones: each transfer becomes a stacked card instead of a sideways-scrolling table.
+   The column headings stay available to screen readers but take no space. */
+@media(max-width:700px){.transfer-review .transfer-filters{margin:0 16px 14px;max-width:calc(100% - 32px)}.transfer-review .transfer-filters button{min-width:0}
+.transfer-review thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.transfer-review :is(table,tbody,tr,td){display:block;width:100%}
+.transfer-review tbody tr{padding:14px 18px;border-bottom:1px solid var(--border)}.transfer-review tbody tr:last-child{border-bottom:0}
+.transfer-review td{padding:3px 0;border:0}.transfer-review td:first-child{font-size:11px}.transfer-review td p{min-width:0;max-width:none}}

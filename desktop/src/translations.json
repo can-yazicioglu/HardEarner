@@ -4378,7 +4378,11 @@
     "tr": "Satış"
   },
   "Excluded from totals": {
-    "tr": "Toplam dışında"
+    "tr": "Toplam dışında",
+    "es": "Fuera de los totales",
+    "ru": "Не входит в итоги",
+    "fr": "Exclu des totaux",
+    "de": "Nicht in Summen enthalten"
   },
   "Already in payment total": {
     "tr": "Ödeme tutarına dahil"
@@ -4393,7 +4397,11 @@
     "tr": "Henüz işlem alınmadı. Bağlantılar’daki Şimdi eşitle düğmesini kullan. İşlem geçmişinin boş olması, hesabının boş olduğu anlamına gelmez."
   },
   "Show 50 more": {
-    "tr": "50 işlem daha göster"
+    "tr": "50 işlem daha göster",
+    "es": "Mostrar 50 más",
+    "ru": "Показать ещё 50",
+    "fr": "Afficher 50 de plus",
+    "de": "50 weitere anzeigen"
   },
   "Assets shows remaining quantities and remaining cost after FIFO disposals. This timeline keeps original buys and sells. Crypto-to-crypto exchanges carry forward known fiat capital cost; this is not a tax calculation.": {
     "tr": "Varlıklar, ilk alınan önce satılır (FIFO) yöntemiyle kalan miktarı ve maliyeti gösterir. Bu geçmişte ilk alış ve satış tutarları korunur. Coin takaslarında bilinen itibari para maliyeti yeni varlığa taşınır; bu bir vergi hesabı değildir."
@@ -4631,7 +4639,11 @@
     "tr": "Alış / satış kayıtları"
   },
   "Date / time": {
-    "tr": "Tarih / saat"
+    "tr": "Tarih / saat",
+    "es": "Fecha / hora",
+    "ru": "Дата / время",
+    "fr": "Date / heure",
+    "de": "Datum / Uhrzeit"
   },
   "Transaction": {
     "tr": "İşlem"
@@ -5314,16 +5326,28 @@
     "tr": "Kontrol edilen işlem çiftleri"
   },
   "Deposit": {
-    "tr": "Yatırma"
+    "tr": "Yatırma",
+    "es": "Depósito",
+    "ru": "Пополнение",
+    "fr": "Dépôt",
+    "de": "Einzahlung"
   },
   "Withdrawal": {
-    "tr": "Çekme"
+    "tr": "Çekme",
+    "es": "Retiro",
+    "ru": "Вывод",
+    "fr": "Retrait",
+    "de": "Auszahlung"
   },
   "Reward": {
     "tr": "Ödül"
   },
   "Transfer": {
-    "tr": "Transfer"
+    "tr": "Transfer",
+    "es": "Transferencia",
+    "ru": "Перевод",
+    "fr": "Transfert",
+    "de": "Transfer"
   },
   "Received by transfer or reward; original purchase cost is unknown.": {
     "tr": "Transfer veya ödül yoluyla geldi; ilk alış maliyeti bilinmiyor."
@@ -5371,10 +5395,18 @@
     "tr": "Ücretler"
   },
   "Matched by transaction hash": {
-    "tr": "İşlem kimliğiyle eşleştirildi"
+    "tr": "İşlem kimliğiyle eşleştirildi",
+    "es": "Vinculado por hash de transacción",
+    "ru": "Связано по хешу транзакции",
+    "fr": "Rapproché par hash de transaction",
+    "de": "Über Transaktions-Hash verknüpft"
   },
   "Network fee": {
-    "tr": "Ağ ücreti"
+    "tr": "Ağ ücreti",
+    "es": "Comisión de red",
+    "ru": "Сетевая комиссия",
+    "fr": "Frais de réseau",
+    "de": "Netzwerkgebühr"
   },
   "Estimated historical market value": {
     "tr": "Tahmini geçmiş piyasa değeri"
@@ -5479,7 +5511,11 @@
     "tr": "Cüzdan adı"
   },
   "Network": {
-    "tr": "Ağ"
+    "tr": "Ağ",
+    "es": "Red",
+    "ru": "Сеть",
+    "fr": "Réseau",
+    "de": "Netzwerk"
   },
   "Public receive address": {
     "tr": "Genel alım adresi"
@@ -6270,5 +6306,257 @@
   },
   "The private website now offers Forgot your password with an email code. It starts an empty web vault and keeps an encrypted archive requiring the old password. The installed Windows app has a separate local password and Windows-encrypted data; web reset does not change it. Never delete your portfolio or connection files to remove a password.": {
     "tr": "Özel sitede e-posta koduyla Şifremi unuttum seçeneği bulunur. Boş web kasası açılır, eski şifreyi gerektiren şifreli arşiv korunur. Kurulu Windows uygulamasının yerel şifresi ve Windows ile şifreli verileri ayrıdır; web sıfırlaması bunları değiştirmez. Şifreyi kaldırmak için portföy veya bağlantı dosyalarını silme."
+  },
+  "Transfer review": {
+    "tr": "Transfer incelemesi",
+    "es": "Revisión de transferencias",
+    "ru": "Проверка переводов",
+    "fr": "Vérification des transferts",
+    "de": "Transferprüfung"
+  },
+  "Deposits and withdrawals in your connected accounts. Each record shows whether it was linked to the same transfer in another of your accounts, and if not, why. A linked transfer carries its cost history with it.": {
+    "tr": "Bağlı hesaplarındaki yatırma ve çekme işlemleri. Her kayıt, başka bir hesabındaki aynı transferle eşleştirilip eşleştirilmediğini, eşleştirilmediyse nedenini gösterir. Eşleşen bir transfer maliyet geçmişini de beraberinde taşır.",
+    "es": "Depósitos y retiros de tus cuentas conectadas. Cada registro indica si se vinculó con la misma transferencia en otra de tus cuentas y, si no, por qué. Una transferencia vinculada lleva consigo su historial de coste.",
+    "ru": "Пополнения и выводы на ваших подключённых счетах. Для каждой записи видно, связана ли она с тем же переводом на другом вашем счёте, а если нет, то почему. Связанный перевод переносит с собой историю стоимости.",
+    "fr": "Dépôts et retraits de vos comptes connectés. Chaque enregistrement indique s’il a été rapproché du même transfert dans un autre de vos comptes et, sinon, pourquoi. Un transfert rapproché emporte avec lui son historique de coût.",
+    "de": "Ein- und Auszahlungen deiner verbundenen Konten. Jeder Eintrag zeigt, ob er mit demselben Transfer in einem anderen deiner Konten verknüpft wurde, und falls nicht, warum. Ein verknüpfter Transfer nimmt seine Kostenhistorie mit."
+  },
+  "Show transfers": {
+    "tr": "Gösterilecek transferler",
+    "es": "Mostrar transferencias",
+    "ru": "Показать переводы",
+    "fr": "Afficher les transferts",
+    "de": "Transfers anzeigen"
+  },
+  "All records": {
+    "tr": "Tüm kayıtlar",
+    "es": "Todos los registros",
+    "ru": "Все записи",
+    "fr": "Tous les enregistrements",
+    "de": "Alle Einträge"
+  },
+  "Needs review": {
+    "tr": "İnceleme gerekli",
+    "es": "Requiere revisión",
+    "ru": "Нужна проверка",
+    "fr": "À vérifier",
+    "de": "Zu prüfen"
+  },
+  "Not linked": {
+    "tr": "Eşleşmedi",
+    "es": "Sin vincular",
+    "ru": "Не связано",
+    "fr": "Non rapproché",
+    "de": "Nicht verknüpft"
+  },
+  "Linked": {
+    "tr": "Eşleşti",
+    "es": "Vinculado",
+    "ru": "Связано",
+    "fr": "Rapproché",
+    "de": "Verknüpft"
+  },
+  "Account": {
+    "tr": "Hesap",
+    "es": "Cuenta",
+    "ru": "Счёт",
+    "fr": "Compte",
+    "de": "Konto"
+  },
+  "Result": {
+    "tr": "Sonuç",
+    "es": "Resultado",
+    "ru": "Результат",
+    "fr": "Résultat",
+    "de": "Ergebnis"
+  },
+  "After fee": {
+    "tr": "Ücret sonrası",
+    "es": "Tras la comisión",
+    "ru": "После комиссии",
+    "fr": "Après frais",
+    "de": "Nach Gebühr"
+  },
+  "The provider did not report a transaction hash, so this record cannot be linked safely.": {
+    "tr": "Sağlayıcı bir işlem kimliği bildirmedi. Bu yüzden bu kayıt güvenle eşleştirilemez.",
+    "es": "El proveedor no informó el hash de la transacción, así que este registro no se puede vincular con seguridad.",
+    "ru": "Провайдер не сообщил хеш транзакции, поэтому эту запись нельзя надёжно связать.",
+    "fr": "Le fournisseur n’a pas indiqué de hash de transaction, donc cet enregistrement ne peut pas être rapproché de façon sûre.",
+    "de": "Der Anbieter hat keinen Transaktions-Hash gemeldet, daher lässt sich dieser Eintrag nicht sicher verknüpfen."
+  },
+  "The record with the same transaction hash is for a different asset.": {
+    "tr": "Aynı işlem kimliğine sahip kayıt farklı bir varlığa ait.",
+    "es": "El registro con el mismo hash de transacción corresponde a otro activo.",
+    "ru": "Запись с тем же хешем транзакции относится к другому активу.",
+    "fr": "L’enregistrement ayant le même hash de transaction concerne un autre actif.",
+    "de": "Der Eintrag mit demselben Transaktions-Hash betrifft einen anderen Vermögenswert."
+  },
+  "The two records report different networks.": {
+    "tr": "İki kayıt farklı ağlar bildiriyor.",
+    "es": "Los dos registros indican redes distintas.",
+    "ru": "В двух записях указаны разные сети.",
+    "fr": "Les deux enregistrements indiquent des réseaux différents.",
+    "de": "Die beiden Einträge nennen unterschiedliche Netzwerke."
+  },
+  "The two records are more than seven days apart.": {
+    "tr": "İki kayıt arasında yedi günden fazla süre var.",
+    "es": "Entre los dos registros hay más de siete días.",
+    "ru": "Между двумя записями больше семи дней.",
+    "fr": "Plus de sept jours séparent les deux enregistrements.",
+    "de": "Zwischen den beiden Einträgen liegen mehr als sieben Tage."
+  },
+  "One of the two records has no valid date, so they cannot be compared.": {
+    "tr": "İki kayıttan birinin geçerli bir tarihi yok. Bu yüzden karşılaştırılamıyorlar.",
+    "es": "Uno de los dos registros no tiene una fecha válida, así que no se pueden comparar.",
+    "ru": "У одной из двух записей нет корректной даты, поэтому их нельзя сравнить.",
+    "fr": "L’un des deux enregistrements n’a pas de date valide, ils ne peuvent donc pas être comparés.",
+    "de": "Einer der beiden Einträge hat kein gültiges Datum, daher lassen sie sich nicht vergleichen."
+  },
+  "The amounts differ after the network fee.": {
+    "tr": "Ağ ücreti düşüldükten sonra miktarlar tutmuyor.",
+    "es": "Los importes no coinciden tras descontar la comisión de red.",
+    "ru": "Суммы не совпадают с учётом сетевой комиссии.",
+    "fr": "Les montants ne correspondent pas après déduction des frais de réseau.",
+    "de": "Die Beträge weichen nach Abzug der Netzwerkgebühr voneinander ab."
+  },
+  "Several withdrawals with this transaction hash fit this deposit, so it was not linked automatically.": {
+    "tr": "Bu işlem kimliğine sahip birden fazla çekme bu yatırmaya uyuyor. Bu yüzden bu yatırma otomatik olarak eşleştirilmedi.",
+    "es": "Varios retiros con este hash de transacción encajan con este depósito, así que no se vinculó automáticamente.",
+    "ru": "Этому пополнению подходят несколько выводов с этим хешем транзакции, поэтому оно не связано автоматически.",
+    "fr": "Plusieurs retraits avec ce hash de transaction correspondent à ce dépôt, il n’a donc pas été rapproché automatiquement.",
+    "de": "Mehrere Auszahlungen mit diesem Transaktions-Hash passen zu dieser Einzahlung, daher wurde sie nicht automatisch verknüpft."
+  },
+  "Several deposits with this transaction hash fit this withdrawal, so it was not linked automatically.": {
+    "tr": "Bu işlem kimliğine sahip birden fazla yatırma bu çekmeye uyuyor. Bu yüzden bu çekme otomatik olarak eşleştirilmedi.",
+    "es": "Varios depósitos con este hash de transacción encajan con este retiro, así que no se vinculó automáticamente.",
+    "ru": "Этому выводу подходят несколько пополнений с этим хешем транзакции, поэтому он не связан автоматически.",
+    "fr": "Plusieurs dépôts avec ce hash de transaction correspondent à ce retrait, il n’a donc pas été rapproché automatiquement.",
+    "de": "Mehrere Einzahlungen mit diesem Transaktions-Hash passen zu dieser Auszahlung, daher wurde sie nicht automatisch verknüpft."
+  },
+  "The withdrawal that fits this deposit also fits another deposit, so neither deposit was linked automatically.": {
+    "tr": "Bu yatırmaya uyan çekme başka bir yatırmaya da uyuyor. Bu yüzden iki yatırma da otomatik olarak eşleştirilmedi.",
+    "es": "El retiro que encaja con este depósito también encaja con otro depósito, así que ninguno de los dos depósitos se vinculó automáticamente.",
+    "ru": "Вывод, подходящий к этому пополнению, подходит и к другому пополнению, поэтому ни одно из них не связано автоматически.",
+    "fr": "Le retrait qui correspond à ce dépôt correspond aussi à un autre dépôt, aucun des deux dépôts n’a donc été rapproché automatiquement.",
+    "de": "Die Auszahlung, die zu dieser Einzahlung passt, passt auch zu einer anderen Einzahlung, daher wurde keine der beiden Einzahlungen automatisch verknüpft."
+  },
+  "The deposit that fits this withdrawal also fits another withdrawal, so neither withdrawal was linked automatically.": {
+    "tr": "Bu çekmeye uyan yatırma başka bir çekmeye de uyuyor. Bu yüzden iki çekme de otomatik olarak eşleştirilmedi.",
+    "es": "El depósito que encaja con este retiro también encaja con otro retiro, así que ninguno de los dos retiros se vinculó automáticamente.",
+    "ru": "Пополнение, подходящее к этому выводу, подходит и к другому выводу, поэтому ни один из них не связан автоматически.",
+    "fr": "Le dépôt qui correspond à ce retrait correspond aussi à un autre retrait, aucun des deux retraits n’a donc été rapproché automatiquement.",
+    "de": "Die Einzahlung, die zu dieser Auszahlung passt, passt auch zu einer anderen Auszahlung, daher wurde keine der beiden Auszahlungen automatisch verknüpft."
+  },
+  "These records match, but the amount is too small to carry a cost, so they are counted separately.": {
+    "tr": "Bu kayıtlar eşleşiyor ama miktar bir maliyet taşıyamayacak kadar küçük. Bu yüzden ayrı ayrı sayılıyorlar.",
+    "es": "Estos registros coinciden, pero el importe es demasiado pequeño para llevar un coste, así que se contabilizan por separado.",
+    "ru": "Эти записи совпадают, но сумма слишком мала, чтобы переносить стоимость, поэтому они учитываются отдельно.",
+    "fr": "Ces enregistrements correspondent, mais le montant est trop faible pour porter un coût, ils sont donc comptabilisés séparément.",
+    "de": "Diese Einträge passen zusammen, aber der Betrag ist zu klein, um Kosten zu tragen, daher werden sie getrennt gezählt."
+  },
+  "No withdrawal with this transaction hash was found in your other connected accounts.": {
+    "tr": "Diğer bağlı hesaplarında bu işlem kimliğine sahip bir çekme bulunamadı.",
+    "es": "No se encontró ningún retiro con este hash de transacción en tus otras cuentas conectadas.",
+    "ru": "На других ваших подключённых счетах нет вывода с этим хешем транзакции.",
+    "fr": "Aucun retrait avec ce hash de transaction n’a été trouvé dans vos autres comptes connectés.",
+    "de": "In deinen anderen verbundenen Konten wurde keine Auszahlung mit diesem Transaktions-Hash gefunden."
+  },
+  "No deposit with this transaction hash was found in your other connected accounts.": {
+    "tr": "Diğer bağlı hesaplarında bu işlem kimliğine sahip bir yatırma bulunamadı.",
+    "es": "No se encontró ningún depósito con este hash de transacción en tus otras cuentas conectadas.",
+    "ru": "На других ваших подключённых счетах нет пополнения с этим хешем транзакции.",
+    "fr": "Aucun dépôt avec ce hash de transaction n’a été trouvé dans vos autres comptes connectés.",
+    "de": "In deinen anderen verbundenen Konten wurde keine Einzahlung mit diesem Transaktions-Hash gefunden."
+  },
+  "Original cost and purchase date move with this transfer.": {
+    "tr": "İlk maliyet ve alış tarihi bu transferle birlikte taşınır.",
+    "es": "El coste original y la fecha de compra se trasladan con esta transferencia.",
+    "ru": "Исходная стоимость и дата покупки переходят вместе с этим переводом.",
+    "fr": "Le coût d’origine et la date d’achat suivent ce transfert.",
+    "de": "Ursprüngliche Kosten und Kaufdatum werden mit diesem Transfer übertragen."
+  },
+  "Original cost and purchase date move with part of this amount. For the rest, the sending account has no purchase with a fully known cost.": {
+    "tr": "İlk maliyet ve alış tarihi bu miktarın yalnızca bir kısmıyla birlikte taşınır. Geri kalanı için gönderen hesapta maliyeti tam olarak bilinen bir alış yok.",
+    "es": "El coste original y la fecha de compra se trasladan solo con una parte de este importe. Para el resto, la cuenta de origen no tiene ninguna compra con un coste totalmente conocido.",
+    "ru": "Исходная стоимость и дата покупки переходят только с частью этой суммы. Для остального на счёте-отправителе нет покупки с полностью известной стоимостью.",
+    "fr": "Le coût d’origine et la date d’achat ne suivent qu’une partie de ce montant. Pour le reste, le compte d’origine n’a aucun achat dont le coût est entièrement connu.",
+    "de": "Ursprüngliche Kosten und Kaufdatum werden nur für einen Teil dieses Betrags übertragen. Für den Rest hat das sendende Konto keinen Kauf mit vollständig bekannten Kosten."
+  },
+  "This amount moves without a verified original cost, because the sending account has no purchase of it with a fully known cost.": {
+    "tr": "Bu miktar doğrulanmış bir ilk maliyet olmadan taşınır, çünkü gönderen hesapta bu miktar için maliyeti tam olarak bilinen bir alış yok.",
+    "es": "Este importe se traslada sin un coste original verificado, porque la cuenta de origen no tiene ninguna compra de este importe con un coste totalmente conocido.",
+    "ru": "Эта сумма переходит без подтверждённой исходной стоимости, потому что на счёте-отправителе нет её покупки с полностью известной стоимостью.",
+    "fr": "Ce montant est transféré sans coût d’origine vérifié, car le compte d’origine n’a aucun achat de ce montant dont le coût est entièrement connu.",
+    "de": "Dieser Betrag wird ohne bestätigte ursprüngliche Kosten übertragen, weil das sendende Konto keinen Kauf dieses Betrags mit vollständig bekannten Kosten hat."
+  },
+  "Counts as money leaving your connected accounts.": {
+    "tr": "Bağlı hesaplarından çıkan para olarak sayılır.",
+    "es": "Se contabiliza como dinero que sale de tus cuentas conectadas.",
+    "ru": "Учитывается как деньги, покинувшие ваши подключённые счета.",
+    "fr": "Comptabilisé comme argent sortant de vos comptes connectés.",
+    "de": "Zählt als Geld, das deine verbundenen Konten verlässt."
+  },
+  "Counts as new money at face value.": {
+    "tr": "Nominal değeriyle yeni para olarak sayılır.",
+    "es": "Se contabiliza como dinero nuevo por su valor nominal.",
+    "ru": "Учитывается как новые деньги по номинальной стоимости.",
+    "fr": "Comptabilisé comme argent nouveau à sa valeur nominale.",
+    "de": "Zählt als neues Geld zum Nennwert."
+  },
+  "Counts as new money. No historical price was found, so its cost is unknown.": {
+    "tr": "Yeni para olarak sayılır. Geçmiş fiyat bulunamadığı için maliyeti bilinmiyor.",
+    "es": "Se contabiliza como dinero nuevo. No se encontró un precio histórico, así que su coste es desconocido.",
+    "ru": "Учитывается как новые деньги. Историческая цена не найдена, поэтому стоимость неизвестна.",
+    "fr": "Comptabilisé comme argent nouveau. Aucun prix historique n’a été trouvé, son coût est donc inconnu.",
+    "de": "Zählt als neues Geld. Es wurde kein historischer Preis gefunden, daher sind die Kosten unbekannt."
+  },
+  "Holdings uses the purchase details you entered for this asset in this account.": {
+    "tr": "Varlıklar sayfası bu hesaptaki bu varlık için girdiğin alış bilgilerini kullanır.",
+    "es": "La página Patrimonio usa los datos de compra que introdujiste para este activo en esta cuenta.",
+    "ru": "На странице «Активы» используются данные о покупке, которые вы ввели для этого актива на этом счёте.",
+    "fr": "La page Patrimoine utilise les détails d’achat que vous avez saisis pour cet actif dans ce compte.",
+    "de": "Die Seite Vermögen verwendet die Kaufdaten, die du für diesen Vermögenswert in diesem Konto eingegeben hast."
+  },
+  "Holdings shows no cost for this asset in this account yet, and its note there explains why.": {
+    "tr": "Varlıklar sayfası bu hesaptaki bu varlık için henüz maliyet göstermiyor. Nedeni oradaki notta yazıyor.",
+    "es": "La página Patrimonio todavía no muestra un coste para este activo en esta cuenta, y su nota allí explica por qué.",
+    "ru": "На странице «Активы» для этого актива на этом счёте пока нет стоимости, а примечание там объясняет почему.",
+    "fr": "La page Patrimoine n’affiche pas encore de coût pour cet actif dans ce compte, et sa note y explique pourquoi.",
+    "de": "Die Seite Vermögen zeigt für diesen Vermögenswert in diesem Konto noch keine Kosten, und ihr Hinweis dort erklärt, warum."
+  },
+  "Holdings costs this asset from this account’s own records, because the history across your connected accounts does not match its balance.": {
+    "tr": "Varlıklar sayfası bu varlığın maliyetini bu hesabın kendi kayıtlarından hesaplar, çünkü bağlı hesaplarındaki geçmiş bakiyesiyle uyuşmuyor.",
+    "es": "La página Patrimonio calcula el coste de este activo con los registros propios de esta cuenta, porque el historial de tus cuentas conectadas no coincide con su saldo.",
+    "ru": "На странице «Активы» стоимость этого актива считается по собственным записям этого счёта, потому что история ваших подключённых счетов не совпадает с его остатком.",
+    "fr": "La page Patrimoine calcule le coût de cet actif à partir des propres enregistrements de ce compte, car l’historique de vos comptes connectés ne correspond pas à son solde.",
+    "de": "Die Seite Vermögen berechnet die Kosten dieses Vermögenswerts aus den eigenen Einträgen dieses Kontos, weil der Verlauf deiner verbundenen Konten nicht zu seinem Bestand passt."
+  },
+  "Counts as new money.": {
+    "tr": "Yeni para olarak sayılır.",
+    "es": "Se contabiliza como dinero nuevo.",
+    "ru": "Учитывается как новые деньги.",
+    "fr": "Comptabilisé comme argent nouveau.",
+    "de": "Zählt als neues Geld."
+  },
+  "Estimated entry value": {
+    "tr": "Tahmini giriş değeri",
+    "es": "Valor de entrada estimado",
+    "ru": "Оценочная стоимость при поступлении",
+    "fr": "Valeur d’entrée estimée",
+    "de": "Geschätzter Einstiegswert"
+  },
+  "No records match this filter.": {
+    "tr": "Bu filtreye uyan kayıt yok.",
+    "es": "Ningún registro coincide con este filtro.",
+    "ru": "Нет записей, подходящих под этот фильтр.",
+    "fr": "Aucun enregistrement ne correspond à ce filtre.",
+    "de": "Keine Einträge passen zu diesem Filter."
+  },
+  "HardEarner links a transfer only when the transaction hash, asset and amount after the fee match within seven days and the networks do not conflict. The same amount alone is never enough. Holdings shows the resulting cost of each balance. If a transfer came from an account that is not connected, connect that account or add the asset’s purchase details.": {
+    "tr": "HardEarner bir transferi yalnızca işlem kimliği, varlık ve ücret sonrası miktar yedi gün içinde uyuştuğunda ve ağlar çelişmediğinde eşleştirir. Aynı miktar tek başına hiçbir zaman yeterli değildir. Her bakiyenin sonuçtaki maliyeti Varlıklar sayfasında görünür. Transfer bağlı olmayan bir hesaptan geldiyse o hesabı bağla veya varlığın alış bilgilerini ekle.",
+    "es": "HardEarner solo vincula una transferencia cuando el hash de la transacción, el activo y el importe tras la comisión coinciden en un plazo de siete días y las redes no se contradicen. Un mismo importe nunca basta por sí solo. La página Patrimonio muestra el coste resultante de cada saldo. Si una transferencia llegó desde una cuenta no conectada, conecta esa cuenta o añade los datos de compra del activo.",
+    "ru": "HardEarner связывает перевод, только если хеш транзакции, актив и сумма после комиссии совпадают в пределах семи дней, а сети не противоречат друг другу. Одинаковой суммы никогда не достаточно. Итоговая стоимость каждого остатка видна на странице «Активы». Если перевод пришёл со счёта, который не подключён, подключите этот счёт или добавьте данные о покупке актива.",
+    "fr": "HardEarner ne rapproche un transfert que si le hash de transaction, l’actif et le montant après frais correspondent dans un délai de sept jours et que les réseaux ne se contredisent pas. Un montant identique ne suffit jamais. La page Patrimoine affiche le coût qui en résulte pour chaque solde. Si un transfert provient d’un compte non connecté, connectez ce compte ou ajoutez les détails d’achat de l’actif.",
+    "de": "HardEarner verknüpft einen Transfer nur, wenn Transaktions-Hash, Vermögenswert und Betrag nach Gebühr innerhalb von sieben Tagen übereinstimmen und sich die Netzwerke nicht widersprechen. Derselbe Betrag allein reicht nie. Die Seite Vermögen zeigt die sich daraus ergebenden Kosten jedes Bestands. Kam ein Transfer von einem nicht verbundenen Konto, verbinde dieses Konto oder ergänze die Kaufdaten des Vermögenswerts."
   }
 }
