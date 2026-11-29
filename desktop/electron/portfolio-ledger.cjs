@@ -10,10 +10,28 @@ const scales=(parts,f)=>parts?.map(p=>({...p,amount:p.amount*f}));
 function usdPrice(c,asset,time){if(asset==='USD')return 1;const h=c.history||{};if(FIAT.has(asset))return h.fx?.[asset+':'+day(time)]?.rates?.USD??null;return h.usdPrices?.[asset+':'+Math.floor(time/60000)]?.price??null;}
 function valueUSD(c,asset,q,time){const p=usdPrice(c,asset,time);return Number.isFinite(p)&&p>0?q*p:null;}
 function sharedFx(connections){return Object.assign({},...connections.map(c=>c.history?.fx||{}));}
+const TRANSFER_WINDOW=7*86400000;
+// Movements that can carry capital between connected accounts.
+function transferRows(connections){return connections.filter(c=>!c.sandbox).flatMap(c=>(c.history?.movements||[]).filter(m=>['Deposit','Withdrawal','Transfer'].includes(m.source)&&m.delta!==0).map(m=>({...m,cid:c.id,label:c.label,key:c.id+':'+m.id})));}
+// Quantity a withdrawal should deliver after its fee.
+const sentQuantity=o=>o.netQuantity??(-o.delta-(o.fee||0));
+// The first rule that keeps a withdrawal and a deposit apart, or null when they can be linked.
+// Transfer review explains unlinked records with the same rules, so keep them in one place.
+function transferMismatch(o,to){
+ if(o.cid===to.cid)return 'account';
+ if(o.asset!==to.asset)return 'asset';
+ if(network(o.network)&&network(to.network)&&network(o.network)!==network(to.network))return 'network';
+ if(!(Math.abs(o.time-to.time)<=TRANSFER_WINDOW))return 'time';
+ if(!(Math.abs(sentQuantity(o)-to.delta)<=tolerance(to.delta)))return 'quantity';
+ if(!hash(o.txid)||hash(o.txid)!==hash(to.txid))return 'hash';
+ return null;
+}
+// Records grouped by transaction hash, in their original order. Records without a hash are left out.
+function byHash(rows){const map=new Map();for(const m of rows){const h=hash(m.txid);if(!h)continue;if(!map.has(h))map.set(h,[]);map.get(h).push(m);}return map;}
 function matchTransfers(connections){
- const rows=connections.filter(c=>!c.sandbox).flatMap(c=>(c.history?.movements||[]).filter(m=>['Deposit','Withdrawal','Transfer'].includes(m.source)&&m.delta!==0).map(m=>({...m,cid:c.id,label:c.label,key:c.id+':'+m.id})));
- const ins=rows.filter(m=>m.delta>0),outs=rows.filter(m=>m.delta<0),candidates=new Map();
- for(const to of ins){const from=outs.filter(o=>o.cid!==to.cid&&o.asset===to.asset&&(!network(o.network)||!network(to.network)||network(o.network)===network(to.network))&&Math.abs(o.time-to.time)<=7*86400000&&Math.abs((o.netQuantity??(-o.delta-(o.fee||0)))-to.delta)<=tolerance(to.delta)&&hash(o.txid)&&hash(o.txid)===hash(to.txid));if(from.length===1)candidates.set(to.key,{from:from[0],to,method:'transaction hash'});}
+ const rows=transferRows(connections),ins=rows.filter(m=>m.delta>0),outs=byHash(rows.filter(m=>m.delta<0)),candidates=new Map();
+ // A link needs the same hash, so each deposit is only compared with withdrawals that share it.
+ for(const to of ins){const from=(outs.get(hash(to.txid))||[]).filter(o=>!transferMismatch(o,to));if(from.length===1)candidates.set(to.key,{from:from[0],to,method:'transaction hash'});}
  // Never link by amount alone: repeated amounts and unrelated deposits are common.
  const counts=new Map();for(const v of candidates.values())counts.set(v.from.key,(counts.get(v.from.key)||0)+1);
  return new Map([...candidates].filter(([,v])=>counts.get(v.from.key)===1));
@@ -90,4 +108,4 @@ function project(connections){
  }
  return{allocations,fx,eventDetails,transfers:[...links.values()].map(l=>({from:l.from.cid,to:l.to.cid,asset:l.to.asset,quantity:l.to.delta,time:l.to.time,method:l.method}))};
 }
-module.exports={project,matchTransfers,usdPrice,valueUSD,sharedFx,network};
+module.exports={project,matchTransfers,transferRows,transferMismatch,sentQuantity,hash,byHash,FIAT,usdPrice,valueUSD,sharedFx,network};

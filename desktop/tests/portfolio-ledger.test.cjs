@@ -1,5 +1,5 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
-const {project,matchTransfers}=require('../electron/portfolio-ledger.cjs');
+const {project,matchTransfers,network}=require('../electron/portfolio-ledger.cjs');
 const {linkedHoldings}=require('../electron/connections-view.cjs');
 const {normalize,withFunding,fetchFunding}=require('../electron/funding-history.cjs');
 const {historicalUSD,enrich,key}=require('../electron/history-values.cjs');
@@ -63,4 +63,25 @@ test('Historical prices use the exact minute, reject missing candles and never p
  const p=await historicalUSD('USDT',T,{fetcher:async()=>({ok:true,json:async()=>[[T/1000,0,0,0,.98]]})});near(p.price,.98);assert.equal(p.estimated,true);
  await assert.rejects(()=>historicalUSD('USDT',T,{fetcher:async()=>({ok:true,json:async()=>[[T/1000-60,0,0,0,1]]})}),/No historical/);
  const a=c('a',[],[],[movement('d','SOL',1,0)]);let count=0;await enrich(a,{now:T,fetcher:async()=>{count++;throw Error('no price')},costRates:async()=>({rates:{USD:1,TRY:40,GBP:.8}})});await enrich(a,{now:T+10,fetcher:async()=>{count++;throw Error('no price')}});assert.equal(count,1);
+});
+test('Hash lookup finds the same transfer links as comparing every deposit with every withdrawal',()=>{
+ // The rule as it was written before the lookup, kept here as the reference: every withdrawal is checked against every deposit.
+ const tolerance=q=>Math.max(1e-10,Math.abs(q)*1e-8),hash=h=>typeof h==='string'?h.replace(/^0x/i,'').toLowerCase():'';
+ const reference=connections=>{
+  const rows=connections.filter(c=>!c.sandbox).flatMap(c=>(c.history?.movements||[]).filter(m=>['Deposit','Withdrawal','Transfer'].includes(m.source)&&m.delta!==0).map(m=>({...m,cid:c.id,label:c.label,key:c.id+':'+m.id})));
+  const ins=rows.filter(m=>m.delta>0),outs=rows.filter(m=>m.delta<0),candidates=new Map();
+  for(const to of ins){const from=outs.filter(o=>o.cid!==to.cid&&o.asset===to.asset&&(!network(o.network)||!network(to.network)||network(o.network)===network(to.network))&&Math.abs(o.time-to.time)<=7*86400000&&Math.abs((o.netQuantity??(-o.delta-(o.fee||0)))-to.delta)<=tolerance(to.delta)&&hash(o.txid)&&hash(o.txid)===hash(to.txid));if(from.length===1)candidates.set(to.key,from[0].key);}
+  const counts=new Map();for(const f of candidates.values())counts.set(f,(counts.get(f)||0)+1);return [...candidates].filter(([,f])=>counts.get(f)===1);};
+ let seed=5;const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;},pick=a=>a[Math.floor(rand()*a.length)];let links=0,missed=0;
+ for(let n=0;n<6000;n++){
+  const connections=['a','b','d'].map(id=>({id,label:id,sandbox:rand()<.05,history:{movements:[]}}));let i=0;
+  // Transfer pairs with occasional near misses, repeated hashes, repeated ids and records without a hash.
+  for(let p=0;p<1+Math.floor(rand()*4);p++){const q=pick([1,.5,499,1e-11]),fee=pick([0,.5]),tx=pick(['h1','h2','h3','h4','h5']),day=p*60*24,from=pick(connections),to=rand()<.85?pick(connections.filter(x=>x!==from)):from;
+   from.history.movements.push({id:rand()<.1?'same':'w'+i++,asset:'USDT',delta:-(q+fee),fee,time:at(day),source:pick(['Withdrawal','Transfer']),txid:pick(['0x'+tx.toUpperCase(),tx,tx,tx,'',undefined,42]),network:pick(['ERC20','TRC20',undefined])});
+   to.history.movements.push({id:rand()<.1?'same':'d'+i++,asset:pick(['USDT','USDT','USDT','USDC']),delta:pick([q,q,q,q+fee]),time:at(day+pick([5,5,5,60*24*8,NaN])),source:pick(['Deposit','Transfer','Transfer','Reward']),txid:pick([tx,tx,'0x'+tx,undefined]),network:pick(['Ethereum','tron',undefined])});
+  }
+  const expected=reference(connections),actual=[...matchTransfers(connections)].map(([k,l])=>[k,l.from.key]);
+  assert.deepEqual(actual,expected);links+=actual.length;missed+=connections.reduce((s,x)=>s+x.history.movements.filter(m=>m.delta>0).length,0)-actual.length;
+ }
+ assert(links>800&&missed>5000,`${links} links and ${missed} unlinked deposits`);
 });
