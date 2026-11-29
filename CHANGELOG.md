@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add Transfer review to Purchases. It lists the deposits and withdrawals in connected accounts and shows whether each one was linked to the same transfer in another connected account. When a record was not linked, it names the rule that stopped the link: no hash, no record with that hash in the other connected accounts, a different asset or network, a missing date or more than seven days between the records, amounts that differ after the fee, several records sharing one hash, or an amount too small to carry a cost. Each row also says what the cost calculation did with the record: whether a verified original cost moved with all, part or none of a linked amount, or why a deposit counts as new money. A deposit also notes when Holdings shows that asset with other figures, such as purchase details entered by hand. The review uses the same matching rule and results as the cost calculation and never links records itself.
+- Match transfers by looking up each deposit's transaction hash instead of comparing it with every withdrawal. The links are the same. In a local benchmark with 4,000 transfers between two accounts, matching took under 20 ms instead of over 7 seconds, and the whole cost calculation under 60 ms instead of over 7 seconds. That calculation runs whenever Holdings or the review refreshes.
+- Translate the labels that the review shares with other views (Deposit, Withdrawal, Transfer, Network, Network fee, Date / time, Excluded from totals, Matched by transaction hash and Show 50 more) into Spanish, Russian, French and German as well.
 - Match Kraken transfers for assets that Kraken lists under legacy names, such as XRP (XXRP), LTC (XLTC), XLM, XMR, ZEC and ETC. Deposit and withdrawal hashes now attach to these ledger movements, so cost and purchase date can follow a transfer from another connected account. Funding records saved before this change are matched as well.
 
 ## 2.16.0 — Research Lab and a calmer workspace

@@ -26,7 +26,7 @@ This repository contains the Windows application and private website together. T
 | Workspace | What it does |
 | --- | --- |
 | **Holdings** | Combines physical assets, manual purchases and included connected accounts; values the portfolio in TRY, USD, GBP and EUR. |
-| **Purchase history** | Shows dated lots, known costs, purchase and conversion evidence, fees and sale estimates. Supported transfers preserve cost provenance when matching evidence exists. Missing history stays explicitly incomplete. |
+| **Purchase history** | Shows dated lots, known costs, purchase and conversion evidence, fees and sale estimates. Supported transfers preserve cost provenance when matching evidence exists, and Transfer review explains why a deposit or withdrawal was not linked. Missing history stays explicitly incomplete. |
 | **Performance** | Daily portfolio and asset logs, fee and tax records, and favourites that include held assets. Tracking starts from available evidence; it does not invent a complete historical portfolio. |
 | **HardEarner Research** | A dedicated window with a market overview, rankings, dominance, TVL, heatmap, news and screeners. Personal charts retain streamed crypto candles, four metals, exact trade popups, drawings, notes and alerts. |
 | **Market intelligence** | Optional funding, open-interest, observed-liquidation, whale, BTC/ETH ETF flow and on-chain panels. Source coverage, history limits and missing access stay explicit. Personal provider keys use the encrypted vault; metric alerts have duplicate prevention and cooldowns. |
@@ -146,8 +146,8 @@ node desktop/node_modules/playwright/cli.js install chromium webkit
 npm run test:web-ui
 ```
 
-- **259 unit/integration tests** across the shared desktop core and web services.
-- **Fourteen web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings and streamed chart updates.
+- **283 unit/integration tests** across the shared desktop core and web services.
+- **Sixteen web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates and transfer review.
 - Responsive checks cover **11 portfolio routes and seven Research sections at four widths**, from phone to desktop.
 - Optional Windows Electron tests cover isolated profiles, restart persistence and the desktop interface: `npm run test:desktop-ui`.
 

@@ -47,6 +47,8 @@ Current value, known cost, sale estimates and realised history are different qua
 
 Matched transfers can carry cost between connected sources. Transfers without an established origin may start at an explicitly identified observed USD value; that is an estimate, not recovered historical cost or tax advice. Fees, conversion legs, partial sales and returned history completeness all affect the result.
 
+Transfer review on Purchases applies the same matching rule and results to the deposits and withdrawals that feed the cost projection, from every connected account except Trading 212 and sandbox accounts. It shows whether each record was linked, which rule stopped a link and what the projection did with the record, including whether a verified original cost moved with all, part or none of a linked amount. A deposit also notes when Holdings shows the received asset with other figures: purchase details entered by hand, the account's own records, or no cost until the history explains the balance. The review never links records itself.
+
 Quote freshness and venue matter. Crypto charts can use live public trade streams; metals use provider sampling. Securities depend on coverage, exchange entitlement and delay. A sampled or delayed quote is not presented as a trade-by-trade exchange feed.
 
 ## Deliberate platform differences
