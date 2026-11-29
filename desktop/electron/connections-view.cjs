@@ -1,13 +1,22 @@
 const {reconcileLots,lotCost}=require('./transaction-ledger.cjs');
 // Shared by the main process, Assets, totals and exports. No credentials or network code.
-function linkedHoldings(connections){const combined=connections.some(c=>c.history?.accountingVersion===2)?require('./portfolio-ledger.cjs').project(connections.filter(c=>c.kind!=='trading212')):null;return connections.filter(c=>c.included&&!c.sandbox).flatMap(c=>{
+// Connections whose histories feed the shared cost projection, or null until one uses it.
+// Trading 212 keeps its broker cost, so it never takes part. Transfer review uses the same scope.
+function projectionScope(connections){return connections.some(c=>c.history?.accountingVersion===2)?connections.filter(c=>c.kind!=='trading212'):null;}
+// The lots Holdings costs an asset with: the shared projection or the account's own records,
+// replaced by purchase details the user entered when those cover the whole balance.
+function holdingLots(c,asset,allocations){
+ let match=allocations[asset];const entered=c.acquisitions?.[asset],total=(c.balances||[]).filter(x=>x.asset===asset).reduce((s,x)=>s+x.quantity,0),manualCost=entered&&!entered.invalidatedAt&&!(match?.matched&&match.lots.every(l=>l.parts?.length&&!l.parts.some(p=>p.entry||p.estimated)))&&Math.abs(entered.quantity-total)<=Math.max(1e-12,total*1e-10);
+ if(manualCost)match={matched:true,lots:[{id:'acquisition:'+asset,asset,quantity:total,time:Date.parse(entered.date),parts:[{amount:entered.cost,currency:entered.currency,date:entered.date}]}]};
+ else if(entered&&!match?.matched)match={...match,reason:'Balance changed; review your manually entered purchase details.'};
+ return{match,entered,manualCost};
+}
+function linkedHoldings(connections){const scope=projectionScope(connections),combined=scope?require('./portfolio-ledger.cjs').project(scope):null;return connections.filter(c=>c.included&&!c.sandbox).flatMap(c=>{
  if(c.kind==='trading212')return(c.balances||[]).filter(b=>b.quantity!==0).map(b=>({id:'connected:'+c.id+':'+b.id,type:b.type,asset:b.asset,name:b.name,quantity:b.quantity,purity:1,location:c.label,connected:true,connectionId:c.id,sourceKind:c.kind,sourceLabel:c.label,availableQuantity:b.available,cost:b.type==='cash'?null:b.brokerCost,costCurrency:b.brokerCostCurrency||b.asset,purchaseDate:'',purchaseTime:null,purchaseFee:0,saleFee:0,saleFeePct:0,brokerPrice:b.brokerPrice,brokerPriceCurrency:b.brokerPriceCurrency,positionOpenedAt:b.positionOpenedAt,syncedAt:c.lastSync,isin:b.isin,costStatus:b.type==='cash'?'Cash balance':"Broker aggregate cost. Converted cost uses current FX; original fills are in Purchases.",notes:'Trading 212 authoritative position; uninvested Pie cash is included once.'}));
  const allocations=combined?.allocations[c.id]||reconcileLots(c),offsets={},result=[];
  for(const b of (c.balances||[]).filter(b=>b.quantity!==0)){
   const common={type:b.type,asset:b.asset,name:b.name,quantity:b.quantity,purity:1,cost:null,costCurrency:b.asset,location:c.label+(b.wallet?' · '+b.wallet:''),connected:true,connectionId:c.id,availableQuantity:Math.max(0,Math.min(b.quantity,b.available??0)),purchaseDate:'',purchaseFee:0,saleFee:0,saleFeePct:0,quoteDate:'',syncedAt:c.lastSync,balanceAt:b.at||c.lastSync,sourceKind:c.kind,sourceLabel:c.label,notes:''};
-  let match=allocations[b.asset];const entered=c.acquisitions?.[b.asset],total=(c.balances||[]).filter(x=>x.asset===b.asset).reduce((s,x)=>s+x.quantity,0),manualCost=entered&&!entered.invalidatedAt&&!(match?.matched&&match.lots.every(l=>l.parts?.length&&!l.parts.some(p=>p.entry||p.estimated)))&&Math.abs(entered.quantity-total)<=Math.max(1e-12,total*1e-10);
-  if(manualCost)match={matched:true,lots:[{id:'acquisition:'+b.asset,asset:b.asset,quantity:total,time:Date.parse(entered.date),parts:[{amount:entered.cost,currency:entered.currency,date:entered.date}]}]};
-  else if(entered&&!match?.matched)match={...match,reason:'Balance changed; review your manually entered purchase details.'};
+  const {match,entered,manualCost}=holdingLots(c,b.asset,allocations);
   if(!match?.matched||b.quantity<=0){result.push({...common,id:'connected:'+c.id+':'+b.id,costStatus:match?.reason});continue;}
   let skip=offsets[b.asset]||0,left=b.quantity;
   for(const lot of match.lots){if(skip>=lot.quantity){skip-=lot.quantity;continue;}const q=Math.min(left,lot.quantity-skip);skip=0;if(q<=1e-12)continue;
@@ -20,4 +29,4 @@ function linkedHoldings(connections){const combined=connections.some(c=>c.histor
  }
  return result;
 });}
-module.exports={linkedHoldings};
+module.exports={linkedHoldings,projectionScope,holdingLots};

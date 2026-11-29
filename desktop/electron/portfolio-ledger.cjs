@@ -1,6 +1,6 @@
 // Personal capital tracking across owned accounts. This is not tax cost-basis accounting.
 // Quantities always come from providers. This projection never writes balances.
-const {flow,fees,reconcileLots}=require('./transaction-ledger.cjs');
+const {flow,fees,reconcileLots,lotCost}=require('./transaction-ledger.cjs');
 const FIAT=new Set(['USD','TRY','GBP','EUR']);
 const day=t=>new Date(t).toISOString().slice(0,10);
 const tolerance=q=>Math.max(1e-10,Math.abs(q)*1e-8);
@@ -77,7 +77,10 @@ function project(connections){
    if(moved?.length){
     const total=moved.reduce((s,l)=>s+l.quantity,0),net=e.delta;
     for(let i=0;i<moved.length;i++){const l=moved[i];book(c.id,e.asset).push({...l,id:e.id+':'+i,quantity:net*l.quantity/total,provenance:[...(l.provenance||[]),step(c,e,{kind:'transfer',asset:e.asset,quantity:net,from:link.from.label,to:c.label,fee:link.from.fee||0,match:link.method})]});}
-    eventDetails[key]={transferFrom:link.from.label,matchedTransfer:true};
+    // How much of the moved amount keeps a verified purchase, as Holdings shows it: a purchase date, no entry
+    // estimates and a fully known cost. Remnants smaller than the matching tolerance do not count either way.
+    const verified=moved.filter(l=>l.time&&!l.parts?.some(p=>p.entry||p.estimated)&&lotCost(l,c.history).cost!=null).reduce((s,l)=>s+l.quantity,0);
+    eventDetails[key]={transferFrom:link.from.label,matchedTransfer:true,verifiedCost:total-verified<=tolerance(total)?'all':verified<=tolerance(total)?'none':'some'};
    }else{
     const l=baseline(c,e.asset,e.delta,e.time,e.source==='Reward'?'Reward entry value':'External deposit entry value');
     l.id=e.id;l.source=e.source;book(c.id,e.asset).push(l);
