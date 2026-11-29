@@ -43,7 +43,11 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  const identity=await(await context.request.get(URL+'/api/session')).json(),state=(await page.evaluate(()=>hardearner.load())).state,salt=newSalt();
  const envelope=await seal({version:1,portfolio:state,connections:{connections:fixtures(Date.now())}},await deriveKey(password,salt),salt,identity.id);
  const preview=await page.evaluate(({backup,password})=>hardearner.inspectVaultBackup(backup,password),{backup:{format:'hardearner-vault-backup-v1',identity:identity.id,createdAt:new Date().toISOString(),version:'2.16.1',envelope},password});
+ // Restoring restarts the app, which refreshes market data. Let that finish before reloading the page,
+ // because WebKit reports a request that the reload cuts off as a page error.
+ const refreshed=page.waitForRequest(r=>r.url().endsWith('/api/market')&&r.postDataJSON()?.op==='refresh');
  assert.equal(preview.accounts,2);await page.evaluate(token=>hardearner.restoreVaultBackup(token),preview.token);
+ await refreshed;await page.evaluate(()=>hardearner.refresh());
  await page.reload();await unlock(page);await page.getByRole('button',{name:'Alımlar',exact:true}).click();
  const panel=page.locator('.transfer-review'),rows=panel.locator('tbody tr');
  await panel.getByRole('heading',{name:'Transfer incelemesi',exact:true}).waitFor();
