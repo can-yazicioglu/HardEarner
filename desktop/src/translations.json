@@ -2927,7 +2927,7 @@
   },
   "Last price estimate": {
     "tr": "Son fiyat tahmini",
-    "es": "Estimación del último precio",
+    "es": "Estimación según el último precio",
     "ru": "Оценка по последней цене",
     "fr": "Estimation au dernier prix",
     "de": "Schätzung zum letzten Kurs"
@@ -2941,7 +2941,7 @@
   },
   "Binance best bid": {
     "tr": "Binance en iyi alış teklifi",
-    "es": "Mejor compra de Binance",
+    "es": "Mejor oferta de compra de Binance",
     "ru": "Лучшая цена покупки Binance",
     "fr": "Meilleure offre d’achat Binance",
     "de": "Bester Binance-Geldkurs"
@@ -4422,44 +4422,91 @@
     "tr": "Earn ve kilitli coin’ler toplam varlığa dahildir; hemen satış tutarına dahil değildir. Satış tahminine borsa komisyonu, fiyat kayması ve vergi dahil değildir. Aktarılan maliyetler yalnızca işlem miktarları bakiyeyle eşleşirse gösterilir."
   },
   "Transaction history not loaded": {
-    "tr": "İşlem geçmişi henüz alınmadı."
+    "tr": "İşlem geçmişi henüz alınmadı.",
+    "es": "Historial de transacciones no cargado",
+    "ru": "История операций не загружена",
+    "fr": "Historique des transactions non chargé",
+    "de": "Transaktionsverlauf nicht geladen"
   },
   "Transaction history is incomplete": {
     "tr": "İşlem geçmişi eksik",
+    "es": "El historial de transacciones está incompleto",
+    "ru": "История операций неполная",
+    "fr": "L’historique des transactions est incomplet",
     "de": "Transaktionsverlauf unvollständig"
   },
   "Balance differs from imported trades; transfers, rewards or older history may be missing": {
-    "tr": "Bakiye, alınan işlem geçmişiyle eşleşmiyor. Transferler, ödüller veya eski işlemler eksik olabilir."
+    "tr": "Bakiye, alınan işlem geçmişiyle eşleşmiyor. Transferler, ödüller veya eski işlemler eksik olabilir.",
+    "es": "El saldo no coincide con las operaciones importadas. Pueden faltar transferencias, recompensas o historial anterior.",
+    "ru": "Баланс не совпадает с импортированными сделками. Могут отсутствовать переводы, вознаграждения или более ранняя история.",
+    "fr": "Le solde ne correspond pas aux opérations importées. Des transferts, des récompenses ou un historique plus ancien peuvent manquer.",
+    "de": "Der Bestand weicht von den importierten Trades ab. Transfers, Belohnungen oder älterer Verlauf können fehlen."
   },
   "Original payment currency cost is not fully known": {
-    "tr": "İlk ödemenin itibari para cinsinden maliyeti tam bilinmiyor."
+    "tr": "İlk ödemenin itibari para cinsinden maliyeti tam bilinmiyor.",
+    "es": "El coste en la moneda de pago original no se conoce por completo.",
+    "ru": "Стоимость в исходной валюте оплаты известна не полностью.",
+    "fr": "Le coût dans la devise de paiement d’origine n’est pas entièrement connu.",
+    "de": "Die Kosten in der ursprünglichen Zahlungswährung sind nicht vollständig bekannt."
   },
   "Part of this balance is locked. Spot P/L covers the whole holding; sale P/L is unavailable until the whole lot is available.": {
-    "tr": "Bu bakiyenin bir kısmı kilitli. Piyasa kâr/zararı tüm varlığı kapsar; lotun tamamı satılabilir olana kadar satış kâr/zararı gösterilmez."
+    "tr": "Bu bakiyenin bir kısmı kilitli. Piyasa kâr/zararı tüm varlığı kapsar; lotun tamamı satılabilir olana kadar satış kâr/zararı gösterilmez.",
+    "es": "Parte de este saldo está bloqueada. La ganancia/pérdida al contado cubre todo el activo. La ganancia/pérdida al vender no estará disponible hasta que todo el lote lo esté.",
+    "ru": "Часть этого баланса заблокирована. Спотовая прибыль/убыток охватывает весь актив. Прибыль/убыток от продажи появится, когда весь лот станет доступен.",
+    "fr": "Une partie de ce solde est bloquée. Le gain/perte au comptant couvre toute la position. Le gain/perte à la vente reste indisponible tant que tout le lot n’est pas disponible.",
+    "de": "Ein Teil dieses Bestands ist gesperrt. Der Spot-Gewinn/-Verlust gilt für den gesamten Bestand. Der Verkaufsgewinn/-verlust erscheint erst, wenn der gesamte Kauf frei verfügbar ist."
   },
   "Sale estimates exclude exchange fees, slippage and tax.": {
-    "tr": "Satış tahminine borsa komisyonu, fiyat kayması ve vergi dahil değildir."
+    "tr": "Satış tahminine borsa komisyonu, fiyat kayması ve vergi dahil değildir.",
+    "es": "Las estimaciones de venta no incluyen comisiones de la plataforma, deslizamiento ni impuestos.",
+    "ru": "Оценки продажи не учитывают комиссии биржи, проскальзывание и налоги.",
+    "fr": "Les estimations de vente excluent les frais de plateforme, le glissement et les impôts.",
+    "de": "Verkaufsschätzungen ohne Börsengebühren, Slippage und Steuern."
   },
   "Imported transactions · FIFO capital allocation. Balances remain authoritative. Not a tax report.": {
-    "tr": "Aktarılan işlemler · FIFO maliyet dağılımı. Miktarlar hesap bakiyesinden alınır. Vergi raporu değildir."
+    "tr": "Aktarılan işlemler · FIFO maliyet dağılımı. Miktarlar hesap bakiyesinden alınır. Vergi raporu değildir.",
+    "es": "Transacciones importadas · asignación de capital FIFO. Los saldos de la cuenta son la referencia. No es un informe fiscal.",
+    "ru": "Импортированные операции · распределение капитала по FIFO. Основой остаются балансы счёта. Это не налоговый отчёт.",
+    "fr": "Transactions importées · répartition du capital en FIFO. Les soldes du compte font foi. Ce n’est pas un rapport fiscal.",
+    "de": "Importierte Transaktionen · Kapitalzuordnung nach FIFO. Maßgeblich bleiben die Kontostände. Kein Steuerbericht."
   },
   "Some accounts are excluded. Open Connections to review duplicates or include them.": {
-    "tr": "Bazı hesaplar toplam dışında. Tekrarları incelemek veya hesabı dahil etmek için Bağlantılar’ı aç."
+    "tr": "Bazı hesaplar toplam dışında. Tekrarları incelemek veya hesabı dahil etmek için Bağlantılar’ı aç.",
+    "es": "Algunas cuentas están excluidas. Abre Conexiones para revisar duplicados o incluirlas.",
+    "ru": "Некоторые счета исключены. Откройте «Подключения», чтобы проверить дубликаты или включить их.",
+    "fr": "Certains comptes sont exclus. Ouvrez Connexions pour vérifier les doublons ou les inclure.",
+    "de": "Einige Konten sind ausgeschlossen. Öffne Verbindungen, um Duplikate zu prüfen oder sie einzubeziehen."
   },
   "Manual holdings + connected account balances": {
-    "tr": "Manuel birikimler + bağlı hesap bakiyeleri"
+    "tr": "Manuel birikimler + bağlı hesap bakiyeleri",
+    "es": "Activos manuales + saldos de cuentas conectadas",
+    "ru": "Ручные активы + балансы подключённых счетов",
+    "fr": "Actifs manuels + soldes des comptes connectés",
+    "de": "Manuelle Bestände + Kontostände verbundener Konten"
   },
   "Available assets · exchange fees may apply": {
-    "tr": "Satılabilir varlıklar · borsa komisyonu uygulanabilir"
+    "tr": "Satılabilir varlıklar · borsa komisyonu uygulanabilir",
+    "es": "Activos disponibles · pueden aplicarse comisiones de la plataforma",
+    "ru": "Доступные активы · возможны биржевые комиссии",
+    "fr": "Actifs disponibles · des frais de plateforme peuvent s’appliquer",
+    "de": "Verfügbare Bestände · Börsengebühren möglich"
   },
   "Manual purchases are listed here. Imported exchange transactions are shown above; sync dates never replace purchase dates.": {
     "tr": "Manuel alışların burada listelenir. Borsadan alınan işlemler yukarıdadır; eşitleme tarihi alış tarihi olarak kullanılmaz."
   },
   "REMAINING PURCHASE COST": {
-    "tr": "KALAN ALIŞ MALİYETİ"
+    "tr": "KALAN ALIŞ MALİYETİ",
+    "es": "COSTE DE COMPRA RESTANTE",
+    "ru": "ОСТАВШАЯСЯ СТОИМОСТЬ ПОКУПКИ",
+    "fr": "COÛT D’ACHAT RESTANT",
+    "de": "VERBLEIBENDE KAUFKOSTEN"
   },
   "Imported purchase fees already included": {
-    "tr": "Alınabilen alış komisyonları maliyete dahil"
+    "tr": "Alınabilen alış komisyonları maliyete dahil",
+    "es": "Comisiones de compra importadas ya incluidas",
+    "ru": "Импортированные комиссии за покупку уже учтены",
+    "fr": "Frais d’achat importés déjà inclus",
+    "de": "Importierte Kaufgebühren bereits enthalten"
   },
   "History import continues on the next sync.": {
     "tr": "Geçmiş aktarımı sonraki eşitlemede devam edecek."
@@ -4501,22 +4548,46 @@
     "tr": "Basit adımlar. Paranın kontrolü sende."
   },
   "Group by asset and source": {
-    "tr": "Varlığa ve bulunduğu yere göre grupla"
+    "tr": "Varlığa ve bulunduğu yere göre grupla",
+    "es": "Agrupar por activo y origen",
+    "ru": "Группировать по активу и источнику",
+    "fr": "Regrouper par actif et source",
+    "de": "Nach Vermögenswert und Quelle gruppieren"
   },
   "Bought / held since": {
-    "tr": "Alış tarihi / elde tutma süresi"
+    "tr": "Alış tarihi / elde tutma süresi",
+    "es": "Comprado / en cartera desde",
+    "ru": "Куплено / в портфеле с",
+    "fr": "Acheté / détenu depuis",
+    "de": "Gekauft / gehalten seit"
   },
   "Some dates unknown": {
-    "tr": "Bazı tarihler bilinmiyor"
+    "tr": "Bazı tarihler bilinmiyor",
+    "es": "Algunas fechas son desconocidas",
+    "ru": "Некоторые даты неизвестны",
+    "fr": "Certaines dates sont inconnues",
+    "de": "Einige Datumsangaben fehlen"
   },
   "Currency balance": {
-    "tr": "Para bakiyesi"
+    "tr": "Para bakiyesi",
+    "es": "Saldo en divisa",
+    "ru": "Валютный остаток",
+    "fr": "Solde en devise",
+    "de": "Währungsguthaben"
   },
   "Purchase details unavailable": {
-    "tr": "Alış bilgisi bulunamadı"
+    "tr": "Alış bilgisi bulunamadı",
+    "es": "Datos de compra no disponibles",
+    "ru": "Данные о покупке недоступны",
+    "fr": "Détails d’achat indisponibles",
+    "de": "Kaufdaten nicht verfügbar"
   },
   "Edit purchase details": {
-    "tr": "Alış bilgisini düzenle"
+    "tr": "Alış bilgisini düzenle",
+    "es": "Editar datos de compra",
+    "ru": "Изменить данные о покупке",
+    "fr": "Modifier les détails d’achat",
+    "de": "Kaufdaten bearbeiten"
   },
   "Review purchase cost": {
     "tr": "Alış maliyetini incele"
@@ -4525,22 +4596,46 @@
     "tr": "Alış bilgisi ekle"
   },
   "Physical": {
-    "tr": "Fiziksel"
+    "tr": "Fiziksel",
+    "es": "Físico",
+    "ru": "Физическое хранение",
+    "fr": "Physique",
+    "de": "Physisch"
   },
   "Manual": {
-    "tr": "Manuel"
+    "tr": "Manuel",
+    "es": "Manual",
+    "ru": "Ручной ввод",
+    "fr": "Manuel",
+    "de": "Manuell"
   },
   "Personal wallet": {
-    "tr": "Kişisel cüzdan"
+    "tr": "Kişisel cüzdan",
+    "es": "Cartera personal",
+    "ru": "Личный кошелёк",
+    "fr": "Portefeuille personnel",
+    "de": "Eigene Wallet"
   },
   "Other location": {
-    "tr": "Diğer konum"
+    "tr": "Diğer konum",
+    "es": "Otra ubicación",
+    "ru": "Другое место",
+    "fr": "Autre emplacement",
+    "de": "Anderer Ort"
   },
   "Bank": {
-    "tr": "Banka"
+    "tr": "Banka",
+    "es": "Banco",
+    "ru": "Банк",
+    "fr": "Banque",
+    "de": "Bank"
   },
   "Exchange": {
-    "tr": "Borsa"
+    "tr": "Borsa",
+    "es": "Plataforma",
+    "ru": "Биржа",
+    "fr": "Plateforme",
+    "de": "Börse"
   },
   "Where is this asset held?": {
     "tr": "Bu varlık nerede tutuluyor?"
@@ -4579,13 +4674,25 @@
     "tr": "Alış bilgilerini kaydet"
   },
   "Manually entered purchase details": {
-    "tr": "Elle girilen alış bilgileri"
+    "tr": "Elle girilen alış bilgileri",
+    "es": "Datos de compra introducidos manualmente",
+    "ru": "Данные о покупке введены вручную",
+    "fr": "Détails d’achat saisis manuellement",
+    "de": "Manuell eingegebene Kaufdaten"
   },
   "Purchase details entered by you. Quantity is still synced from the account.": {
-    "tr": "Alış bilgilerini sen girdin. Miktar, bağlı hesaptan güncellenmeye devam ediyor."
+    "tr": "Alış bilgilerini sen girdin. Miktar, bağlı hesaptan güncellenmeye devam ediyor.",
+    "es": "Datos de compra introducidos por ti. La cantidad se sigue sincronizando desde la cuenta.",
+    "ru": "Данные о покупке введены вами. Количество по-прежнему синхронизируется со счёта.",
+    "fr": "Détails d’achat saisis par vous. La quantité reste synchronisée depuis le compte.",
+    "de": "Kaufdaten von dir eingegeben. Die Menge wird weiterhin aus dem Konto synchronisiert."
   },
   "Balance changed; review your manually entered purchase details.": {
-    "tr": "Bakiye değişti; elle girdiğin alış bilgilerini yeniden kontrol et."
+    "tr": "Bakiye değişti; elle girdiğin alış bilgilerini yeniden kontrol et.",
+    "es": "El saldo ha cambiado. Revisa los datos de compra que introdujiste manualmente.",
+    "ru": "Баланс изменился. Проверьте данные о покупке, введённые вручную.",
+    "fr": "Le solde a changé. Vérifiez les détails d’achat que vous avez saisis manuellement.",
+    "de": "Der Bestand hat sich geändert. Prüfe deine manuell eingegebenen Kaufdaten."
   },
   "This asset is no longer in the connected account.": {
     "tr": "Bu varlık artık bağlı hesapta bulunmuyor."
@@ -4636,7 +4743,11 @@
     "tr": "Örn. Binance TR, HSBC, evdeki kasa"
   },
   "Purchase log": {
-    "tr": "Alış / satış kayıtları"
+    "tr": "Alış / satış kayıtları",
+    "es": "Registro de compras",
+    "ru": "Журнал покупок",
+    "fr": "Journal des achats",
+    "de": "Kaufprotokoll"
   },
   "Date / time": {
     "tr": "Tarih / saat",
@@ -4679,7 +4790,11 @@
     "tr": "Alınabilen işlem kayıtları"
   },
   "Balance present when tracking started; purchase date and cost are unknown.": {
-    "tr": "Takip başlamadan önce hesapta bulunan bakiye; alış tarihi ve maliyeti bilinmiyor."
+    "tr": "Takip başlamadan önce hesapta bulunan bakiye; alış tarihi ve maliyeti bilinmiyor.",
+    "es": "Saldo que ya existía al iniciarse el seguimiento. Se desconocen la fecha y el coste de compra.",
+    "ru": "Баланс уже был на счёте, когда началось отслеживание. Дата и стоимость покупки неизвестны.",
+    "fr": "Solde déjà présent au début du suivi. La date et le coût d’achat sont inconnus.",
+    "de": "Der Bestand war bei Beginn des Trackings bereits vorhanden. Kaufdatum und Kosten sind unbekannt."
   },
   "No purchase records returned yet. Existing coins may predate tracking or have arrived by transfer. Future supported trades are imported automatically.": {
     "tr": "Henüz alış kaydı dönmedi. Mevcut coinler takipten önce alınmış veya transfer edilmiş olabilir. Bundan sonraki desteklenen işlemler otomatik alınır."
@@ -5350,7 +5465,11 @@
     "de": "Transfer"
   },
   "Received by transfer or reward; original purchase cost is unknown.": {
-    "tr": "Transfer veya ödül yoluyla geldi; ilk alış maliyeti bilinmiyor."
+    "tr": "Transfer veya ödül yoluyla geldi; ilk alış maliyeti bilinmiyor.",
+    "es": "Recibido por transferencia o recompensa. Se desconoce el coste de compra original.",
+    "ru": "Получено переводом или как вознаграждение. Исходная стоимость покупки неизвестна.",
+    "fr": "Reçu par transfert ou récompense. Le coût d’achat d’origine est inconnu.",
+    "de": "Per Transfer oder als Belohnung erhalten. Die ursprünglichen Kaufkosten sind unbekannt."
   },
   "Kraken automatically backfills available ledgers from 2017, including Spot, paired instant buys and conversions. Binance starts with 90 days of Convert and fiat payments, plus supported Spot pairs; Binance TR starts with recent Spot history. Need older purchases? can request more, subject to exchange limits. Deposits, rewards and missing fee history can leave the original cost unknown. Original transactions stay in Purchases; Assets shows remaining FIFO costs. Use Missing old purchase details? only when you have a receipt. Never add a duplicate holding to fill a missing cost.": {
     "tr": "Kraken, 2017’den itibaren erişilebilir hesap kayıtlarını otomatik getirir; spot işlemler, eşleşen anlık alımlar ve dönüşümler dahildir. Binance, desteklenen spot çiftleri ile son 90 günlük Convert ve itibari para ödemeleriyle; Binance TR yakın tarihli spot geçmişiyle başlar. Daha eski alımlar? seçeneği borsanın izin verdiği sınırlar içinde daha fazla kayıt ister. Transfer, ödül veya eksik ücret geçmişi ilk maliyeti belirsiz bırakabilir. Alımlar asıl işlemleri, Varlıklar kalan FIFO maliyetlerini gösterir. Eksik alış bilgilerini yalnızca elinizde belge varsa girin; eksik maliyet için aynı varlığı tekrar eklemeyin."
@@ -5362,13 +5481,21 @@
     "tr": "Kendi Analizin → Fiyat alarmları → Fiyat alarmı oluştur yolunda Kraken · USD seçin. Binance ve OKX alarmları farklı bir varlık olan USDT kullanır. USD alarmlarını içe aktar ile Varlık, Alım alt sınırı, Satım üst sınırı satırlarını yapıştırabilirsiniz. Koşulları önizleyip Tüm alarmları kur düğmesine basın. Her alarm bir kez hatırlatır; emir göndermez."
   },
   "Tracked capital": {
-    "tr": "Takip edilen sermaye"
+    "tr": "Takip edilen sermaye",
+    "es": "Capital en seguimiento",
+    "ru": "Отслеживаемый капитал",
+    "fr": "Capital suivi",
+    "de": "Erfasstes Kapital"
   },
   "tracked capital": {
     "tr": "takip edilen sermaye"
   },
   "Includes entry-value estimate": {
-    "tr": "Giriş değeri tahmini içerir"
+    "tr": "Giriş değeri tahmini içerir",
+    "es": "Incluye un valor de entrada estimado",
+    "ru": "Включает оценочную стоимость при поступлении",
+    "fr": "Inclut une valeur d’entrée estimée",
+    "de": "Enthält einen geschätzten Einstiegswert"
   },
   "Where this money came from": {
     "tr": "Bu para nereden geldi?"
@@ -5566,7 +5693,11 @@
     "tr": "Cüzdan adresi bağlayın"
   },
   "Includes entry-value baseline. This is tracked capital, not a verified original purchase cost.": {
-    "tr": "Giriş değeri tahmini içerir. Bu tutar takip edilen sermayedir; doğrulanmış ilk alış maliyeti değildir."
+    "tr": "Giriş değeri tahmini içerir. Bu tutar takip edilen sermayedir; doğrulanmış ilk alış maliyeti değildir.",
+    "es": "Incluye un valor de entrada estimado. Es capital en seguimiento, no un coste de compra original verificado.",
+    "ru": "Включает оценочную стоимость при поступлении. Это отслеживаемый капитал, а не подтверждённая исходная стоимость покупки.",
+    "fr": "Inclut une valeur d’entrée estimée. Il s’agit du capital suivi, pas d’un coût d’achat d’origine vérifié.",
+    "de": "Enthält einen geschätzten Einstiegswert. Das ist erfasstes Kapital, keine bestätigten ursprünglichen Kaufkosten."
   },
   "Tracked capital is the original money still allocated to a holding, including known fees. It follows matched transfers and conversions, even across accounts. A BTC conversion shows both the original invested capital and the BTC market value at conversion. FIFO reduces the oldest lots on partial sales. External deposits use a labelled USD entry-value estimate when historical prices exist. Missing prices remain unknown. This is personal capital tracking, not tax cost basis.": {
     "tr": "Takip edilen sermaye, bilinen ücretlerle birlikte bir varlıkta kalan ilk yatırım tutarıdır. Hesaplar arası eşleşen transferleri ve dönüşümleri takip eder. BTC dönüşümünde hem ilk sermaye hem işlem anındaki BTC piyasa değeri gösterilir. Kısmi satışlar en eski alımdan düşülür (FIFO). Dışarıdan gelen varlıklarda geçmiş fiyat varsa USD giriş değeri tahmini kullanılır. Eksik fiyat bilinmiyor olarak kalır. Bu hesap kişisel sermaye takibidir, vergi maliyeti hesabı değildir."
@@ -5581,13 +5712,25 @@
     "tr": "Hesaplar → Genel adresle cüzdan bağla; Bitcoin, Ethereum, Base, Arbitrum One, OP Mainnet ve Polygon PoS adreslerini destekler. Bu ağlardaki Ledger, Trezor, MetaMask, Trust Wallet veya başka cüzdanlar kullanılabilir. Bitcoin para üstü adresleri dahil kullanılan her adresi ekleyin. xpub veya tüm ağları otomatik keşfetme yoktur. NFT, staking ve karmaşık DeFi pozisyonları kapsam dışıdır. Tanınmayan token sözleşmeleri fiyatlandırılmaz. Kurtarma ifadesi veya özel anahtar girmeyin."
   },
   "TRACKED CAPITAL": {
-    "tr": "TAKİP EDİLEN SERMAYE"
+    "tr": "TAKİP EDİLEN SERMAYE",
+    "es": "CAPITAL EN SEGUIMIENTO",
+    "ru": "ОТСЛЕЖИВАЕМЫЙ КАПИТАЛ",
+    "fr": "CAPITAL SUIVI",
+    "de": "ERFASSTES KAPITAL"
   },
   "Original capital · known fees included": {
-    "tr": "Başlangıç sermayesi · bilinen ücretler dahil"
+    "tr": "Başlangıç sermayesi · bilinen ücretler dahil",
+    "es": "Capital original · gastos conocidos incluidos",
+    "ru": "Исходный капитал · с учётом известных комиссий",
+    "fr": "Capital d’origine · frais connus inclus",
+    "de": "Ursprüngliches Kapital · bekannte Gebühren enthalten"
   },
   "Some capital uses an estimated entry value. Expand Purchase log to see the evidence.": {
-    "tr": "Sermayenin bir bölümü tahmini giriş değerine dayanır. Ayrıntılar için Alım geçmişini açın."
+    "tr": "Sermayenin bir bölümü tahmini giriş değerine dayanır. Ayrıntılar için Alım geçmişini açın.",
+    "es": "Parte del capital usa un valor de entrada estimado. Despliega Registro de compras para ver el detalle.",
+    "ru": "Часть капитала основана на оценочной стоимости при поступлении. Разверните «Журнал покупок», чтобы увидеть подробности.",
+    "fr": "Une partie du capital repose sur une valeur d’entrée estimée. Dépliez Journal des achats pour voir le détail.",
+    "de": "Ein Teil des Kapitals beruht auf einem geschätzten Einstiegswert. Klappe das Kaufprotokoll auf, um die Nachweise zu sehen."
   },
   "Undo last conversion import": {
     "tr": "Son dönüştürme aktarımını geri al"
@@ -5597,6 +5740,9 @@
   },
   "Stocks & funds": {
     "tr": "Hisseler ve fonlar",
+    "es": "Acciones y fondos",
+    "ru": "Акции и фонды",
+    "fr": "Actions et fonds",
     "de": "Aktien & Fonds"
   },
   "Stocks": {
@@ -5613,6 +5759,9 @@
   },
   "Performance": {
     "tr": "Performans",
+    "es": "Rendimiento",
+    "ru": "Доходность",
+    "fr": "Performance",
     "de": "Performance"
   },
   "Open Stocks & funds": {
@@ -6558,5 +6707,75 @@
     "ru": "HardEarner связывает перевод, только если хеш транзакции, актив и сумма после комиссии совпадают в пределах семи дней, а сети не противоречат друг другу. Одинаковой суммы никогда не достаточно. Итоговая стоимость каждого остатка видна на странице «Активы». Если перевод пришёл со счёта, который не подключён, подключите этот счёт или добавьте данные о покупке актива.",
     "fr": "HardEarner ne rapproche un transfert que si le hash de transaction, l’actif et le montant après frais correspondent dans un délai de sept jours et que les réseaux ne se contredisent pas. Un montant identique ne suffit jamais. La page Patrimoine affiche le coût qui en résulte pour chaque solde. Si un transfert provient d’un compte non connecté, connectez ce compte ou ajoutez les détails d’achat de l’actif.",
     "de": "HardEarner verknüpft einen Transfer nur, wenn Transaktions-Hash, Vermögenswert und Betrag nach Gebühr innerhalb von sieben Tagen übereinstimmen und sich die Netzwerke nicht widersprechen. Derselbe Betrag allein reicht nie. Die Seite Vermögen zeigt die sich daraus ergebenden Kosten jedes Bestands. Kam ein Transfer von einem nicht verbundenen Konto, verbinde dieses Konto oder ergänze die Kaufdaten des Vermögenswerts."
+  },
+  "Cash balance": {
+    "tr": "Nakit bakiye",
+    "es": "Saldo en efectivo",
+    "ru": "Денежный остаток",
+    "fr": "Solde de liquidités",
+    "de": "Barguthaben"
+  },
+  "Broker aggregate cost. Converted cost uses current FX; original fills are in Purchases.": {
+    "tr": "Aracı kurumun toplam maliyeti. Çevrilmiş maliyet güncel kuru kullanır. Gerçekleşen işlemler Alımlar bölümündedir.",
+    "es": "Coste total según el intermediario. El coste convertido usa el cambio actual. Las ejecuciones originales están en Compras.",
+    "ru": "Совокупная стоимость по данным брокера. Пересчитанная стоимость использует текущий курс. Исходные исполнения сделок находятся в разделе «Покупки».",
+    "fr": "Coût global indiqué par le courtier. Le coût converti utilise le taux actuel. Les exécutions d’origine figurent dans Achats.",
+    "de": "Broker-Gesamtkosten. Umgerechnete Kosten nutzen den aktuellen Kurs. Die ursprünglichen Ausführungen stehen unter Käufe."
+  },
+  "Trading 212 authoritative position; uninvested Pie cash is included once.": {
+    "tr": "Pozisyon, Trading 212’nin bildirdiği gibidir. Yatırılmamış Pie nakdi bir kez dahil edilir.",
+    "es": "Posición según Trading 212. El efectivo no invertido de los Pies se incluye una sola vez.",
+    "ru": "Позиция по данным Trading 212. Неинвестированные деньги в Pie учитываются один раз.",
+    "fr": "Position selon Trading 212. Les liquidités non investies des Pies sont comptées une seule fois.",
+    "de": "Position laut Trading 212. Nicht investiertes Pie-Guthaben wird einmal gezählt."
+  },
+  "Some wallet balances are unavailable": {
+    "tr": "Bazı cüzdan bakiyeleri alınamadı",
+    "es": "Algunos saldos de cartera no están disponibles",
+    "ru": "Некоторые балансы кошельков недоступны",
+    "fr": "Certains soldes de portefeuille sont indisponibles",
+    "de": "Einige Wallet-Bestände sind nicht verfügbar"
+  },
+  "Balance differs from imported history; missing transactions need review": {
+    "tr": "Bakiye, alınan işlem geçmişiyle eşleşmiyor. Eksik işlemlerin incelenmesi gerekiyor.",
+    "es": "El saldo no coincide con el historial importado. Hay que revisar las transacciones que faltan.",
+    "ru": "Баланс не совпадает с импортированной историей. Недостающие операции нужно проверить.",
+    "fr": "Le solde ne correspond pas à l’historique importé. Les transactions manquantes sont à vérifier.",
+    "de": "Der Bestand weicht vom importierten Verlauf ab. Fehlende Transaktionen müssen geprüft werden."
+  },
+  "Binance best bid · available balance": {
+    "tr": "Binance en iyi alış teklifi · kullanılabilir bakiye",
+    "es": "Mejor oferta de compra de Binance · saldo disponible",
+    "ru": "Лучшая цена покупки Binance · доступный баланс",
+    "fr": "Meilleure offre d’achat Binance · solde disponible",
+    "de": "Bester Binance-Geldkurs · verfügbarer Bestand"
+  },
+  "Last price estimate · available balance": {
+    "tr": "Son fiyat tahmini · kullanılabilir bakiye",
+    "es": "Estimación según el último precio · saldo disponible",
+    "ru": "Оценка по последней цене · доступный баланс",
+    "fr": "Estimation au dernier prix · solde disponible",
+    "de": "Schätzung zum letzten Kurs · verfügbarer Bestand"
+  },
+  "Historical entry price is unavailable; cost remains incomplete": {
+    "tr": "Geçmiş giriş fiyatı bulunamadı. Maliyet eksik kalıyor.",
+    "es": "El precio de entrada histórico no está disponible. El coste sigue incompleto.",
+    "ru": "Историческая цена при поступлении недоступна. Стоимость остаётся неполной.",
+    "fr": "Le prix d’entrée historique est indisponible. Le coût reste incomplet.",
+    "de": "Der historische Einstiegskurs ist nicht verfügbar. Die Kosten bleiben unvollständig."
+  },
+  "UK bank": {
+    "tr": "UK bankası",
+    "es": "Banco británico",
+    "ru": "Британский банк",
+    "fr": "Banque britannique",
+    "de": "UK-Bank"
+  },
+  "Connected account": {
+    "tr": "Bağlı hesap",
+    "es": "Cuenta conectada",
+    "ru": "Подключённый счёт",
+    "fr": "Compte connecté",
+    "de": "Verbundenes Konto"
   }
 }

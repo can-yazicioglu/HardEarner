@@ -1,6 +1,9 @@
-const {test}=require('node:test'),assert=require('node:assert/strict');
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {linkedHoldings}=require('../electron/connections-view.cjs');
 const {key}=require('../electron/history-values.cjs');
+const {portfolio,DEFAULT}=require('../electron/domain.cjs');
+const {holdingSource}=require('../electron/holding-source.cjs');
+const translations=require('../src/translations.json'),researchTranslations=require('../src/research-translations.json');
 const T=Date.parse('2026-09-01T10:00:00Z'),at=n=>T+n*60000,synced=new Date(at(600)).toISOString();
 const bal=(asset,quantity,extra={})=>({id:asset,asset,name:asset,quantity,available:quantity,type:'crypto',...extra});
 const buy=(id,base,quote,quantity,paid,n)=>({id,base,quote,quantity,paid,time:at(n),source:'Spot',side:'BUY',fee:0,feeAsset:quote});
@@ -54,4 +57,39 @@ test('Holdings explains each missing or estimated cost, and a balance held when 
  // The cash note sits next to a known cost: the face value, with no purchase date.
  const cash=cases.filter(([situation])=>situation.startsWith('cash '));assert.equal(cash.length,2);
  for(const [situation,accounts] of cash){const [h]=linkedHoldings(accounts);assert.equal(h.cost,h.quantity,situation);assert.equal(h.costCurrency,h.asset,situation);assert.equal(h.purchaseDate,'',situation);}
+});
+
+// The interface looks up the trimmed text, research texts first, as desktop/src/i18n.js does.
+const untranslated=texts=>[...new Set(texts)].flatMap(text=>['tr','es','ru','fr','de'].filter(language=>!(researchTranslations[text.trim()]?.[language]??translations[text.trim()]?.[language])).map(language=>language+': '+text));
+
+test('Every cost explanation, note and sale estimate source in the lot details has Turkish, Spanish, Russian, French and German text',()=>{
+ // BTC and ETH have a best bid, SOL and the stock only a last price.
+ const market={fx:{USD:1,TRY:40,GBP:.8},crypto:{BTC:{usd:100,bidUSD:99},ETH:{usd:3000,bidUSD:2999},SOL:{usd:150},USDT:{usd:1}}};
+ const texts=new Set(),sources=new Set();
+ for(const [,accounts] of cases)for(const h of portfolio(linkedHoldings(accounts),market,DEFAULT.settings).rows){for(const text of [h.costStatus,h.notes])if(text)texts.add(text);sources.add(h.saleMethod);}
+ assert.deepEqual([...sources].sort(),['Binance best bid','Binance best bid · available balance','FX reference','Last price estimate · available balance']);
+ // Explanations written in the code, including any that no situation above reaches. The scan must find each one shown above.
+ const written=new Set();
+ for(const file of ['connections-view.cjs','portfolio-ledger.cjs','transaction-ledger.cjs'])
+  for(const [,expression] of fs.readFileSync(path.join(__dirname,'..','electron',file),'utf8').matchAll(/\b(?:reason|costStatus|notes)\s*:((?:'[^']*'|"[^"]*"|[^'",}])*)/g))
+   for(const [,single,double] of expression.matchAll(/'([^']*)'|"([^"]*)"/g))if(/\s/.test(single??double))written.add(single??double);
+ for(const text of texts)assert(written.has(text),'The scan of the code missed: '+text);
+ assert.deepEqual(untranslated([...written,...sources]),[]);
+});
+
+test('Every label of the Holdings page and every place a holding is kept has Turkish, Spanish, Russian, French and German text',()=>{
+ const source=fs.readFileSync(path.join(__dirname,'..','src','hardearner.jsx'),'utf8');
+ const between=(from,to)=>{const start=source.indexOf(from);assert(start>=0,'desktop/src/hardearner.jsx no longer has '+from);return source.slice(start,source.indexOf(to,start+from.length));};
+ // The summary, notices and tabs above the table, then the table with its lot details.
+ const page=between("{page==='Holdings'&&<>","{personalTab==='Connections'")+between('function HoldingRows','\nfunction '),labels=new Set();
+ // Text passed to tr(), directly or as a branch of a condition.
+ for(const [,args] of page.matchAll(/\btr\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g))for(const [,single,double] of args.matchAll(/(?:^|[?:]|\|\|)\s*(?:'([^']*)'|"([^"]*)")/g))labels.add(single??double);
+ // Tabs and filters list their labels in an array, alone or as [key, label] pairs.
+ for(const [,list] of page.matchAll(/\[((?:'[^']*',?)+)\]\.map\(/g))for(const [,label] of list.matchAll(/'([A-Z][^']*)'/g))labels.add(label);
+ for(const [,label] of page.matchAll(/\['[a-z]+','([^']+)'\]/g))labels.add(label);
+ for(const text of ['TRACKED CAPITAL','Performance','Stocks & funds','Tracked capital','REMAINING PURCHASE COST','Manually entered purchase details','Imported purchase fees already included','Part of this balance is locked. Spot P/L covers the whole holding; sale P/L is unavailable until the whole lot is available.','Sale estimates exclude exchange fees, slippage and tax.','Last sync: '])
+  assert(labels.has(text),'The Holdings page no longer shows: '+text);
+ // Where a holding is kept, shown next to its name. Account names such as Kraken are names and stay as they are.
+ const places=[{connected:true,sourceKind:'truelayer'},{connected:true},...['physical','bank','exchange','wallet','other'].map(storageType=>({storageType})),{type:'metal'},{type:'crypto'}].map(holdingSource);
+ assert.deepEqual(untranslated([...labels,...places]),[]);
 });

@@ -434,13 +434,25 @@
     "tr": "Satış ayrıntıları"
   },
   "small connected balances under USD 1. Included in your total wealth. They may be exchange dust or rewards. Search to find any balance.": {
-    "tr": "adet 1 USD altı bağlı bakiye var. Toplam birikimine dahildir. İşlem artığı veya ödül olabilir. İstediğin bakiyeyi arayabilirsin."
+    "tr": "adet 1 USD altı bağlı bakiye var. Toplam birikimine dahildir. İşlem artığı veya ödül olabilir. İstediğin bakiyeyi arayabilirsin.",
+    "es": "saldos conectados pequeños de menos de 1 USD. Se incluyen en tu patrimonio total. Pueden ser restos de operaciones o recompensas. Busca para encontrar cualquier saldo.",
+    "ru": "небольших подключённых балансов меньше 1 USD. Они входят в общую стоимость. Это могут быть остатки сделок или вознаграждения. Любой баланс можно найти через поиск.",
+    "fr": "petits soldes connectés de moins de 1 USD. Ils sont inclus dans votre patrimoine total. Il peut s’agir de résidus de transactions ou de récompenses. Lancez une recherche pour trouver n’importe quel solde.",
+    "de": "kleine verbundene Kontostände unter 1 USD. Sie sind in deinem Gesamtvermögen enthalten. Das können Restbeträge aus dem Handel oder Prämien sein. Über die Suche findest du jeden Kontostand."
   },
   "Hide small balances": {
-    "tr": "Küçük bakiyeleri gizle"
+    "tr": "Küçük bakiyeleri gizle",
+    "es": "Ocultar saldos pequeños",
+    "ru": "Скрыть небольшие балансы",
+    "fr": "Masquer les petits soldes",
+    "de": "Kleine Kontostände ausblenden"
   },
   "Show small balances": {
-    "tr": "Küçük bakiyeleri göster"
+    "tr": "Küçük bakiyeleri göster",
+    "es": "Mostrar saldos pequeños",
+    "ru": "Показать небольшие балансы",
+    "fr": "Afficher les petits soldes",
+    "de": "Kleine Kontostände einblenden"
   },
   "Total value locked rank": {
     "tr": "Kilitli değere göre sıralama"
