@@ -67,7 +67,8 @@ function project(connections){
   const c=byId.get(e.cid),key=e.cid+':'+e.id;if(seen.has(key))continue;seen.add(key);
   if(e.checkpoint){
    const quantities={};for(const l of c.tracking.lots||[])quantities[l.asset]=(quantities[l.asset]||0)+l.quantity;
-   for(const [asset,q]of Object.entries(quantities)){const present=book(c.id,asset).reduce((s,l)=>s+l.quantity,0);if(q-present>tolerance(q))book(c.id,asset).push(baseline(c,asset,q-present,e.time,'Balance first observed by HardEarner · earlier acquisition unavailable'));}
+   // Nothing was received here at the checkpoint, so Holdings explains this as a balance held when tracking started.
+   for(const [asset,q]of Object.entries(quantities)){const present=book(c.id,asset).reduce((s,l)=>s+l.quantity,0);if(q-present>tolerance(q))book(c.id,asset).push({...baseline(c,asset,q-present,e.time,'Balance first observed by HardEarner · earlier acquisition unavailable'),receivedAt:null});}
    continue;
   }
   if(e.movement){
@@ -76,7 +77,8 @@ function project(connections){
    const link=links.get(key),moved=link&&reservations.get(link.from.key);
    if(moved?.length){
     const total=moved.reduce((s,l)=>s+l.quantity,0),net=e.delta;
-    for(let i=0;i<moved.length;i++){const l=moved[i];book(c.id,e.asset).push({...l,id:e.id+':'+i,quantity:net*l.quantity/total,provenance:[...(l.provenance||[]),step(c,e,{kind:'transfer',asset:e.asset,quantity:net,from:link.from.label,to:c.label,fee:link.from.fee||0,match:link.method})]});}
+    // Whatever their origin, these coins were received here by the transfer.
+    for(let i=0;i<moved.length;i++){const l=moved[i];book(c.id,e.asset).push({...l,id:e.id+':'+i,quantity:net*l.quantity/total,receivedAt:e.time,provenance:[...(l.provenance||[]),step(c,e,{kind:'transfer',asset:e.asset,quantity:net,from:link.from.label,to:c.label,fee:link.from.fee||0,match:link.method})]});}
     // How much of the moved amount keeps a verified purchase, as Holdings shows it: a purchase date, no entry
     // estimates and a fully known cost. Remnants smaller than the matching tolerance do not count either way.
     const verified=moved.filter(l=>l.time&&!l.parts?.some(p=>p.entry||p.estimated)&&lotCost(l,c.history).cost!=null).reduce((s,l)=>s+l.quantity,0);
