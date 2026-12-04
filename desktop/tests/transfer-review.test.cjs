@@ -73,7 +73,7 @@ test('A purchase paid in two currencies keeps a verified cost only when the exch
   const a=c('a',[movement('out','BTC',-.5,0,{txid:'h'})],{},[{...buy('buy','BTC','TRY',.5,1e6,-60),fees:[{asset:'USD',amount:5}]}]);if(rates)a.history.fx['USD:2026-09-01']={rates};
   const connections=[a,c('b',[movement('in','BTC',.5,30,{txid:'h'})],{balances:[bal('BTC',.5)]})],[lot]=linkedHoldings(connections).filter(h=>h.connectionId==='b');
   assert.equal(rowsOf(connections,'b:in').effect,'moves-'+expected);assert.equal(lot.purchaseTime,at(-60));
-  if(rates){near(lot.cost,1e6+5*40);assert.equal(lot.costStatus,null);}else{assert.equal(lot.cost,null);assert.equal(lot.costStatus,'Original payment currency cost is not fully known');}
+  if(rates){near(lot.cost,1e6+5*40);assert.equal(lot.costStatus,null);}else{assert.equal(lot.cost,null);assert.equal(lot.costStatus,'Historical FX for the purchase date has not loaded yet');}
  }
 });
 

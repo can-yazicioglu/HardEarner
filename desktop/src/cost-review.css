@@ -1,0 +1,42 @@
+/* Missing costs review in Holdings. Theme colours come from the shared theme variables. */
+.cost-review{margin-top:20px}
+.cost-review-bar{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;background:var(--yellow-soft);border:1px solid var(--border);border-radius:9px;color:var(--muted);font-size:12px}
+.cost-review-bar>svg{flex:none;margin-top:2px;color:var(--yellow)}
+.cost-review-summary{flex:1;min-width:0}
+.cost-review-summary h2{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--text)}
+.cost-review-summary p{margin:0;line-height:1.6}
+.cost-review-summary p span{display:inline-block;margin-right:16px}
+.cost-review-summary strong{color:var(--text);font-weight:600}
+.cost-review-toggle{flex:none;align-self:center}
+.cost-review-toggle svg{transition:transform .18s ease}
+.cost-review-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.cost-review-groups{margin-top:10px;padding:4px 20px 12px;background:var(--panel);border:1px solid var(--border);border-radius:9px}
+.cost-review-intro{margin:14px 0 2px;color:var(--muted);font-size:12px;line-height:1.5}
+.cost-review-group{padding:16px 0;border-bottom:1px solid var(--border)}
+.cost-review-group:last-child{border-bottom:0}
+.cost-review-reason{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.cost-review-reason h3{margin:0;font-size:13px;font-weight:600;line-height:1.45;color:var(--text)}
+.cost-review-reason p{display:flex;flex:none;gap:14px;margin:0;color:var(--muted);font-size:11px;white-space:nowrap}
+.cost-review-advice{max-width:760px;margin:6px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+.cost-review-place{margin-top:4px}
+.cost-review-holdings{margin:10px 0 0;padding:0;list-style:none}
+.cost-review-holdings li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--border)}
+.cost-review-holding{display:flex;flex:1;flex-direction:column;gap:2px;min-width:0}
+.cost-review-holding strong{color:var(--text);font-size:12px;font-weight:500;overflow-wrap:anywhere}
+.cost-review-holding small,.cost-review-value small{color:var(--quiet);font-size:10px}
+.cost-review-value{display:flex;flex-direction:column;align-items:flex-end;gap:2px;min-width:110px;text-align:right}
+.cost-review-value strong{color:var(--text);font-size:12px}
+.cost-review-holdings .button{flex:none;min-height:32px;padding:6px 12px}
+/* Light theme: the shared pink accents and dark badges are too faint on white, so the review uses the theme accent. */
+[data-theme=light] .cost-review :is(.holding-source,.text-button){color:var(--yellow)}
+[data-theme=light] .cost-review .asset-badge{background:var(--yellow-soft);border-color:var(--border);color:var(--yellow)}
+[data-theme=light] .cost-review .text-button:hover{text-decoration:underline}
+/* Phones: the summary, each reason and each holding stack instead of scrolling sideways. */
+@media(max-width:700px){.cost-review-bar{flex-wrap:wrap}.cost-review-summary{flex-basis:calc(100% - 27px)}.cost-review-toggle{width:100%}
+.cost-review-groups{padding:2px 14px 10px}
+.cost-review-reason{flex-direction:column;gap:4px}.cost-review-reason p{flex-wrap:wrap;white-space:normal}
+/* Each holding: its badge and name, then its value and action under the name. A long action
+   label wraps instead of running into the value. */
+.cost-review-holdings li{display:grid;grid-template-columns:auto max-content minmax(0,1fr);grid-template-areas:"badge name name" ". value action";align-items:center;gap:6px 12px}
+.cost-review-holdings li>.asset-badge{grid-area:badge}.cost-review-holding{grid-area:name}.cost-review-holdings li>.button{grid-area:action;justify-self:end;white-space:normal}
+.cost-review-value{grid-area:value;align-items:flex-start;min-width:0;text-align:left}}

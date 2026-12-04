@@ -43,7 +43,7 @@ export function TransferReview({connections,hidden}){
  const when=time=>Number.isFinite(time)?new Date(time).toLocaleString(getLocale(),{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
  const rows=filter==='all'?review.rows:review.rows.filter(r=>r.status===filter);
  // Explicit roles keep the table readable to screen readers when phones show each row as a card.
- return <section className="panel transfer-review" aria-label={tr('Transfer review')}>
+ return <section className="panel transfer-review" aria-label={tr('Transfer review')} tabIndex={-1}>
   <div className="panel-heading"><div><h2>{tr('Transfer review')}</h2><p>{tr('Deposits and withdrawals in your connected accounts. Each record shows whether it was linked to the same transfer in another of your accounts, and if not, why. A linked transfer carries its cost history with it.')}</p></div></div>
   <div className="tabs transfer-filters" role="group" aria-label={tr('Show transfers')}>{FILTERS.map(([id,label])=><button key={id} className={filter===id?'selected':''} aria-pressed={filter===id} onClick={()=>{setFilter(id);setLimit(50)}}>{tr(label)} ({id==='all'?review.rows.length:review.counts[id]})</button>)}</div>
   {rows.length?<div className="table-wrap"><table role="table"><thead role="rowgroup"><tr role="row">{['Date / time','Account','Transfer','Quantity','Result'].map(h=><th role="columnheader" key={h}>{tr(h)}</th>)}</tr></thead><tbody role="rowgroup">{rows.slice(0,limit).map(r=><tr role="row" key={r.key} data-status={r.status}>

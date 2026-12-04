@@ -2246,13 +2246,6 @@
     "fr": "Les estimations utilisent les cours, vos frais et les écarts des métaux ; hors glissement et impôts.",
     "de": "Schätzungen nutzen Kurse, Gebühren und Metallspannen; Slippage und Steuern sind ausgeschlossen."
   },
-  "Profit/loss covers only lots with both a cost basis and sale estimate. Add missing costs to complete it.": {
-    "tr": "Kâr/zarar yalnızca maliyeti ve satış tahmini bilinen alımları kapsar. Eksik maliyetleri ekle.",
-    "es": "La ganancia/pérdida solo incluye lotes con coste y venta estimada conocidos. Añade los costes que faltan.",
-    "ru": "Прибыль/убыток учитывает только покупки с известными затратами и оценкой продажи. Добавьте недостающие затраты.",
-    "fr": "Le gain/perte couvre seulement les lots au coût et à la vente estimée connus. Complétez les coûts manquants.",
-    "de": "Gewinn/Verlust umfasst nur Käufe mit bekannten Kosten und Verkaufsschätzung. Ergänze fehlende Kosten."
-  },
   "Public market prices remain visible.": {
     "tr": "Piyasa fiyatları görünür kalır.",
     "es": "Los precios públicos siguen visibles.",
@@ -4593,7 +4586,11 @@
     "tr": "Alış maliyetini incele"
   },
   "Add purchase details": {
-    "tr": "Alış bilgisi ekle"
+    "tr": "Alış bilgisi ekle",
+    "es": "Añadir datos de compra",
+    "ru": "Добавить данные о покупке",
+    "fr": "Ajouter les détails d’achat",
+    "de": "Kaufdaten hinzufügen"
   },
   "Physical": {
     "tr": "Fiziksel",
@@ -4647,31 +4644,67 @@
     "tr": "Saklama şekli"
   },
   "Purchase details": {
-    "tr": "Alış bilgileri"
+    "tr": "Alış bilgileri",
+    "es": "Datos de compra",
+    "ru": "Данные о покупке",
+    "fr": "Détails d’achat",
+    "de": "Kaufdaten"
   },
   "Add cost information to this connected balance, without adding more money.": {
-    "tr": "Yeni bir bakiye eklemeden, bu bağlı varlığın alış bilgilerini tamamla."
+    "tr": "Yeni bir bakiye eklemeden, bu bağlı varlığın alış bilgilerini tamamla.",
+    "es": "Añade información de coste a este saldo conectado sin añadir más dinero.",
+    "ru": "Добавьте сведения о стоимости к этому подключённому балансу, не добавляя новых денег.",
+    "fr": "Ajoutez des informations de coût à ce solde connecté, sans ajouter d’argent.",
+    "de": "Ergänze Kosteninformationen zu diesem verbundenen Bestand, ohne Geld hinzuzufügen."
   },
   "Current quantity": {
-    "tr": "Mevcut miktar"
+    "tr": "Mevcut miktar",
+    "es": "Cantidad actual",
+    "ru": "Текущее количество",
+    "fr": "Quantité actuelle",
+    "de": "Aktuelle Menge"
   },
   "Enter the total cost of the amount you still hold, including purchase fees. Use your exchange receipt. This is a manual cost record, not an imported trade.": {
-    "tr": "Elinde kalan miktarın, alış komisyonları dahil toplam maliyetini gir. Borsa dekontunu kullan. Bu bilgi elle kaydedilir; borsadan alınmış bir işlem kaydı değildir."
+    "tr": "Elinde kalan miktarın, alış komisyonları dahil toplam maliyetini gir. Borsa dekontunu kullan. Bu bilgi elle kaydedilir; borsadan alınmış bir işlem kaydı değildir.",
+    "es": "Introduce el coste total de la cantidad que aún tienes, incluidas las comisiones de compra. Usa el comprobante de la plataforma. Es un registro de coste manual, no una operación importada.",
+    "ru": "Укажите общую стоимость количества, которое у вас осталось, включая комиссии за покупку. Используйте подтверждение сделки от биржи. Это запись о стоимости, введённая вручную, а не импортированная сделка.",
+    "fr": "Saisissez le coût total de la quantité que vous détenez encore, frais d’achat compris. Utilisez le justificatif de la plateforme. Il s’agit d’un coût saisi manuellement, pas d’une opération importée.",
+    "de": "Gib die Gesamtkosten der Menge ein, die du noch hältst, einschließlich Kaufgebühren. Nutze den Beleg der Börse. Dies ist ein manueller Kosteneintrag, kein importierter Trade."
   },
   "Remaining purchase cost": {
-    "tr": "Kalan miktarın alış maliyeti"
+    "tr": "Kalan miktarın alış maliyeti",
+    "es": "Coste de compra restante",
+    "ru": "Оставшаяся стоимость покупки",
+    "fr": "Coût d’achat restant",
+    "de": "Verbleibende Kaufkosten"
   },
   "Cost currency": {
-    "tr": "Maliyetin para birimi"
+    "tr": "Maliyetin para birimi",
+    "es": "Moneda del coste",
+    "ru": "Валюта стоимости",
+    "fr": "Devise du coût",
+    "de": "Kostenwährung"
   },
   "If this balance changes, these details must be reviewed again. Automatic transaction imports continue.": {
-    "tr": "Bakiye değişirse bu bilgileri yeniden kontrol etmen gerekir. Otomatik işlem aktarımı devam eder."
+    "tr": "Bakiye değişirse bu bilgileri yeniden kontrol etmen gerekir. Otomatik işlem aktarımı devam eder.",
+    "es": "Si este saldo cambia, habrá que revisar de nuevo estos datos. Las importaciones automáticas de transacciones continúan.",
+    "ru": "Если этот баланс изменится, данные нужно будет проверить снова. Автоматический импорт операций продолжается.",
+    "fr": "Si ce solde change, ces détails devront être revus. Les imports automatiques de transactions continuent.",
+    "de": "Wenn sich dieser Bestand ändert, müssen diese Daten erneut geprüft werden. Automatische Transaktionsimporte laufen weiter."
   },
   "Use imported history again": {
-    "tr": "Yeniden aktarılan geçmişi kullan"
+    "tr": "Yeniden aktarılan geçmişi kullan",
+    "es": "Volver a usar el historial importado",
+    "ru": "Снова использовать импортированную историю",
+    "fr": "Utiliser à nouveau l’historique importé",
+    "de": "Importierten Verlauf wieder verwenden"
   },
   "Save purchase details": {
-    "tr": "Alış bilgilerini kaydet"
+    "tr": "Alış bilgilerini kaydet",
+    "es": "Guardar datos de compra",
+    "ru": "Сохранить данные о покупке",
+    "fr": "Enregistrer les détails d’achat",
+    "de": "Kaufdaten speichern"
   },
   "Manually entered purchase details": {
     "tr": "Elle girilen alış bilgileri",
@@ -4695,16 +4728,32 @@
     "de": "Der Bestand hat sich geändert. Prüfe deine manuell eingegebenen Kaufdaten."
   },
   "This asset is no longer in the connected account.": {
-    "tr": "Bu varlık artık bağlı hesapta bulunmuyor."
+    "tr": "Bu varlık artık bağlı hesapta bulunmuyor.",
+    "es": "Este activo ya no está en la cuenta conectada.",
+    "ru": "Этого актива больше нет на подключённом счёте.",
+    "fr": "Cet actif n’est plus dans le compte connecté.",
+    "de": "Dieser Vermögenswert ist nicht mehr im verbundenen Konto."
   },
   "The balance changed. Refresh and enter the purchase details again.": {
-    "tr": "Bakiye değişti. Yenile ve alış bilgilerini tekrar gir."
+    "tr": "Bakiye değişti. Yenile ve alış bilgilerini tekrar gir.",
+    "es": "El saldo ha cambiado. Actualiza e introduce de nuevo los datos de compra.",
+    "ru": "Баланс изменился. Обновите и введите данные о покупке заново.",
+    "fr": "Le solde a changé. Actualisez et saisissez à nouveau les détails d’achat.",
+    "de": "Der Bestand hat sich geändert. Aktualisiere und gib die Kaufdaten erneut ein."
   },
   "Enter a valid purchase cost and currency.": {
-    "tr": "Geçerli bir alış maliyeti ve para birimi gir."
+    "tr": "Geçerli bir alış maliyeti ve para birimi gir.",
+    "es": "Introduce un coste de compra y una moneda válidos.",
+    "ru": "Введите корректную стоимость покупки и валюту.",
+    "fr": "Saisissez un coût d’achat et une devise valides.",
+    "de": "Gib gültige Kaufkosten und eine gültige Währung ein."
   },
   "Enter a valid purchase date, today or earlier.": {
-    "tr": "Bugün veya daha önceki geçerli bir alış tarihi gir."
+    "tr": "Bugün veya daha önceki geçerli bir alış tarihi gir.",
+    "es": "Introduce una fecha de compra válida, de hoy o anterior.",
+    "ru": "Введите корректную дату покупки, сегодняшнюю или более раннюю.",
+    "fr": "Saisissez une date d’achat valide, aujourd’hui ou antérieure.",
+    "de": "Gib ein gültiges Kaufdatum ein, heute oder früher."
   },
   "Automatic transaction history": {
     "tr": "Otomatik işlem geçmişi"
@@ -4781,7 +4830,11 @@
     "tr": "Takip başlangıcı:"
   },
   "This provider currently returns balances only. Purchase history cannot be imported yet.": {
-    "tr": "Bu sağlayıcıdan şu anda yalnızca bakiye alınabiliyor. Alış geçmişi henüz aktarılamıyor."
+    "tr": "Bu sağlayıcıdan şu anda yalnızca bakiye alınabiliyor. Alış geçmişi henüz aktarılamıyor.",
+    "es": "Por ahora este proveedor solo devuelve saldos. Todavía no se puede importar el historial de compras.",
+    "ru": "Этот провайдер сейчас передаёт только балансы. Импорт истории покупок пока недоступен.",
+    "fr": "Ce fournisseur ne renvoie pour l’instant que les soldes. L’historique des achats ne peut pas encore être importé.",
+    "de": "Dieser Anbieter liefert derzeit nur Bestände. Der Kaufverlauf kann noch nicht importiert werden."
   },
   "Current holding period": {
     "tr": "Mevcut birikim dönemi"
@@ -6777,5 +6830,222 @@
     "ru": "Подключённый счёт",
     "fr": "Compte connecté",
     "de": "Verbundenes Konto"
+  },
+  "Purchase cost marked as unknown": {
+    "tr": "Alış maliyeti bilinmiyor olarak işaretlendi",
+    "es": "Coste de compra marcado como desconocido",
+    "ru": "Стоимость покупки отмечена как неизвестная",
+    "fr": "Coût d’achat indiqué comme inconnu",
+    "de": "Kaufkosten als unbekannt markiert"
+  },
+  "Historical FX for the purchase date is unavailable": {
+    "tr": "Alış tarihi için tarihsel kur alınamadı",
+    "es": "El cambio histórico de la fecha de compra no está disponible",
+    "ru": "Исторический курс на дату покупки недоступен",
+    "fr": "Le taux historique à la date d’achat est indisponible",
+    "de": "Der historische Kurs zum Kaufdatum ist nicht verfügbar"
+  },
+  "Historical FX for the purchase date has not loaded yet": {
+    "tr": "Alış tarihi için tarihsel kur henüz yüklenmedi",
+    "es": "El cambio histórico de la fecha de compra aún no se ha cargado",
+    "ru": "Исторический курс на дату покупки ещё не загружен",
+    "fr": "Le taux historique à la date d’achat n’est pas encore chargé",
+    "de": "Der historische Kurs zum Kaufdatum ist noch nicht geladen"
+  },
+  "Current exchange rate is unavailable": {
+    "tr": "Güncel döviz kuru alınamadı",
+    "es": "El tipo de cambio actual no está disponible",
+    "ru": "Текущий курс валюты недоступен",
+    "fr": "Le taux de change actuel est indisponible",
+    "de": "Der aktuelle Wechselkurs ist nicht verfügbar"
+  },
+  "No purchase records explain this cost yet": {
+    "tr": "Bu maliyeti açıklayan bir alış kaydı henüz yok",
+    "es": "Todavía no hay registros de compra que expliquen este coste",
+    "ru": "Пока нет записей о покупке, которые объясняют эту стоимость",
+    "fr": "Aucun enregistrement d’achat n’explique encore ce coût",
+    "de": "Bisher erklären keine Kaufeinträge diese Kosten"
+  },
+  "If you have the receipt, add the purchase details from it.": {
+    "tr": "Dekontun varsa alış bilgilerini ona bakarak ekle.",
+    "es": "Si tienes el comprobante, añade los datos de compra que figuran en él.",
+    "ru": "Если у вас есть подтверждение сделки, добавьте данные о покупке из него.",
+    "fr": "Si vous avez le justificatif, ajoutez les détails d’achat qu’il indique.",
+    "de": "Wenn du den Beleg hast, füge die Kaufdaten daraus hinzu."
+  },
+  "Coins from another connected account bring their cost when the transfer is linked. Transfer review shows which deposits were linked and why others were not. For coins bought elsewhere, add the purchase details from your receipt.": {
+    "tr": "Başka bir bağlı hesaptan gelen coinler, transfer eşleştiğinde maliyetlerini de getirir. Transfer incelemesi hangi yatırmaların eşleştiğini ve diğerlerinin neden eşleşmediğini gösterir. Başka bir yerden alınan coinler için alış bilgilerini dekontuna bakarak ekle.",
+    "es": "Las monedas que llegan de otra cuenta conectada traen su coste cuando la transferencia queda vinculada. La revisión de transferencias muestra qué depósitos se vincularon y por qué otros no. Para monedas compradas en otro lugar, añade los datos de compra de tu comprobante.",
+    "ru": "Монеты из другого подключённого счёта переносят свою стоимость, когда перевод связан. Проверка переводов показывает, какие пополнения были связаны и почему другие нет. Для монет, купленных в другом месте, добавьте данные о покупке из подтверждения сделки.",
+    "fr": "Les unités crypto venant d’un autre compte connecté conservent leur coût lorsque le transfert est rapproché. La vérification des transferts indique quels dépôts ont été rapprochés et pourquoi les autres ne l’ont pas été. Pour celles achetées ailleurs, ajoutez les détails d’achat de votre justificatif.",
+    "de": "Coins aus einem anderen verbundenen Konto bringen ihre Kosten mit, wenn der Transfer verknüpft ist. Die Transferprüfung zeigt, welche Einzahlungen verknüpft wurden und warum andere nicht. Für anderswo gekaufte Coins füge die Kaufdaten aus deinem Beleg hinzu."
+  },
+  "Part of this balance is not explained by the imported records. Import older history in Purchases where the account offers it, or add the purchase details from your receipt.": {
+    "tr": "Bu bakiyenin bir kısmı aktarılan kayıtlarla açıklanmıyor. Hesap sunuyorsa Alımlar sekmesinden daha eski alışları getir ya da alış bilgilerini dekontuna bakarak ekle.",
+    "es": "Parte de este saldo no se explica con los registros importados. Importa el historial anterior en Compras si la cuenta lo permite, o añade los datos de compra de tu comprobante.",
+    "ru": "Часть этого баланса не объясняется импортированными записями. Импортируйте более раннюю историю на вкладке «Покупки», если счёт это позволяет, или добавьте данные о покупке из подтверждения сделки.",
+    "fr": "Une partie de ce solde n’est pas expliquée par les enregistrements importés. Importez l’historique plus ancien dans Achats si le compte le permet, ou ajoutez les détails d’achat de votre justificatif.",
+    "de": "Ein Teil dieses Bestands wird von den importierten Einträgen nicht erklärt. Importiere älteren Verlauf unter Käufe, wenn das Konto es anbietet, oder füge die Kaufdaten aus deinem Beleg hinzu."
+  },
+  "Sync the account again in Connections. The cost can appear once its history and balances have fully loaded.": {
+    "tr": "Hesabı Bağlantılar sekmesinde yeniden eşitle. Geçmişi ve bakiyeleri tamamen yüklendiğinde maliyet görünebilir.",
+    "es": "Vuelve a sincronizar la cuenta en Conexiones. El coste puede aparecer cuando su historial y sus saldos se hayan cargado por completo.",
+    "ru": "Синхронизируйте счёт ещё раз на вкладке «Подключения». Стоимость может появиться, когда история и балансы загрузятся полностью.",
+    "fr": "Synchronisez à nouveau le compte dans Connexions. Le coût pourra apparaître une fois son historique et ses soldes entièrement chargés.",
+    "de": "Synchronisiere das Konto unter Verbindungen erneut. Die Kosten können erscheinen, sobald Verlauf und Bestände vollständig geladen sind."
+  },
+  "They were bought with an asset whose own cost is not fully known, such as coins received by transfer. Add the purchase details from your receipt to complete their cost.": {
+    "tr": "Kendi maliyeti tam bilinmeyen bir varlıkla, örneğin transferle gelen coinlerle alındılar. Maliyetlerini tamamlamak için alış bilgilerini dekontuna bakarak ekle.",
+    "es": "Se compraron con un activo cuyo propio coste no se conoce por completo, como monedas recibidas por transferencia. Añade los datos de compra de tu comprobante para completar su coste.",
+    "ru": "Они куплены за актив, собственная стоимость которого известна не полностью, например за монеты, полученные переводом. Добавьте данные о покупке из подтверждения сделки, чтобы дополнить их стоимость.",
+    "fr": "Ils ont été achetés avec un actif dont le coût n’est pas entièrement connu, comme des unités crypto reçues par transfert. Ajoutez les détails d’achat de votre justificatif pour compléter leur coût.",
+    "de": "Sie wurden mit einem Vermögenswert gekauft, dessen eigene Kosten nicht vollständig bekannt sind, etwa per Transfer erhaltene Coins. Füge die Kaufdaten aus deinem Beleg hinzu, um ihre Kosten zu vervollständigen."
+  },
+  "Update the purchase details you entered so they match the current balance.": {
+    "tr": "Girdiğin alış bilgilerini güncel bakiyeyle eşleşecek şekilde güncelle.",
+    "es": "Actualiza los datos de compra que introdujiste para que coincidan con el saldo actual.",
+    "ru": "Обновите введённые данные о покупке, чтобы они соответствовали текущему балансу.",
+    "fr": "Mettez à jour les détails d’achat saisis pour qu’ils correspondent au solde actuel.",
+    "de": "Aktualisiere deine eingegebenen Kaufdaten, damit sie zum aktuellen Bestand passen."
+  },
+  "Edit the lot to enter what you paid.": {
+    "tr": "Ödediğin tutarı girmek için alımı düzenle.",
+    "es": "Edita el lote para introducir lo que pagaste.",
+    "ru": "Измените лот и укажите, сколько вы заплатили.",
+    "fr": "Modifiez le lot pour saisir ce que vous avez payé.",
+    "de": "Bearbeite den Kauf und gib ein, was du bezahlt hast."
+  },
+  "Open the editor and save again to retry historical FX. The lot details still show the cost in the currency you paid in.": {
+    "tr": "Tarihsel kuru yeniden denemek için düzenleyiciyi açıp tekrar kaydet. Alım ayrıntıları maliyeti ödediğin para biriminde göstermeye devam eder.",
+    "es": "Abre el editor y guarda de nuevo para reintentar el tipo de cambio histórico. Los detalles del lote siguen mostrando el coste en la moneda en que pagaste.",
+    "ru": "Откройте редактор и сохраните ещё раз, чтобы повторно запросить исторический курс. В деталях лота стоимость по-прежнему показана в валюте оплаты.",
+    "fr": "Ouvrez l’éditeur et enregistrez à nouveau pour réessayer le taux historique. Les détails du lot indiquent toujours le coût dans la devise de paiement.",
+    "de": "Öffne den Editor und speichere erneut, um den historischen Kurs neu abzurufen. Die Kaufdetails zeigen die Kosten weiterhin in der Währung, in der du bezahlt hast."
+  },
+  "Each sync loads historical FX for imported purchases, a few dates at a time. Sync the account again in Connections. The cost appears once the rate for the purchase date has loaded.": {
+    "tr": "Aktarılan alışların tarihsel kurları her eşitlemede birkaç tarih için yüklenir. Hesabı Bağlantılar sekmesinde yeniden eşitle. Alış tarihinin kuru yüklendiğinde maliyet görünür.",
+    "es": "Cada sincronización carga tipos de cambio históricos para las compras importadas, unas pocas fechas cada vez. Vuelve a sincronizar la cuenta en Conexiones. El coste aparece cuando se haya cargado el tipo de la fecha de compra.",
+    "ru": "Каждая синхронизация загружает исторические курсы для импортированных покупок, по несколько дат за раз. Синхронизируйте счёт ещё раз на вкладке «Подключения». Стоимость появится, когда загрузится курс на дату покупки.",
+    "fr": "Chaque synchronisation charge des taux historiques pour les achats importés, quelques dates à la fois. Synchronisez à nouveau le compte dans Connexions. Le coût apparaît une fois le taux de la date d’achat chargé.",
+    "de": "Jede Synchronisierung lädt historische Kurse für importierte Käufe, jeweils für einige Tage. Synchronisiere das Konto unter Verbindungen erneut. Die Kosten erscheinen, sobald der Kurs zum Kaufdatum geladen ist."
+  },
+  "Holdings converts this cost at today’s rate once the rate loads. Check your connection or try again later.": {
+    "tr": "Kur yüklendiğinde Varlıklar sayfası bu maliyeti bugünkü kurla çevirir. Bağlantını kontrol et veya daha sonra tekrar dene.",
+    "es": "La página Patrimonio convierte este coste al tipo de hoy en cuanto se cargue. Comprueba tu conexión o inténtalo más tarde.",
+    "ru": "Страница «Активы» пересчитает эту стоимость по сегодняшнему курсу, как только он загрузится. Проверьте подключение или повторите попытку позже.",
+    "fr": "La page Patrimoine convertit ce coût au taux du jour dès qu’il est chargé. Vérifiez votre connexion ou réessayez plus tard.",
+    "de": "Die Seite Vermögen rechnet diese Kosten zum heutigen Kurs um, sobald er geladen ist. Prüfe deine Verbindung oder versuche es später erneut."
+  },
+  "Currency balances have no purchase cost to add.": {
+    "tr": "Nakit bakiyeler için eklenecek bir alış maliyeti yoktur.",
+    "es": "Los saldos en divisas no tienen un coste de compra que añadir.",
+    "ru": "Для валютных остатков нет стоимости покупки, которую можно добавить.",
+    "fr": "Les soldes en devises n’ont pas de coût d’achat à ajouter.",
+    "de": "Für Währungsguthaben gibt es keine Kaufkosten zum Hinzufügen."
+  },
+  "Negative balance": {
+    "tr": "Negatif bakiye",
+    "es": "Saldo negativo",
+    "ru": "Отрицательный баланс",
+    "fr": "Solde négatif",
+    "de": "Negativer Saldo"
+  },
+  "A negative balance is an amount owed, so it has no purchase cost to add.": {
+    "tr": "Negatif bakiye borçlu olunan bir tutardır, bu yüzden eklenecek bir alış maliyeti yoktur.",
+    "es": "Un saldo negativo es una cantidad adeudada, así que no tiene un coste de compra que añadir.",
+    "ru": "Отрицательный баланс означает задолженность, поэтому у него нет стоимости покупки, которую можно добавить.",
+    "fr": "Un solde négatif est un montant dû, il n’a donc pas de coût d’achat à ajouter.",
+    "de": "Ein negativer Saldo ist ein geschuldeter Betrag, daher gibt es keine Kaufkosten zum Hinzufügen."
+  },
+  "Invalid asset symbol.": {
+    "tr": "Geçersiz varlık sembolü.",
+    "es": "Símbolo de activo no válido.",
+    "ru": "Недопустимый символ актива.",
+    "fr": "Symbole d’actif non valide.",
+    "de": "Ungültiges Symbol für den Vermögenswert."
+  },
+  "Connection not found.": {
+    "tr": "Bağlantı bulunamadı.",
+    "es": "No se encontró la conexión.",
+    "ru": "Подключение не найдено.",
+    "fr": "Connexion introuvable.",
+    "de": "Verbindung nicht gefunden."
+  },
+  "Open Purchase log for this holding on the Assets tab to see the records behind it.": {
+    "tr": "Arkasındaki kayıtları görmek için Varlıklar sekmesinde bu varlığın Alış / satış kayıtlarını aç.",
+    "es": "Abre el Registro de compras de esta posición en la pestaña Activos para ver los registros que hay detrás.",
+    "ru": "Откройте «Журнал покупок» этой позиции на вкладке «Активы», чтобы увидеть записи, на которых она основана.",
+    "fr": "Ouvrez le Journal des achats de cette position dans l’onglet Actifs pour voir les enregistrements correspondants.",
+    "de": "Öffne auf dem Tab Vermögenswerte das Kaufprotokoll dieser Position, um die zugrunde liegenden Einträge zu sehen."
+  },
+  "Missing costs": {
+    "tr": "Eksik maliyetler",
+    "es": "Costes que faltan",
+    "ru": "Неизвестная стоимость",
+    "fr": "Coûts manquants",
+    "de": "Fehlende Kosten"
+  },
+  "Lots without a known cost": {
+    "tr": "Maliyeti bilinmeyen alımlar",
+    "es": "Lotes sin coste conocido",
+    "ru": "Лоты без известной стоимости",
+    "fr": "Lots sans coût connu",
+    "de": "Käufe ohne bekannte Kosten"
+  },
+  "Tracked capital and profit/loss leave these lots out.": {
+    "tr": "Takip edilen sermaye ve kâr/zarar bu alımları kapsamaz.",
+    "es": "El capital en seguimiento y la ganancia/pérdida no incluyen estos lotes.",
+    "ru": "Отслеживаемый капитал и прибыль/убыток не учитывают эти лоты.",
+    "fr": "Le capital suivi et le gain/perte n’incluent pas ces lots.",
+    "de": "Erfasstes Kapital und Gewinn/Verlust lassen diese Käufe außen vor."
+  },
+  "Review missing costs": {
+    "tr": "Eksik maliyetleri incele",
+    "es": "Revisar costes que faltan",
+    "ru": "Проверить неизвестную стоимость",
+    "fr": "Examiner les coûts manquants",
+    "de": "Fehlende Kosten prüfen"
+  },
+  "Lots are grouped by why their cost is unknown, with what can complete it.": {
+    "tr": "Alımlar, maliyetlerinin neden bilinmediğine göre gruplanır. Her grupta maliyeti neyin tamamlayabileceği yazar.",
+    "es": "Los lotes se agrupan según el motivo por el que se desconoce su coste, con lo que puede completarlo.",
+    "ru": "Лоты сгруппированы по причине, по которой их стоимость неизвестна, с указанием того, что может её дополнить.",
+    "fr": "Les lots sont regroupés selon la raison pour laquelle leur coût est inconnu, avec ce qui peut le compléter.",
+    "de": "Die Käufe sind danach gruppiert, warum ihre Kosten unbekannt sind, mit dem, was sie vervollständigen kann."
+  },
+  "Lots": {
+    "tr": "Alım sayısı",
+    "es": "Lotes",
+    "ru": "Лоты",
+    "fr": "Lots",
+    "de": "Käufe"
+  },
+  "Open Transfer review": {
+    "tr": "Transfer incelemesini aç",
+    "es": "Abrir la revisión de transferencias",
+    "ru": "Открыть проверку переводов",
+    "fr": "Ouvrir la vérification des transferts",
+    "de": "Transferprüfung öffnen"
+  },
+  "Open Purchases": {
+    "tr": "Alımlar sekmesini aç",
+    "es": "Abrir Compras",
+    "ru": "Открыть «Покупки»",
+    "fr": "Ouvrir Achats",
+    "de": "Käufe öffnen"
+  },
+  "Show all": {
+    "tr": "Tümünü göster",
+    "es": "Mostrar todos",
+    "ru": "Показать все",
+    "fr": "Tout afficher",
+    "de": "Alle anzeigen"
+  },
+  "Show fewer": {
+    "tr": "Daha az göster",
+    "es": "Mostrar menos",
+    "ru": "Показать меньше",
+    "fr": "Afficher moins",
+    "de": "Weniger anzeigen"
   }
 }

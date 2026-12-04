@@ -1,5 +1,7 @@
 /* Transfer review on Purchases. Theme colours come from the shared theme variables. */
 .transfer-review{margin-bottom:24px}
+/* The missing costs review moves focus here. Only keyboard focus is outlined. */
+.transfer-review:focus{outline:none}.transfer-review:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
 .transfer-review .transfer-filters{flex-wrap:wrap;width:fit-content;max-width:calc(100% - 48px);margin:0 24px 16px}
 .transfer-review td{vertical-align:top;white-space:normal}
 .transfer-review td p{margin:7px 0 0;min-width:220px;max-width:430px;line-height:1.5}
