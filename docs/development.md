@@ -24,7 +24,7 @@ The root has no dependency installation of its own. Setup runs `npm ci` separate
 | `npm run start:desktop` | Launches Windows Electron with a separate development profile. |
 | `npm run demo:web` | Starts the local, temporary web test harness at `http://127.0.0.1:8794`. |
 | `npm test` | Runs desktop and web unit/integration tests, preparing the test Worker first. |
-| `npm run test:web-ui` | Starts and stops its own local server, then runs eight suites in both Chromium and WebKit. |
+| `npm run test:web-ui` | Starts and stops its own local server, then runs nine suites in both Chromium and WebKit. |
 | `npm run test:desktop-ui` | Runs three Electron UI suites with synthetic providers and separate temporary profiles. |
 
 Prepare browser engines with:
@@ -49,11 +49,11 @@ Neither tests nor CI deploy the website, sign packages, submit to Microsoft or m
 
 ## Test coverage
 
-The current source contains 254 desktop/core tests and 32 web tests. Coverage includes money validation, acquisition lots, transfer matching and its review explanations, the cost explanations in Holdings and the translations of its summary, table and lot details, fees, provider response parsing, Kraken retries and legacy asset names, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
+The current source contains 264 desktop/core tests and 32 web tests. Coverage includes money validation, acquisition lots, transfer matching and its review explanations, the cost explanations in Holdings and the translations of its summary, table and lot details, the missing costs review with the step for every reason and its translations, fees, provider response parsing, Kraken retries and legacy asset names, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
 
 Research tests also cover funding percentages, open-interest side basis and history, ETF revisions, public-position changes, rate-limit isolation, liquidations, encrypted research settings and metric-alert cooldowns.
 
-Browser suites cover cross-device vault saves, separate identities, wrong-password rejection, encrypted backup/restore, password rotation, in-flight lock safety, visible pen/line drawings, streamed candle updates, alerts, securities, transfer review and responsive navigation. Test evidence establishes behaviour against fixtures, not continuous live-provider availability.
+Browser suites cover cross-device vault saves, separate identities, wrong-password rejection, encrypted backup/restore, password rotation, in-flight lock safety, visible pen/line drawings, streamed candle updates, alerts, securities, transfer review, the missing costs review in both themes and responsive navigation. Test evidence establishes behaviour against fixtures, not continuous live-provider availability.
 
 ## Dependency changes
 

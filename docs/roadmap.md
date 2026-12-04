@@ -8,6 +8,7 @@ HardEarner's vision is a simple place to manage a financial life spread across a
 - [x] Manual/physical holdings alongside supported account balances.
 - [x] Purchase logs, cost provenance, conversion evidence and fees for supported histories.
 - [x] Transfer review that shows which deposits and withdrawals were linked between connected accounts, and why others were not.
+- [x] A missing costs review in Holdings that groups lots without a known cost by reason, with the step that can complete each cost.
 - [x] Daily performance records and per-asset views.
 - [x] Chart drawings, streamed crypto updates, markers and price alerts.
 - [x] Stocks, ETFs and fund research with source-labelled data.
@@ -17,7 +18,7 @@ HardEarner's vision is a simple place to manage a financial life spread across a
 ## Next priorities
 
 - [ ] More complete, independently verified history coverage for each connector.
-- [ ] Reconciliation tools that clearly explain missing costs in Holdings.
+- [ ] Reconciliation tools that help complete missing costs, beyond explaining them in Holdings.
 - [ ] A reviewed migration and sync path between installed Windows data and web vaults.
 - [ ] More instrument, exchange and wallet-network coverage with accurate limitations.
 - [ ] Better onboarding, translation coverage and accessible mobile workflows.
