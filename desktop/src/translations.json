@@ -4892,7 +4892,11 @@
     "tr": "Bazı Kraken işlemlerinin kayıt biçimi henüz desteklenmiyor."
   },
   "Some Kraken transactions use an unsupported ledger asset.": {
-    "tr": "Bazı Kraken işlemlerindeki varlık türü henüz desteklenmiyor."
+    "tr": "Bazı Kraken işlemlerindeki varlık türü henüz desteklenmiyor.",
+    "es": "Algunas transacciones de Kraken usan un activo que aún no es compatible.",
+    "ru": "Некоторые транзакции Kraken используют неподдерживаемый актив.",
+    "fr": "Certaines transactions Kraken utilisent un actif non pris en charge.",
+    "de": "Einige Kraken-Transaktionen verwenden einen nicht unterstützten Vermögenswert."
   },
   "Kraken history is unavailable. Check API permissions and nonce settings.": {
     "tr": "Kraken geçmişi alınamıyor. API izinlerini ve nonce ayarlarını kontrol et."
@@ -5191,7 +5195,11 @@
     "tr": "Kraken bu API anahtarını reddetti. Anahtarın mevcut olduğunu, süresini ve IP kısıtlamalarını kontrol edip tekrar dene."
   },
   "Kraken temporarily locked API access after failed requests. HardEarner will wait 20 minutes before retrying.": {
-    "tr": "Kraken başarısız isteklerden sonra API erişimini geçici olarak kilitledi. HardEarner tekrar denemeden önce 20 dakika bekleyecek."
+    "tr": "Kraken başarısız isteklerden sonra API erişimini geçici olarak kilitledi. HardEarner tekrar denemeden önce 20 dakika bekleyecek.",
+    "es": "Kraken bloqueó temporalmente el acceso a la API tras varias solicitudes fallidas. HardEarner esperará 20 minutos antes de volver a intentarlo.",
+    "ru": "Kraken временно заблокировал доступ к API после неудачных запросов. HardEarner подождёт 20 минут, прежде чем повторить попытку.",
+    "fr": "Kraken a temporairement bloqué l’accès à l’API après des requêtes échouées. HardEarner attendra 20 minutes avant de réessayer.",
+    "de": "Kraken hat den API-Zugriff nach fehlgeschlagenen Anfragen vorübergehend gesperrt. HardEarner versucht es in 20 Minuten erneut."
   },
   "Kraken rate limit reached. Sync will retry after the cooldown.": {
     "tr": "Kraken istek sınırına ulaşıldı. Bekleme süresi dolunca eşitleme tekrar denenecek."
@@ -7047,5 +7055,159 @@
     "ru": "Показать меньше",
     "fr": "Afficher moins",
     "de": "Weniger anzeigen"
+  },
+  "Exchange time is unavailable.": {
+    "tr": "Borsa saati alınamadı.",
+    "es": "No se pudo obtener la hora de la plataforma.",
+    "ru": "Не удалось получить время биржи.",
+    "fr": "L’heure de la plateforme est indisponible.",
+    "de": "Die Börsenzeit ist nicht verfügbar."
+  },
+  "Funding history access was refused. Saved records are kept.": {
+    "tr": "Yatırma ve çekme geçmişine erişim reddedildi. Kayıtlı işlemler korunur.",
+    "es": "Se rechazó el acceso al historial de depósitos y retiros. Se conservan los registros guardados.",
+    "ru": "Доступ к истории пополнений и выводов отклонён. Сохранённые записи остаются.",
+    "fr": "L’accès à l’historique des dépôts et retraits a été refusé. Les données déjà enregistrées sont conservées.",
+    "de": "Der Zugriff auf den Ein- und Auszahlungsverlauf wurde verweigert. Gespeicherte Einträge bleiben erhalten."
+  },
+  "Funding history could not be read. Saved records are kept.": {
+    "tr": "Yatırma ve çekme geçmişi okunamadı. Kayıtlı işlemler korunur.",
+    "es": "No se pudo leer el historial de depósitos y retiros. Se conservan los registros guardados.",
+    "ru": "Не удалось прочитать историю пополнений и выводов. Сохранённые записи остаются.",
+    "fr": "L’historique des dépôts et retraits n’a pas pu être lu. Les données déjà enregistrées sont conservées.",
+    "de": "Der Ein- und Auszahlungsverlauf konnte nicht gelesen werden. Gespeicherte Einträge bleiben erhalten."
+  },
+  "Funding history is unavailable. Saved records are kept.": {
+    "tr": "Yatırma ve çekme geçmişine şu anda ulaşılamıyor. Kayıtlı işlemler korunur.",
+    "es": "El historial de depósitos y retiros no está disponible. Se conservan los registros guardados.",
+    "ru": "История пополнений и выводов недоступна. Сохранённые записи остаются.",
+    "fr": "L’historique des dépôts et retraits est indisponible. Les données déjà enregistrées sont conservées.",
+    "de": "Der Ein- und Auszahlungsverlauf ist nicht verfügbar. Gespeicherte Einträge bleiben erhalten."
+  },
+  "Funding history may be truncated. Saved records are kept.": {
+    "tr": "Yatırma ve çekme geçmişi eksik gelmiş olabilir. Kayıtlı işlemler korunur.",
+    "es": "Puede que el historial de depósitos y retiros esté incompleto. Se conservan los registros guardados.",
+    "ru": "История пополнений и выводов может быть неполной. Сохранённые записи остаются.",
+    "fr": "L’historique des dépôts et retraits est peut-être incomplet. Les données déjà enregistrées sont conservées.",
+    "de": "Der Ein- und Auszahlungsverlauf ist möglicherweise unvollständig. Gespeicherte Einträge bleiben erhalten."
+  },
+  "Funding history rate limit reached. Retry later.": {
+    "tr": "Yatırma ve çekme geçmişi için istek sınırına ulaşıldı. Daha sonra tekrar dene.",
+    "es": "Se alcanzó el límite de solicitudes del historial de depósitos y retiros. Inténtalo más tarde.",
+    "ru": "Достигнут лимит запросов к истории пополнений и выводов. Повторите позже.",
+    "fr": "Limite de requêtes atteinte pour l’historique des dépôts et retraits. Réessayez plus tard.",
+    "de": "Anfragelimit für den Ein- und Auszahlungsverlauf erreicht. Versuche es später erneut."
+  },
+  "Funding history will continue on the next sync.": {
+    "tr": "Yatırma ve çekme geçmişi sonraki eşitlemede devam edecek.",
+    "es": "El historial de depósitos y retiros continuará en la próxima sincronización.",
+    "ru": "История пополнений и выводов продолжит загружаться при следующей синхронизации.",
+    "fr": "L’historique des dépôts et retraits reprendra à la prochaine synchronisation.",
+    "de": "Der Ein- und Auszahlungsverlauf wird bei der nächsten Synchronisierung fortgesetzt."
+  },
+  "Funding pagination did not advance. Saved records are kept.": {
+    "tr": "Yatırma ve çekme geçmişinde sonraki sayfaya geçilemedi. Kayıtlı işlemler korunur.",
+    "es": "No se pudo pasar a la página siguiente del historial de depósitos y retiros. Se conservan los registros guardados.",
+    "ru": "Не удалось перейти к следующей странице истории пополнений и выводов. Сохранённые записи остаются.",
+    "fr": "Impossible de passer à la page suivante de l’historique des dépôts et retraits. Les données déjà enregistrées sont conservées.",
+    "de": "Die nächste Seite des Ein- und Auszahlungsverlaufs konnte nicht erreicht werden. Gespeicherte Einträge bleiben erhalten."
+  },
+  "Funding pagination identifiers are unavailable.": {
+    "tr": "Yatırma ve çekme geçmişinin sayfa bilgileri eksik.",
+    "es": "Faltan los identificadores de página del historial de depósitos y retiros.",
+    "ru": "Нет идентификаторов страниц истории пополнений и выводов.",
+    "fr": "Les identifiants de page de l’historique des dépôts et retraits sont indisponibles.",
+    "de": "Die Seitenkennungen des Ein- und Auszahlungsverlaufs fehlen."
+  },
+  "Funding storage limit reached.": {
+    "tr": "Yatırma ve çekme kayıtları için saklama sınırına ulaşıldı.",
+    "es": "Se alcanzó el límite de almacenamiento de depósitos y retiros.",
+    "ru": "Достигнут лимит хранения пополнений и выводов.",
+    "fr": "Limite de stockage des dépôts et retraits atteinte.",
+    "de": "Speichergrenze für Ein- und Auszahlungen erreicht."
+  },
+  "Incomplete Kraken funding history.": {
+    "tr": "Kraken yatırma ve çekme geçmişi eksik.",
+    "es": "Historial de depósitos y retiros de Kraken incompleto.",
+    "ru": "История пополнений и выводов Kraken неполная.",
+    "fr": "Historique des dépôts et retraits Kraken incomplet.",
+    "de": "Der Ein- und Auszahlungsverlauf von Kraken ist unvollständig."
+  },
+  "Incomplete funding history.": {
+    "tr": "Yatırma ve çekme geçmişi eksik.",
+    "es": "Historial de depósitos y retiros incompleto.",
+    "ru": "История пополнений и выводов неполная.",
+    "fr": "Historique des dépôts et retraits incomplet.",
+    "de": "Der Ein- und Auszahlungsverlauf ist unvollständig."
+  },
+  "Invalid funding amount.": {
+    "tr": "Geçersiz yatırma veya çekme tutarı.",
+    "es": "Importe de depósito o retiro no válido.",
+    "ru": "Неверная сумма пополнения или вывода.",
+    "fr": "Montant de dépôt ou de retrait invalide.",
+    "de": "Ungültiger Ein- oder Auszahlungsbetrag."
+  },
+  "Invalid funding asset.": {
+    "tr": "Geçersiz yatırma veya çekme varlığı.",
+    "es": "Activo de depósito o retiro no válido.",
+    "ru": "Неверный актив пополнения или вывода.",
+    "fr": "Actif de dépôt ou de retrait invalide.",
+    "de": "Ungültiger Vermögenswert bei einer Ein- oder Auszahlung."
+  },
+  "Invalid funding date.": {
+    "tr": "Geçersiz yatırma veya çekme tarihi.",
+    "es": "Fecha de depósito o retiro no válida.",
+    "ru": "Неверная дата пополнения или вывода.",
+    "fr": "Date de dépôt ou de retrait invalide.",
+    "de": "Ungültiges Datum einer Ein- oder Auszahlung."
+  },
+  "Invalid funding reference.": {
+    "tr": "Geçersiz yatırma veya çekme referansı.",
+    "es": "Referencia de depósito o retiro no válida.",
+    "ru": "Неверный идентификатор пополнения или вывода.",
+    "fr": "Référence de dépôt ou de retrait invalide.",
+    "de": "Ungültige Referenz einer Ein- oder Auszahlung."
+  },
+  "Kraken funding history may be truncated.": {
+    "tr": "Kraken yatırma ve çekme geçmişi eksik gelmiş olabilir.",
+    "es": "Puede que el historial de depósitos y retiros de Kraken esté incompleto.",
+    "ru": "История пополнений и выводов Kraken может быть неполной.",
+    "fr": "L’historique des dépôts et retraits Kraken est peut-être incomplet.",
+    "de": "Der Ein- und Auszahlungsverlauf von Kraken ist möglicherweise unvollständig."
+  },
+  "Kraken funding pagination is incomplete.": {
+    "tr": "Kraken yatırma ve çekme geçmişinin bazı sayfaları eksik.",
+    "es": "Faltan páginas del historial de depósitos y retiros de Kraken.",
+    "ru": "Не все страницы истории пополнений и выводов Kraken загружены.",
+    "fr": "Des pages de l’historique des dépôts et retraits Kraken manquent.",
+    "de": "Seiten des Ein- und Auszahlungsverlaufs von Kraken fehlen."
+  },
+  "Kraken funding references are unavailable. Check Query funds and Query ledger entries permissions.": {
+    "tr": "Kraken yatırma ve çekme kayıtları alınamıyor. Query Funds ve Query ledger entries izinlerini kontrol et.",
+    "es": "No se pueden obtener los depósitos y retiros de Kraken. Revisa los permisos Query Funds y Query ledger entries.",
+    "ru": "Пополнения и выводы Kraken недоступны. Проверьте права Query Funds и Query ledger entries.",
+    "fr": "Les dépôts et retraits Kraken sont indisponibles. Vérifiez les autorisations Query Funds et Query ledger entries.",
+    "de": "Ein- und Auszahlungen von Kraken sind nicht verfügbar. Prüfe die Rechte Query Funds und Query ledger entries."
+  },
+  "Only the 200 newest Kraken deposits were read. Older deposits that earlier syncs did not save have no transaction hash, so they cannot be linked to withdrawals from your other accounts.": {
+    "tr": "Yalnızca en yeni 200 Kraken yatırması okundu. Önceki eşitlemelerde kaydedilmemiş daha eski yatırmaların işlem kimliği yok. Bu yüzden diğer hesaplarındaki çekmelerle eşleştirilemezler.",
+    "es": "Solo se leyeron los 200 depósitos más recientes de Kraken. Los depósitos más antiguos que no se guardaron en sincronizaciones anteriores no tienen hash de transacción, así que no se pueden vincular con retiros de tus otras cuentas.",
+    "ru": "Прочитаны только 200 последних пополнений Kraken. У более старых пополнений, не сохранённых при прошлых синхронизациях, нет хеша транзакции, поэтому их нельзя связать с выводами с других ваших счетов.",
+    "fr": "Seuls les 200 dépôts Kraken les plus récents ont été lus. Les dépôts plus anciens non enregistrés lors des synchronisations précédentes n’ont pas de hash de transaction, ils ne peuvent donc pas être rapprochés des retraits de vos autres comptes.",
+    "de": "Nur die 200 neuesten Kraken-Einzahlungen wurden gelesen. Ältere Einzahlungen, die frühere Synchronisierungen nicht gespeichert haben, haben keinen Transaktions-Hash und können daher nicht mit Auszahlungen aus deinen anderen Konten verknüpft werden."
+  },
+  "Only the 200 newest Kraken withdrawals were read. Older withdrawals that earlier syncs did not save have no transaction hash, so they cannot be linked to deposits in your other accounts.": {
+    "tr": "Yalnızca en yeni 200 Kraken çekmesi okundu. Önceki eşitlemelerde kaydedilmemiş daha eski çekmelerin işlem kimliği yok. Bu yüzden diğer hesaplarındaki yatırmalarla eşleştirilemezler.",
+    "es": "Solo se leyeron los 200 retiros más recientes de Kraken. Los retiros más antiguos que no se guardaron en sincronizaciones anteriores no tienen hash de transacción, así que no se pueden vincular con depósitos en tus otras cuentas.",
+    "ru": "Прочитаны только 200 последних выводов Kraken. У более старых выводов, не сохранённых при прошлых синхронизациях, нет хеша транзакции, поэтому их нельзя связать с пополнениями на других ваших счетах.",
+    "fr": "Seuls les 200 retraits Kraken les plus récents ont été lus. Les retraits plus anciens non enregistrés lors des synchronisations précédentes n’ont pas de hash de transaction, ils ne peuvent donc pas être rapprochés des dépôts de vos autres comptes.",
+    "de": "Nur die 200 neuesten Kraken-Auszahlungen wurden gelesen. Ältere Auszahlungen, die frühere Synchronisierungen nicht gespeichert haben, haben keinen Transaktions-Hash und können daher nicht mit Einzahlungen auf deinen anderen Konten verknüpft werden."
+  },
+  "Invalid Kraken asset.": {
+    "tr": "Geçersiz Kraken varlığı.",
+    "es": "Activo de Kraken no válido.",
+    "ru": "Неверный актив Kraken.",
+    "fr": "Actif Kraken invalide.",
+    "de": "Ungültiger Kraken-Vermögenswert."
   }
 }
