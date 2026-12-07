@@ -6,7 +6,7 @@ This matrix describes the checked-in implementation, not an endorsement of a pro
 
 | Provider | Implemented account scope | Purchase / transaction evidence |
 | --- | --- | --- |
-| Kraken | Spot and Earn/reward balances returned by BalanceEx | Ledger-based acquisition and conversion history; requires Query ledger entries. Deposit and withdrawal records add transaction hashes for transfer matching, including assets listed under legacy names such as XXRP and XLTC. |
+| Kraken | Spot and Earn/reward balances returned by BalanceEx | Ledger-based acquisition and conversion history; requires Query ledger entries. Deposit and withdrawal records add transaction hashes for transfer matching, including assets listed under legacy names such as XXRP and XLTC. Each sync reads up to the 200 newest deposits and the 200 newest withdrawals, and records saved by earlier syncs are kept. |
 | Binance.com | Spot, Funding and Simple Earn | Supported spot trades and conversion/transfer history, subject to endpoint permissions and history windows. Excludes derivatives and other unsupported products. |
 | Binance TR | Spot, TRY and locked balances | Supported API trades/transfers plus evidence import for records such as conversions not returned by the API. New web connections are hidden because the cloud relay is blocked. |
 | BtcTurk | Available and locked fiat/crypto balances | Balance access; a complete automatic cost history is not supplied. |

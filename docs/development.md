@@ -49,7 +49,7 @@ Neither tests nor CI deploy the website, sign packages, submit to Microsoft or m
 
 ## Test coverage
 
-The current source contains 264 desktop/core tests and 32 web tests. Coverage includes money validation, acquisition lots, transfer matching and its review explanations, the cost explanations in Holdings and the translations of its summary, table and lot details, the missing costs review with the step for every reason and its translations, fees, provider response parsing, Kraken retries and legacy asset names, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
+The current source contains 274 desktop/core tests and 32 web tests. Coverage includes money validation, acquisition lots, transfer matching and its review explanations, the cost explanations in Holdings and the translations of its summary, table and lot details, the missing costs review with the step for every reason and its translations, fees, provider response parsing, funding lists that keep loading when another list stops early and their notes in every language, Kraken retries and legacy asset names, streaming, investments, encrypted file recovery, vault identity, revision conflicts and bounded request handling.
 
 Research tests also cover funding percentages, open-interest side basis and history, ETF revisions, public-position changes, rate-limit isolation, liquidations, encrypted research settings and metric-alert cooldowns.
 
