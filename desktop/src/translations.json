@@ -4287,88 +4287,167 @@
     "tr": "Otomatik Binance işlem geçmişi"
   },
   "Syncing balances and transactions…": {
-    "tr": "Bakiyeler ve işlemler eşitleniyor…"
+    "tr": "Bakiyeler ve işlemler eşitleniyor…",
+    "es": "Sincronizando saldos y transacciones…",
+    "ru": "Синхронизация балансов и операций…",
+    "fr": "Synchronisation des soldes et des transactions…",
+    "de": "Bestände und Transaktionen werden synchronisiert…"
   },
   "History will load on the next sync.": {
-    "tr": "İşlem geçmişi bir sonraki eşitlemede alınacak."
-  },
-  "imported transactions": {
-    "tr": "aktarılan işlem"
-  },
-  "Spot trades for held and previously discovered coins; Convert and fiat payments since": {
-    "tr": "Eldeki ve daha önce tespit edilen coin’lerin Spot işlemleri; Convert ve itibari para ile işlemler için başlangıç:"
+    "tr": "İşlem geçmişi bir sonraki eşitlemede alınacak.",
+    "es": "El historial se cargará en la próxima sincronización.",
+    "ru": "История загрузится при следующей синхронизации.",
+    "fr": "L’historique sera chargé à la prochaine synchronisation.",
+    "de": "Der Verlauf wird bei der nächsten Synchronisierung geladen."
   },
   "the last 90 days": {
     "tr": "son 90 gün"
   },
-  ". New transactions are checked every five minutes while HardEarner is running.": {
-    "tr": ". HardEarner çalışırken yeni işlemler beş dakikada bir kontrol edilir."
-  },
   "History is incomplete · see details": {
-    "tr": "İşlem geçmişi eksik · ayrıntıları gör"
+    "tr": "İşlem geçmişi eksik · ayrıntıları gör",
+    "es": "Historial incompleto · ver detalles",
+    "ru": "История неполная · подробности",
+    "fr": "Historique incomplet · voir les détails",
+    "de": "Verlauf unvollständig · Details ansehen"
   },
   "Balances still count. Unknown costs are not treated as zero.": {
-    "tr": "Bakiyeler toplama dahildir. Bilinmeyen maliyet sıfır sayılmaz."
+    "tr": "Bakiyeler toplama dahildir. Bilinmeyen maliyet sıfır sayılmaz.",
+    "es": "Los saldos siguen contando. Los costes desconocidos no se tratan como cero.",
+    "ru": "Балансы по-прежнему учитываются. Неизвестная стоимость не считается нулевой.",
+    "fr": "Les soldes restent comptés. Les coûts inconnus ne sont pas considérés comme nuls.",
+    "de": "Bestände zählen weiterhin. Unbekannte Kosten werden nicht als null gewertet."
   },
   "P2P, deposits, withdrawals and rewards are not purchase records here. Missing history can leave costs unknown. Other connected providers currently import balances only.": {
     "tr": "P2P, yatırma, çekme ve ödüller burada alış kaydı olarak alınmaz. Eksik geçmiş nedeniyle maliyet belirlenemeyebilir. Diğer bağlı platformlardan şimdilik yalnızca bakiye alınır."
   },
   "Need older purchases?": {
-    "tr": "Daha eski alışları getir"
+    "tr": "Daha eski alışları getir",
+    "es": "¿Necesitas compras más antiguas?",
+    "ru": "Нужны более ранние покупки?",
+    "fr": "Besoin d’achats plus anciens ?",
+    "de": "Ältere Käufe nötig?"
   },
   "Choose an earlier date for Convert and fiat payments. Large imports continue over several syncs. Saved transactions are kept.": {
     "tr": "Convert ve itibari para ile işlemler için daha eski bir tarih seç. Büyük geçmişler birkaç eşitlemede tamamlanır. Kayıtlı işlemler korunur."
   },
   "History start date": {
-    "tr": "Geçmiş başlangıç tarihi"
+    "tr": "Geçmiş başlangıç tarihi",
+    "es": "Fecha de inicio del historial",
+    "ru": "Дата начала истории",
+    "fr": "Date de début de l’historique",
+    "de": "Startdatum des Verlaufs"
   },
   "Importing…": {
-    "tr": "Aktarılıyor…"
+    "tr": "Aktarılıyor…",
+    "es": "Importando…",
+    "ru": "Импорт…",
+    "fr": "Import en cours…",
+    "de": "Wird importiert…"
   },
   "Import older history": {
-    "tr": "Eski işlemleri getir"
+    "tr": "Eski işlemleri getir",
+    "es": "Importar historial anterior",
+    "ru": "Импортировать более раннюю историю",
+    "fr": "Importer l’historique plus ancien",
+    "de": "Älteren Verlauf importieren"
   },
   "Choose a valid start date, today or earlier.": {
-    "tr": "Bugün veya daha eski, geçerli bir başlangıç tarihi seç."
+    "tr": "Bugün veya daha eski, geçerli bir başlangıç tarihi seç.",
+    "es": "Elige una fecha de inicio válida, de hoy o anterior.",
+    "ru": "Выберите корректную дату начала, сегодняшнюю или более раннюю.",
+    "fr": "Choisissez une date de début valide, aujourd’hui ou antérieure.",
+    "de": "Wähle ein gültiges Startdatum, heute oder früher."
   },
   "Choose an earlier start date.": {
-    "tr": "Mevcut başlangıçtan daha eski bir tarih seç."
+    "tr": "Mevcut başlangıçtan daha eski bir tarih seç.",
+    "es": "Elige una fecha de inicio anterior.",
+    "ru": "Выберите более раннюю дату начала.",
+    "fr": "Choisissez une date de début plus ancienne.",
+    "de": "Wähle ein früheres Startdatum."
   },
   "Wait for the current sync to finish.": {
-    "tr": "Devam eden eşitlemenin bitmesini bekle."
+    "tr": "Devam eden eşitlemenin bitmesini bekle.",
+    "es": "Espera a que termine la sincronización actual.",
+    "ru": "Дождитесь окончания текущей синхронизации.",
+    "fr": "Attendez la fin de la synchronisation en cours.",
+    "de": "Warte, bis die laufende Synchronisierung beendet ist."
   },
   "Exchange transaction timeline": {
-    "tr": "Borsa işlem geçmişi"
+    "tr": "Borsa işlem geçmişi",
+    "es": "Cronología de transacciones de plataformas",
+    "ru": "Хронология операций на биржах",
+    "fr": "Chronologie des transactions des plateformes",
+    "de": "Zeitleiste der Börsentransaktionen"
   },
   "Actual fills from your account. These records explain purchases; they are not added to balances a second time.": {
-    "tr": "Hesabındaki gerçekleşmiş işlemler. Bu kayıtlar alışları açıklar; bakiyeye ikinci kez eklenmez."
+    "tr": "Hesabındaki gerçekleşmiş işlemler. Bu kayıtlar alışları açıklar; bakiyeye ikinci kez eklenmez.",
+    "es": "Operaciones ejecutadas en tu cuenta. Estos registros explican las compras y no se suman a los saldos por segunda vez.",
+    "ru": "Фактически исполненные сделки вашего счёта. Эти записи объясняют покупки и повторно к балансам не прибавляются.",
+    "fr": "Transactions réellement exécutées sur votre compte. Ces enregistrements expliquent les achats et ne s’ajoutent pas une seconde fois aux soldes.",
+    "de": "Tatsächlich ausgeführte Trades deines Kontos. Diese Einträge erklären Käufe und werden den Beständen nicht ein zweites Mal hinzugefügt."
   },
   "Search imported transactions": {
-    "tr": "Aktarılan işlemlerde ara"
+    "tr": "Aktarılan işlemlerde ara",
+    "es": "Buscar en transacciones importadas",
+    "ru": "Поиск по импортированным операциям",
+    "fr": "Rechercher dans les transactions importées",
+    "de": "Importierte Transaktionen durchsuchen"
   },
   "Search asset or exchange…": {
-    "tr": "Varlık veya borsa ara…"
+    "tr": "Varlık veya borsa ara…",
+    "es": "Buscar activo o plataforma…",
+    "ru": "Поиск актива или биржи…",
+    "fr": "Rechercher un actif ou une plateforme…",
+    "de": "Vermögenswert oder Börse suchen…"
   },
   "Asset / transaction": {
-    "tr": "Varlık / işlem"
+    "tr": "Varlık / işlem",
+    "es": "Activo / transacción",
+    "ru": "Актив / операция",
+    "fr": "Actif / transaction",
+    "de": "Vermögenswert / Transaktion"
   },
   "Date / age": {
-    "tr": "Tarih / geçen süre"
+    "tr": "Tarih / geçen süre",
+    "es": "Fecha / antigüedad",
+    "ru": "Дата / давность",
+    "fr": "Date / ancienneté",
+    "de": "Datum / Alter"
   },
   "Average paid / unit": {
-    "tr": "Ortalama birim fiyat"
+    "tr": "Ortalama birim fiyat",
+    "es": "Precio medio pagado / unidad",
+    "ru": "Средняя цена / ед.",
+    "fr": "Prix moyen payé / unité",
+    "de": "Durchschnittlich bezahlt / Einheit"
   },
   "Paid / received": {
-    "tr": "Ödenen / alınan"
+    "tr": "Ödenen / alınan",
+    "es": "Pagado / recibido",
+    "ru": "Оплачено / получено",
+    "fr": "Payé / reçu",
+    "de": "Bezahlt / erhalten"
   },
   "Purchase / sale fee": {
-    "tr": "Alış / satış komisyonu"
+    "tr": "Alış / satış komisyonu",
+    "es": "Comisión de compra / venta",
+    "ru": "Комиссия за покупку / продажу",
+    "fr": "Frais d’achat / de vente",
+    "de": "Kauf- / Verkaufsgebühr"
   },
   "Buy": {
-    "tr": "Alış"
+    "tr": "Alış",
+    "es": "Compra",
+    "ru": "Покупка",
+    "fr": "Achat",
+    "de": "Kauf"
   },
   "Sell": {
-    "tr": "Satış"
+    "tr": "Satış",
+    "es": "Venta",
+    "ru": "Продажа",
+    "fr": "Vente",
+    "de": "Verkauf"
   },
   "Excluded from totals": {
     "tr": "Toplam dışında",
@@ -4378,16 +4457,32 @@
     "de": "Nicht in Summen enthalten"
   },
   "Already in payment total": {
-    "tr": "Ödeme tutarına dahil"
+    "tr": "Ödeme tutarına dahil",
+    "es": "Ya incluida en el total pagado",
+    "ru": "Уже входит в сумму оплаты",
+    "fr": "Déjà inclus dans le total payé",
+    "de": "Bereits im Zahlbetrag enthalten"
   },
   "Included in remaining cost when known": {
-    "tr": "Biliniyorsa kalan maliyete dahil"
+    "tr": "Biliniyorsa kalan maliyete dahil",
+    "es": "Se incluye en el coste restante si se conoce",
+    "ru": "Входит в оставшуюся стоимость, если известна",
+    "fr": "Inclus dans le coût restant s’il est connu",
+    "de": "In den Restkosten enthalten, sofern bekannt"
   },
   "No matching transactions.": {
-    "tr": "Eşleşen işlem yok."
+    "tr": "Eşleşen işlem yok.",
+    "es": "No hay transacciones que coincidan.",
+    "ru": "Подходящих операций нет.",
+    "fr": "Aucune transaction correspondante.",
+    "de": "Keine passenden Transaktionen."
   },
   "No transactions imported yet. Use Sync now in Connections. An empty history does not mean an empty account.": {
-    "tr": "Henüz işlem alınmadı. Bağlantılar’daki Şimdi eşitle düğmesini kullan. İşlem geçmişinin boş olması, hesabının boş olduğu anlamına gelmez."
+    "tr": "Henüz işlem alınmadı. Bağlantılar’daki Şimdi eşitle düğmesini kullan. İşlem geçmişinin boş olması, hesabının boş olduğu anlamına gelmez.",
+    "es": "Aún no se han importado transacciones. Usa Sincronizar ahora en Conexiones. Un historial vacío no significa una cuenta vacía.",
+    "ru": "Операции ещё не импортированы. Нажмите «Синхронизировать» на вкладке «Подключения». Пустая история не означает пустой счёт.",
+    "fr": "Aucune transaction importée pour l’instant. Utilisez Synchroniser dans Connexions. Un historique vide ne signifie pas un compte vide.",
+    "de": "Noch keine Transaktionen importiert. Synchronisiere das Konto unter Verbindungen. Ein leerer Verlauf bedeutet kein leeres Konto."
   },
   "Show 50 more": {
     "tr": "50 işlem daha göster",
@@ -4397,7 +4492,11 @@
     "de": "50 weitere anzeigen"
   },
   "Assets shows remaining quantities and remaining cost after FIFO disposals. This timeline keeps original buys and sells. Crypto-to-crypto exchanges carry forward known fiat capital cost; this is not a tax calculation.": {
-    "tr": "Varlıklar, ilk alınan önce satılır (FIFO) yöntemiyle kalan miktarı ve maliyeti gösterir. Bu geçmişte ilk alış ve satış tutarları korunur. Coin takaslarında bilinen itibari para maliyeti yeni varlığa taşınır; bu bir vergi hesabı değildir."
+    "tr": "Varlıklar, ilk alınan önce satılır (FIFO) yöntemiyle kalan miktarı ve maliyeti gösterir. Bu geçmişte ilk alış ve satış tutarları korunur. Coin takaslarında bilinen itibari para maliyeti yeni varlığa taşınır; bu bir vergi hesabı değildir.",
+    "es": "Activos muestra las cantidades y el coste restantes tras las salidas FIFO. Esta cronología conserva las compras y ventas originales. Los intercambios entre criptomonedas trasladan el coste de capital fiat conocido. No es un cálculo fiscal.",
+    "ru": "Вкладка «Активы» показывает оставшиеся количества и стоимость после списаний по FIFO. Эта хронология сохраняет исходные покупки и продажи. Обмены одной криптовалюты на другую переносят известную стоимость капитала в фиате. Это не налоговый расчёт.",
+    "fr": "Actifs affiche les quantités et le coût restants après les sorties FIFO. Cette chronologie conserve les achats et ventes d’origine. Les échanges entre cryptos reportent le coût en capital fiat connu. Ce n’est pas un calcul fiscal.",
+    "de": "Vermögenswerte zeigt verbleibende Mengen und Restkosten nach FIFO-Abgängen. Diese Zeitleiste behält die ursprünglichen Käufe und Verkäufe. Krypto-zu-Krypto-Tausche übertragen bekannte Fiat-Kapitalkosten. Dies ist keine Steuerberechnung."
   },
   "Connected balances appear in Holdings automatically. Only possible overlaps with manual entries need review. Sync runs every five minutes, including in the Windows tray.": {
     "tr": "Bağlı hesap bakiyeleri Birikimler’e otomatik eklenir. Yalnızca manuel kayıtlarla olası tekrarlar inceleme gerektirir. Windows tepsisinde çalışırken de beş dakikada bir eşitlenir."
@@ -4406,7 +4505,11 @@
     "tr": "Salt okunur bağlantılar emir veremez. Binance.com’dan desteklenen işlem geçmişi de alınır. Diğer platformlardan şimdilik yalnızca bakiye alınır."
   },
   "Syncing…": {
-    "tr": "Eşitleniyor…"
+    "tr": "Eşitleniyor…",
+    "es": "Sincronizando…",
+    "ru": "Синхронизация…",
+    "fr": "Synchronisation…",
+    "de": "Wird synchronisiert…"
   },
   "Possible duplicate · review needed": {
     "tr": "Olası mükerrer kayıt · incele"
@@ -4485,7 +4588,11 @@
     "de": "Verfügbare Bestände · Börsengebühren möglich"
   },
   "Manual purchases are listed here. Imported exchange transactions are shown above; sync dates never replace purchase dates.": {
-    "tr": "Manuel alışların burada listelenir. Borsadan alınan işlemler yukarıdadır; eşitleme tarihi alış tarihi olarak kullanılmaz."
+    "tr": "Manuel alışların burada listelenir. Borsadan alınan işlemler yukarıdadır; eşitleme tarihi alış tarihi olarak kullanılmaz.",
+    "es": "Aquí aparecen las compras manuales. Las transacciones importadas de plataformas se muestran arriba. Las fechas de sincronización nunca sustituyen a las fechas de compra.",
+    "ru": "Здесь показаны покупки, введённые вручную. Импортированные операции с бирж показаны выше. Даты синхронизации никогда не заменяют даты покупки.",
+    "fr": "Les achats manuels sont listés ici. Les transactions importées des plateformes sont affichées plus haut. Les dates de synchronisation ne remplacent jamais les dates d’achat.",
+    "de": "Manuelle Käufe werden hier aufgeführt. Importierte Börsentransaktionen stehen weiter oben. Synchronisierungsdaten ersetzen nie Kaufdaten."
   },
   "REMAINING PURCHASE COST": {
     "tr": "KALAN ALIŞ MALİYETİ",
@@ -4502,22 +4609,46 @@
     "de": "Importierte Kaufgebühren bereits enthalten"
   },
   "History import continues on the next sync.": {
-    "tr": "Geçmiş aktarımı sonraki eşitlemede devam edecek."
+    "tr": "Geçmiş aktarımı sonraki eşitlemede devam edecek.",
+    "es": "La importación del historial continúa en la próxima sincronización.",
+    "ru": "Импорт истории продолжится при следующей синхронизации.",
+    "fr": "L’import de l’historique se poursuit à la prochaine synchronisation.",
+    "de": "Der Verlaufsimport wird bei der nächsten Synchronisierung fortgesetzt."
   },
   "More trading pairs will be checked on the next sync.": {
-    "tr": "Kalan işlem çiftleri sonraki eşitlemede kontrol edilecek."
+    "tr": "Kalan işlem çiftleri sonraki eşitlemede kontrol edilecek.",
+    "es": "Se revisarán más pares en la próxima sincronización.",
+    "ru": "Остальные торговые пары будут проверены при следующей синхронизации.",
+    "fr": "D’autres paires de trading seront vérifiées à la prochaine synchronisation.",
+    "de": "Weitere Handelspaare werden bei der nächsten Synchronisierung geprüft."
   },
   "A large trade history will continue on the next sync.": {
-    "tr": "Büyük işlem geçmişi sonraki eşitlemede devam edecek."
+    "tr": "Büyük işlem geçmişi sonraki eşitlemede devam edecek.",
+    "es": "Un historial de operaciones grande seguirá cargándose en la próxima sincronización.",
+    "ru": "Большая история сделок продолжит загружаться при следующей синхронизации.",
+    "fr": "Un historique de transactions volumineux continuera d’être chargé à la prochaine synchronisation.",
+    "de": "Ein großer Trade-Verlauf wird bei der nächsten Synchronisierung weiter geladen."
   },
   "Some transaction history is unavailable.": {
-    "tr": "İşlem geçmişinin bir kısmı alınamadı."
+    "tr": "İşlem geçmişinin bir kısmı alınamadı.",
+    "es": "Parte del historial de transacciones no está disponible.",
+    "ru": "Часть истории операций недоступна.",
+    "fr": "Une partie de l’historique des transactions est indisponible.",
+    "de": "Ein Teil des Transaktionsverlaufs ist nicht verfügbar."
   },
   "History access refused. Check read permissions.": {
-    "tr": "İşlem geçmişi erişimi reddedildi. Okuma izinlerini kontrol et."
+    "tr": "İşlem geçmişi erişimi reddedildi. Okuma izinlerini kontrol et.",
+    "es": "Acceso al historial denegado. Revisa los permisos de lectura.",
+    "ru": "Доступ к истории запрещён. Проверьте права на чтение.",
+    "fr": "Accès à l’historique refusé. Vérifiez les autorisations de lecture.",
+    "de": "Zugriff auf den Verlauf verweigert. Prüfe die Leserechte."
   },
   "History rate limit reached. Import will retry later.": {
-    "tr": "Borsanın istek sınırına ulaşıldı. Aktarım daha sonra yeniden denenecek."
+    "tr": "Borsanın istek sınırına ulaşıldı. Aktarım daha sonra yeniden denenecek.",
+    "es": "Se alcanzó el límite de solicitudes del historial. La importación se reintentará más tarde.",
+    "ru": "Достигнут лимит запросов к истории. Импорт повторится позже.",
+    "fr": "Limite de requêtes de l’historique atteinte. L’import réessaiera plus tard.",
+    "de": "Anfragelimit für den Verlauf erreicht. Der Import wird später erneut versucht."
   },
   "Connect a read-only account from Holdings → Connections. Its balances automatically appear in Assets and total wealth. Only a possible duplicate of a manual entry needs Review & include. Gold held physically does not block a crypto account. Deliberately excluded accounts stay excluded.": {
     "tr": "Birikimler → Bağlantılar’dan salt okunur hesap bağla. Bakiyeler Varlıklar’a ve toplam birikime otomatik eklenir. Yalnızca manuel kayıtla aynı para olabilecek durumlarda İncele ve dahil et gerekir. Fiziki altının kripto hesabını engellemez. Bilerek hariç tuttuğun hesaplar hariç kalır."
@@ -4756,7 +4887,11 @@
     "de": "Gib ein gültiges Kaufdatum ein, heute oder früher."
   },
   "Automatic transaction history": {
-    "tr": "Otomatik işlem geçmişi"
+    "tr": "Otomatik işlem geçmişi",
+    "es": "Historial automático de transacciones",
+    "ru": "Автоматическая история операций",
+    "fr": "Historique automatique des transactions",
+    "de": "Automatischer Transaktionsverlauf"
   },
   "Binance TR Spot fills, including TRY purchases. Each account uses its own transaction history.": {
     "tr": "Binance TR spot işlemleri ve TL ile yapılan alışlar. Her hesabın kendi işlem geçmişi kullanılır."
@@ -4765,7 +4900,11 @@
     "tr": "P2P, yatırma, çekme ve ödüller burada alış kaydı sayılmaz. Eksik geçmiş nedeniyle maliyet bilinmeyebilir. Binance.com ve Binance TR dışındaki sağlayıcılardan şu anda yalnızca bakiye alınır."
   },
   "Choose an earlier start date. Large imports continue over several syncs. Saved transactions are kept.": {
-    "tr": "Daha eski bir başlangıç tarihi seç. Büyük geçmişler birkaç eşitlemede tamamlanır. Kaydedilmiş işlemler korunur."
+    "tr": "Daha eski bir başlangıç tarihi seç. Büyük geçmişler birkaç eşitlemede tamamlanır. Kaydedilmiş işlemler korunur.",
+    "es": "Elige una fecha de inicio anterior. Las importaciones grandes continúan durante varias sincronizaciones. Las transacciones guardadas se conservan.",
+    "ru": "Выберите более раннюю дату начала. Большой импорт продолжается в течение нескольких синхронизаций. Сохранённые операции остаются.",
+    "fr": "Choisissez une date de début plus ancienne. Les imports volumineux se poursuivent sur plusieurs synchronisations. Les transactions enregistrées sont conservées.",
+    "de": "Wähle ein früheres Startdatum. Große Importe laufen über mehrere Synchronisierungen weiter. Gespeicherte Transaktionen bleiben erhalten."
   },
   "Read-only connections cannot place orders. Binance.com and Binance TR also import supported transaction history. Other providers currently import balances only.": {
     "tr": "Salt okunur bağlantılar emir veremez. Binance.com ve Binance TR desteklenen işlem geçmişini de aktarır. Diğer sağlayıcılardan şu anda yalnızca bakiye alınır."
@@ -4774,10 +4913,18 @@
     "tr": "Varlığın yerini ve alış bilgilerini bul"
   },
   "Binance TR refused trade history. Check read permissions and the Windows clock.": {
-    "tr": "Binance TR işlem geçmişine erişim vermedi. Okuma izinlerini ve Windows saatini kontrol et."
+    "tr": "Binance TR işlem geçmişine erişim vermedi. Okuma izinlerini ve Windows saatini kontrol et.",
+    "es": "Binance TR rechazó el historial de operaciones. Revisa los permisos de lectura y el reloj de Windows.",
+    "ru": "Binance TR отклонил запрос истории сделок. Проверьте права на чтение и часы Windows.",
+    "fr": "Binance TR a refusé l’historique des transactions. Vérifiez les autorisations de lecture et l’horloge de Windows.",
+    "de": "Binance TR hat den Trade-Verlauf verweigert. Prüfe die Leserechte und die Windows-Uhr."
   },
   "Invalid Binance TR history response.": {
-    "tr": "Binance TR işlem geçmişi yanıtı geçersiz."
+    "tr": "Binance TR işlem geçmişi yanıtı geçersiz.",
+    "es": "Respuesta del historial de Binance TR no válida.",
+    "ru": "Неверный ответ истории Binance TR.",
+    "fr": "Réponse d’historique Binance TR invalide.",
+    "de": "Ungültige Verlaufsantwort von Binance TR."
   },
   "History import is available for Binance.com and Binance TR only.": {
     "tr": "Geçmiş aktarımı yalnızca Binance.com ve Binance TR için kullanılabilir."
@@ -4806,28 +4953,60 @@
     "de": "Datum / Uhrzeit"
   },
   "Transaction": {
-    "tr": "İşlem"
+    "tr": "İşlem",
+    "es": "Transacción",
+    "ru": "Операция",
+    "fr": "Transaction",
+    "de": "Transaktion"
   },
   "Fetch from exchange": {
-    "tr": "Borsadan getir"
+    "tr": "Borsadan getir",
+    "es": "Traer de la plataforma",
+    "ru": "Загрузить с биржи",
+    "fr": "Récupérer depuis la plateforme",
+    "de": "Von der Börse abrufen"
   },
   "Show more transactions": {
-    "tr": "Daha fazla işlem göster"
+    "tr": "Daha fazla işlem göster",
+    "es": "Mostrar más transacciones",
+    "ru": "Показать больше операций",
+    "fr": "Afficher plus de transactions",
+    "de": "Weitere Transaktionen anzeigen"
   },
   "Actual account records. Purchases stay separate; these logs do not add to your balance.": {
-    "tr": "Hesabındaki gerçek işlemler. Her alış ayrı kalır; kayıtlar bakiyene ikinci kez eklenmez."
+    "tr": "Hesabındaki gerçek işlemler. Her alış ayrı kalır; kayıtlar bakiyene ikinci kez eklenmez.",
+    "es": "Registros reales de la cuenta. Las compras se mantienen separadas y estos registros no se suman a tu saldo.",
+    "ru": "Фактические записи счёта. Покупки показаны отдельно, и эти записи не прибавляются к балансу.",
+    "fr": "Enregistrements réels du compte. Les achats restent séparés et ces journaux ne s’ajoutent pas à votre solde.",
+    "de": "Tatsächliche Kontoeinträge. Käufe bleiben getrennt, und diese Protokolle erhöhen deinen Bestand nicht."
   },
   "Each manual purchase is listed separately.": {
-    "tr": "Elle girdiğin her alış ayrı listelenir."
+    "tr": "Elle girdiğin her alış ayrı listelenir.",
+    "es": "Cada compra manual aparece por separado.",
+    "ru": "Каждая покупка, введённая вручную, показана отдельно.",
+    "fr": "Chaque achat manuel est listé séparément.",
+    "de": "Jeder manuelle Kauf wird einzeln aufgeführt."
   },
   "History could not be refreshed. Saved records are kept.": {
-    "tr": "İşlem geçmişi yenilenemedi. Kaydedilmiş kayıtlar korundu."
+    "tr": "İşlem geçmişi yenilenemedi. Kaydedilmiş kayıtlar korundu.",
+    "es": "No se pudo actualizar el historial. Se conservan los registros guardados.",
+    "ru": "Не удалось обновить историю. Сохранённые записи остаются.",
+    "fr": "L’historique n’a pas pu être actualisé. Les enregistrements sauvegardés sont conservés.",
+    "de": "Der Verlauf konnte nicht aktualisiert werden. Gespeicherte Einträge bleiben erhalten."
   },
   "Automatic tracking is on while HardEarner is running. Updates every five minutes; use Fetch from exchange to check now.": {
-    "tr": "HardEarner çalışırken otomatik takip açık. Beş dakikada bir güncellenir; hemen kontrol etmek için Borsadan getir düğmesini kullan."
+    "tr": "HardEarner çalışırken otomatik takip açık. Beş dakikada bir güncellenir; hemen kontrol etmek için Borsadan getir düğmesini kullan.",
+    "es": "El seguimiento automático está activo mientras HardEarner está abierto. Se actualiza cada cinco minutos. Usa Traer de la plataforma para comprobarlo ahora.",
+    "ru": "Автоматическое отслеживание работает, пока запущен HardEarner. Обновление каждые пять минут. Чтобы проверить сейчас, нажмите «Загрузить с биржи».",
+    "fr": "Le suivi automatique est actif tant que HardEarner est ouvert. Mise à jour toutes les cinq minutes. Utilisez Récupérer depuis la plateforme pour vérifier maintenant.",
+    "de": "Das automatische Tracking ist aktiv, solange HardEarner läuft. Aktualisierung alle fünf Minuten. Nutze Von der Börse abrufen, um sofort zu prüfen."
   },
   "Tracking started:": {
-    "tr": "Takip başlangıcı:"
+    "tr": "Takip başlangıcı:",
+    "es": "Inicio del seguimiento:",
+    "ru": "Начало отслеживания:",
+    "fr": "Début du suivi :",
+    "de": "Tracking seit:"
   },
   "This provider currently returns balances only. Purchase history cannot be imported yet.": {
     "tr": "Bu sağlayıcıdan şu anda yalnızca bakiye alınabiliyor. Alış geçmişi henüz aktarılamıyor.",
@@ -4837,10 +5016,18 @@
     "de": "Dieser Anbieter liefert derzeit nur Bestände. Der Kaufverlauf kann noch nicht importiert werden."
   },
   "Current holding period": {
-    "tr": "Mevcut birikim dönemi"
+    "tr": "Mevcut birikim dönemi",
+    "es": "Periodo de tenencia actual",
+    "ru": "Текущий период владения",
+    "fr": "Période de détention actuelle",
+    "de": "Aktueller Haltezeitraum"
   },
   "Available transaction records": {
-    "tr": "Alınabilen işlem kayıtları"
+    "tr": "Alınabilen işlem kayıtları",
+    "es": "Registros de transacciones disponibles",
+    "ru": "Доступные записи операций",
+    "fr": "Enregistrements de transactions disponibles",
+    "de": "Verfügbare Transaktionseinträge"
   },
   "Balance present when tracking started; purchase date and cost are unknown.": {
     "tr": "Takip başlamadan önce hesapta bulunan bakiye; alış tarihi ve maliyeti bilinmiyor.",
@@ -4850,34 +5037,74 @@
     "de": "Der Bestand war bei Beginn des Trackings bereits vorhanden. Kaufdatum und Kosten sind unbekannt."
   },
   "No purchase records returned yet. Existing coins may predate tracking or have arrived by transfer. Future supported trades are imported automatically.": {
-    "tr": "Henüz alış kaydı dönmedi. Mevcut coinler takipten önce alınmış veya transfer edilmiş olabilir. Bundan sonraki desteklenen işlemler otomatik alınır."
+    "tr": "Henüz alış kaydı dönmedi. Mevcut coinler takipten önce alınmış veya transfer edilmiş olabilir. Bundan sonraki desteklenen işlemler otomatik alınır.",
+    "es": "Todavía no se han recibido registros de compra. Las monedas existentes pueden ser anteriores al seguimiento o haber llegado por transferencia. Las futuras operaciones compatibles se importan automáticamente.",
+    "ru": "Записи о покупках пока не получены. Имеющиеся монеты могли появиться до начала отслеживания или прийти переводом. Будущие поддерживаемые сделки импортируются автоматически.",
+    "fr": "Aucun achat n’a encore été renvoyé. Les cryptos existantes peuvent être antérieures au suivi ou provenir d’un transfert. Les futures transactions prises en charge sont importées automatiquement.",
+    "de": "Noch keine Kaufeinträge erhalten. Vorhandene Coins können vor Beginn des Trackings gekauft oder per Transfer eingegangen sein. Künftige unterstützte Trades werden automatisch importiert."
   },
   "These transactions do not yet fully explain the balance. Costs remain incomplete until the records reconcile.": {
-    "tr": "Bu işlemler bakiyeyi henüz tam açıklamıyor. Kayıtlar bakiyeyle eşleşene kadar maliyet eksik kalır."
+    "tr": "Bu işlemler bakiyeyi henüz tam açıklamıyor. Kayıtlar bakiyeyle eşleşene kadar maliyet eksik kalır.",
+    "es": "Estas transacciones aún no explican del todo el saldo. Los costes seguirán incompletos hasta que los registros cuadren.",
+    "ru": "Эти операции пока не полностью объясняют баланс. Стоимость останется неполной, пока записи не сойдутся.",
+    "fr": "Ces transactions n’expliquent pas encore entièrement le solde. Les coûts restent incomplets tant que les enregistrements ne concordent pas.",
+    "de": "Diese Transaktionen erklären den Bestand noch nicht vollständig. Die Kosten bleiben unvollständig, bis die Einträge übereinstimmen."
   },
   "Previous holding periods": {
-    "tr": "Önceki birikim dönemleri"
+    "tr": "Önceki birikim dönemleri",
+    "es": "Periodos de tenencia anteriores",
+    "ru": "Предыдущие периоды владения",
+    "fr": "Périodes de détention précédentes",
+    "de": "Frühere Haltezeiträume"
   },
   "Position closed": {
-    "tr": "Pozisyon kapandı"
+    "tr": "Pozisyon kapandı",
+    "es": "Posición cerrada",
+    "ru": "Позиция закрыта",
+    "fr": "Position clôturée",
+    "de": "Position geschlossen"
   },
   "Opening balance cost was unknown.": {
-    "tr": "Başlangıç bakiyesinin maliyeti bilinmiyordu."
+    "tr": "Başlangıç bakiyesinin maliyeti bilinmiyordu.",
+    "es": "El coste del saldo inicial era desconocido.",
+    "ru": "Стоимость начального баланса была неизвестна.",
+    "fr": "Le coût du solde d’ouverture était inconnu.",
+    "de": "Die Kosten des Anfangsbestands waren unbekannt."
   },
   "Records before tracking started": {
-    "tr": "Takip başlamadan önceki kayıtlar"
+    "tr": "Takip başlamadan önceki kayıtlar",
+    "es": "Registros anteriores al seguimiento",
+    "ru": "Записи до начала отслеживания",
+    "fr": "Enregistrements antérieurs au suivi",
+    "de": "Einträge vor Beginn des Trackings"
   },
   "A fully closed position starts a fresh period on the next purchase. Earlier logs remain in history. Partial sales reduce the oldest remaining lots first.": {
-    "tr": "Tamamen kapanan pozisyonda sonraki alış yeni dönem başlatır. Önceki kayıtlar geçmişte korunur. Kısmi satışlar önce en eski alışlardan düşülür."
+    "tr": "Tamamen kapanan pozisyonda sonraki alış yeni dönem başlatır. Önceki kayıtlar geçmişte korunur. Kısmi satışlar önce en eski alışlardan düşülür.",
+    "es": "Una posición cerrada por completo empieza un periodo nuevo con la siguiente compra. Los registros anteriores se mantienen en el historial. Las ventas parciales reducen primero los lotes restantes más antiguos.",
+    "ru": "Полностью закрытая позиция начинает новый период со следующей покупки. Прежние записи остаются в истории. Частичные продажи сначала уменьшают самые старые оставшиеся лоты.",
+    "fr": "Une position entièrement clôturée démarre une nouvelle période au prochain achat. Les journaux précédents restent dans l’historique. Les ventes partielles réduisent d’abord les lots restants les plus anciens.",
+    "de": "Eine vollständig geschlossene Position beginnt beim nächsten Kauf einen neuen Zeitraum. Frühere Protokolle bleiben im Verlauf. Teilverkäufe verringern zuerst die ältesten verbleibenden Käufe."
   },
   "Missing old purchase details?": {
-    "tr": "Eski alış bilgileri eksik mi?"
+    "tr": "Eski alış bilgileri eksik mi?",
+    "es": "¿Faltan datos de compras antiguas?",
+    "ru": "Нет данных о старых покупках?",
+    "fr": "Détails d’achats anciens manquants ?",
+    "de": "Fehlen alte Kaufdaten?"
   },
   "Manual details are optional. New imported purchases are tracked even when the opening balance cost is unknown.": {
-    "tr": "Elle bilgi girmek isteğe bağlıdır. Başlangıç bakiyesinin maliyeti bilinmese de yeni alınan alış kayıtları takip edilir."
+    "tr": "Elle bilgi girmek isteğe bağlıdır. Başlangıç bakiyesinin maliyeti bilinmese de yeni alınan alış kayıtları takip edilir.",
+    "es": "Los datos manuales son opcionales. Las nuevas compras importadas se siguen aunque se desconozca el coste del saldo inicial.",
+    "ru": "Ручной ввод данных необязателен. Новые импортированные покупки отслеживаются, даже если стоимость начального баланса неизвестна.",
+    "fr": "Les détails manuels sont facultatifs. Les nouveaux achats importés sont suivis même si le coût du solde d’ouverture est inconnu.",
+    "de": "Manuelle Angaben sind optional. Neue importierte Käufe werden auch dann verfolgt, wenn die Kosten des Anfangsbestands unbekannt sind."
   },
   "Kraken history needs Data → Query ledger entries. Enable it on this API key, then sync again.": {
-    "tr": "Kraken işlem geçmişi için Data → Query ledger entries izni gerekir. API anahtarında bu izni açıp yeniden eşitle."
+    "tr": "Kraken işlem geçmişi için Data → Query ledger entries izni gerekir. API anahtarında bu izni açıp yeniden eşitle.",
+    "es": "El historial de Kraken necesita Data → Query ledger entries. Actívalo en esta clave API y vuelve a sincronizar.",
+    "ru": "Для истории Kraken нужно разрешение Data → Query ledger entries. Включите его для этого ключа API и синхронизируйте снова.",
+    "fr": "L’historique Kraken nécessite Data → Query ledger entries. Activez-le sur cette clé API, puis synchronisez à nouveau.",
+    "de": "Der Kraken-Verlauf braucht Data → Query ledger entries. Aktiviere es für diesen API-Schlüssel und synchronisiere erneut."
   },
   "Kraken Spot trades and paired Buy Crypto ledger entries. Requires Data → Query ledger entries permission.": {
     "tr": "Kraken spot işlemleri ve eşleştirilebilen Buy Crypto kayıtları. Data → Query ledger entries izni gerekir."
@@ -4886,10 +5113,18 @@
     "tr": "Bakiye için Funds → Query, otomatik alış kayıtları için Data → Query ledger entries izinlerini aç. Alım/satım, yatırma, çekme, Earn ve Export data kapalı kalsın. API 2FA içermeyen ayrı bir anahtar kullan."
   },
   "Some Kraken trades are missing a matching ledger entry. Saved balances are unaffected.": {
-    "tr": "Bazı Kraken işlemlerinin eşleşen kayıtları eksik. Kaydedilmiş bakiyeler etkilenmedi."
+    "tr": "Bazı Kraken işlemlerinin eşleşen kayıtları eksik. Kaydedilmiş bakiyeler etkilenmedi.",
+    "es": "A algunas operaciones de Kraken les falta el asiento correspondiente del libro mayor. Los saldos guardados no se ven afectados.",
+    "ru": "Для некоторых сделок Kraken нет соответствующей записи в журнале. Сохранённые балансы не затронуты.",
+    "fr": "Certaines transactions Kraken n’ont pas d’écriture de registre correspondante. Les soldes enregistrés ne sont pas affectés.",
+    "de": "Einigen Kraken-Trades fehlt ein passender Ledger-Eintrag. Gespeicherte Bestände sind nicht betroffen."
   },
   "Some Kraken transactions use an unsupported ledger format.": {
-    "tr": "Bazı Kraken işlemlerinin kayıt biçimi henüz desteklenmiyor."
+    "tr": "Bazı Kraken işlemlerinin kayıt biçimi henüz desteklenmiyor.",
+    "es": "Algunas transacciones de Kraken usan un formato de libro mayor no compatible.",
+    "ru": "Некоторые операции Kraken используют неподдерживаемый формат журнала.",
+    "fr": "Certaines transactions Kraken utilisent un format de registre non pris en charge.",
+    "de": "Einige Kraken-Transaktionen nutzen ein nicht unterstütztes Ledger-Format."
   },
   "Some Kraken transactions use an unsupported ledger asset.": {
     "tr": "Bazı Kraken işlemlerindeki varlık türü henüz desteklenmiyor.",
@@ -4899,19 +5134,39 @@
     "de": "Einige Kraken-Transaktionen verwenden einen nicht unterstützten Vermögenswert."
   },
   "Kraken history is unavailable. Check API permissions and nonce settings.": {
-    "tr": "Kraken geçmişi alınamıyor. API izinlerini ve nonce ayarlarını kontrol et."
+    "tr": "Kraken geçmişi alınamıyor. API izinlerini ve nonce ayarlarını kontrol et.",
+    "es": "El historial de Kraken no está disponible. Revisa los permisos de la API y los ajustes de nonce.",
+    "ru": "История Kraken недоступна. Проверьте права API и настройки nonce.",
+    "fr": "L’historique Kraken est indisponible. Vérifiez les autorisations API et les paramètres de nonce.",
+    "de": "Der Kraken-Verlauf ist nicht verfügbar. Prüfe die API-Rechte und die Nonce-Einstellungen."
   },
   "Kraken ledger pagination changed. Retry history import.": {
-    "tr": "Kraken kayıt sıralaması değişti. Geçmiş aktarımını yeniden dene."
+    "tr": "Kraken kayıt sıralaması değişti. Geçmiş aktarımını yeniden dene.",
+    "es": "La paginación del libro mayor de Kraken cambió. Vuelve a intentar la importación del historial.",
+    "ru": "Порядок страниц журнала Kraken изменился. Повторите импорт истории.",
+    "fr": "La pagination du registre Kraken a changé. Relancez l’import de l’historique.",
+    "de": "Die Seitenfolge des Kraken-Ledgers hat sich geändert. Starte den Verlaufsimport erneut."
   },
   "Kraken ledger pagination is incomplete.": {
-    "tr": "Kraken işlem geçmişinin bazı sayfaları eksik."
+    "tr": "Kraken işlem geçmişinin bazı sayfaları eksik.",
+    "es": "Faltan páginas del libro mayor de Kraken.",
+    "ru": "Не все страницы журнала Kraken загружены.",
+    "fr": "Des pages du registre Kraken manquent.",
+    "de": "Seiten des Kraken-Ledgers fehlen."
   },
   "Invalid Kraken history response.": {
-    "tr": "Kraken işlem geçmişi yanıtı geçersiz."
+    "tr": "Kraken işlem geçmişi yanıtı geçersiz.",
+    "es": "Respuesta del historial de Kraken no válida.",
+    "ru": "Неверный ответ истории Kraken.",
+    "fr": "Réponse d’historique Kraken invalide.",
+    "de": "Ungültige Verlaufsantwort von Kraken."
   },
   "History import is available for Binance.com, Binance TR and Kraken.": {
-    "tr": "İşlem geçmişi Binance.com, Binance TR ve Kraken için aktarılabilir."
+    "tr": "İşlem geçmişi Binance.com, Binance TR ve Kraken için aktarılabilir.",
+    "es": "La importación del historial está disponible para Binance.com, Binance TR y Kraken.",
+    "ru": "Импорт истории доступен для Binance.com, Binance TR и Kraken.",
+    "fr": "L’import de l’historique est disponible pour Binance.com, Binance TR et Kraken.",
+    "de": "Der Verlaufsimport ist für Binance.com, Binance TR und Kraken verfügbar."
   },
   "Read-only connections cannot place orders. Binance.com, Binance TR and Kraken also import supported transaction history. Other providers currently import balances only.": {
     "tr": "Salt okunur bağlantılar emir veremez. Binance.com, Binance TR ve Kraken desteklenen işlem geçmişini de aktarır. Diğer sağlayıcılardan şu anda yalnızca bakiye alınır."
@@ -4923,10 +5178,18 @@
     "tr": "Alış tarihinin altındaki Alış / satış kayıtları düğmesini aç. Her alış ve satış asıl tutarı ve saatiyle listelenir. Borsadan getir desteklenen kayıtları yeniler. Maliyeti bilinmeyen başlangıç bakiyesi yeni alışlardan ayrı tutulur. Tam satıştan sonraki alış yeni dönem başlatır; önceki dönemler geçmişte korunur. Kraken için Query Funds ve Query ledger entries gerekir. İşlem kayıtlarında bulunmayan harici kart ücretleri dahil değildir."
   },
   "Received": {
-    "tr": "Gelen"
+    "tr": "Gelen",
+    "es": "Recibido",
+    "ru": "Получено",
+    "fr": "Reçu",
+    "de": "Erhalten"
   },
   "Spent": {
-    "tr": "Harcanan"
+    "tr": "Harcanan",
+    "es": "Gastado",
+    "ru": "Потрачено",
+    "fr": "Dépensé",
+    "de": "Ausgegeben"
   },
   "Binance.com imports Spot fills for held/discovered coins, plus Convert and fiat payments from the last 90 days initially. Choose Need older purchases? to extend that range. Purchases shows original transactions; Assets shows remaining FIFO lots. Missing transfers, rewards, older records or fee costs can prevent matching history to balances. Unknown costs stay unknown. Binance TR imports Spot fills, including TRY purchases. Kraken imports paired trade and Buy Crypto ledger entries; other providers import balances only. Use Purchase log → Missing old purchase details? on the existing asset if you have a receipt, instead of adding the same coins again.": {
     "tr": "Binance.com ve Binance TR desteklenen alış/satış geçmişini otomatik alır. Kraken, Query ledger entries izniyle eşleştirilen spot ve Buy Crypto kayıtlarını aktarır. Alımlar asıl işlemleri, Varlıklar FIFO ile kalan maliyeti gösterir. Eksik transferler veya eski kayıtlar maliyeti belirsiz bırakabilir; bilinmeyen maliyet sıfır sayılmaz. Eski maliyet bilinmese de yeni işlemler takip edilir. Dekontla tamamlama için Alış / satış kayıtları → Eski alış bilgileri eksik mi? yolunu kullan; aynı coinleri tekrar ekleme."
@@ -4946,7 +5209,11 @@
     "de": "Umwandlung"
   },
   "Kraken Spot, paired Buy Crypto and conversion ledger entries. Requires Data → Query ledger entries permission.": {
-    "tr": "Kraken Spot, eşleştirilmiş Kripto Al ve dönüştürme kayıtları. Data → Query ledger entries izni gerekir."
+    "tr": "Kraken Spot, eşleştirilmiş Kripto Al ve dönüştürme kayıtları. Data → Query ledger entries izni gerekir.",
+    "es": "Operaciones Spot de Kraken, compras Buy Crypto emparejadas y asientos de conversión del libro mayor. Requiere el permiso Data → Query ledger entries.",
+    "ru": "Спотовые сделки Kraken, связанные покупки Buy Crypto и записи конвертаций в журнале. Нужно разрешение Data → Query ledger entries.",
+    "fr": "Transactions Spot Kraken, achats Buy Crypto associés et écritures de conversion du registre. Nécessite l’autorisation Data → Query ledger entries.",
+    "de": "Kraken-Spot-Trades, zugeordnete Buy-Crypto-Käufe und Umwandlungsbuchungen im Ledger. Benötigt die Berechtigung Data → Query ledger entries."
   },
   "Are conversions tracked too?": {
     "tr": "Dönüştürme işlemleri de takip ediliyor mu?"
@@ -5132,13 +5399,21 @@
     "tr": "Kraken API anahtarının geçersiz olduğunu bildiriyor. Eşitlemeyi sürdürmek için çalışan, salt okunur bir anahtarla bağlan."
   },
   "Kraken could not verify the API secret. Check the saved key and secret.": {
-    "tr": "Kraken API gizli anahtarını doğrulayamadı. Kayıtlı API anahtarını ve gizli anahtarı kontrol et."
+    "tr": "Kraken API gizli anahtarını doğrulayamadı. Kayıtlı API anahtarını ve gizli anahtarı kontrol et.",
+    "es": "Kraken no pudo verificar el secreto API. Revisa la clave y el secreto guardados.",
+    "ru": "Kraken не смог проверить секрет API. Проверьте сохранённые ключ и секрет.",
+    "fr": "Kraken n’a pas pu vérifier le secret API. Vérifiez la clé et le secret enregistrés.",
+    "de": "Kraken konnte das API-Geheimnis nicht prüfen. Prüfe den gespeicherten Schlüssel und das Geheimnis."
   },
   "Kraken rejected the request order. Retry sync; use a separate key for each app.": {
     "tr": "Kraken istek sırasını reddetti. Yeniden eşitle; her uygulama için ayrı anahtar kullan."
   },
   "Kraken denied access. Check Query Funds and read-only permissions.": {
-    "tr": "Kraken erişimi reddetti. Query Funds ve salt okunur izinleri kontrol et."
+    "tr": "Kraken erişimi reddetti. Query Funds ve salt okunur izinleri kontrol et.",
+    "es": "Kraken denegó el acceso. Revisa Query Funds y los permisos de solo lectura.",
+    "ru": "Kraken отказал в доступе. Проверьте Query Funds и разрешения только для чтения.",
+    "fr": "Kraken a refusé l’accès. Vérifiez Query Funds et les droits en lecture seule.",
+    "de": "Kraken hat den Zugriff verweigert. Prüfe Query Funds und die Leserechte."
   },
   "Kraken rate limit reached. Retry later.": {
     "tr": "Kraken istek sınırına ulaşıldı. Daha sonra yeniden dene."
@@ -5192,7 +5467,11 @@
     "tr": "Bu anahtar zaten bağlı olan aynı Kraken hesabına ait; alım satım ve para çekme izinleri kapalı. Kayıtlı alış geçmişi korunsun."
   },
   "Kraken rejected this API key. Check that it still exists, its expiry and IP restrictions, then retry the saved key.": {
-    "tr": "Kraken bu API anahtarını reddetti. Anahtarın mevcut olduğunu, süresini ve IP kısıtlamalarını kontrol edip tekrar dene."
+    "tr": "Kraken bu API anahtarını reddetti. Anahtarın mevcut olduğunu, süresini ve IP kısıtlamalarını kontrol edip tekrar dene.",
+    "es": "Kraken rechazó esta clave API. Comprueba que siga existiendo, su caducidad y sus restricciones de IP, y vuelve a intentarlo con la clave guardada.",
+    "ru": "Kraken отклонил этот ключ API. Проверьте, что он ещё существует, срок его действия и ограничения по IP, затем повторите попытку с сохранённым ключом.",
+    "fr": "Kraken a refusé cette clé API. Vérifiez qu’elle existe toujours, sa date d’expiration et ses restrictions d’IP, puis réessayez avec la clé enregistrée.",
+    "de": "Kraken hat diesen API-Schlüssel abgelehnt. Prüfe, ob er noch existiert, wann er abläuft und welche IP-Beschränkungen gelten, und versuche es dann mit dem gespeicherten Schlüssel erneut."
   },
   "Kraken temporarily locked API access after failed requests. HardEarner will wait 20 minutes before retrying.": {
     "tr": "Kraken başarısız isteklerden sonra API erişimini geçici olarak kilitledi. HardEarner tekrar denemeden önce 20 dakika bekleyecek.",
@@ -5202,10 +5481,18 @@
     "de": "Kraken hat den API-Zugriff nach fehlgeschlagenen Anfragen vorübergehend gesperrt. HardEarner versucht es in 20 Minuten erneut."
   },
   "Kraken rate limit reached. Sync will retry after the cooldown.": {
-    "tr": "Kraken istek sınırına ulaşıldı. Bekleme süresi dolunca eşitleme tekrar denenecek."
+    "tr": "Kraken istek sınırına ulaşıldı. Bekleme süresi dolunca eşitleme tekrar denenecek.",
+    "es": "Se alcanzó el límite de solicitudes de Kraken. La sincronización se reintentará tras la pausa.",
+    "ru": "Достигнут лимит запросов Kraken. Синхронизация повторится после паузы.",
+    "fr": "Limite de requêtes Kraken atteinte. La synchronisation réessaiera après la pause.",
+    "de": "Anfragelimit von Kraken erreicht. Die Synchronisierung wird nach der Wartezeit erneut versucht."
   },
   "Kraken rejected the request order. Use a separate API key for each app, then retry.": {
-    "tr": "Kraken istek sırasını reddetti. Her uygulama için ayrı bir API anahtarı kullanıp tekrar dene."
+    "tr": "Kraken istek sırasını reddetti. Her uygulama için ayrı bir API anahtarı kullanıp tekrar dene.",
+    "es": "Kraken rechazó el orden de las solicitudes. Usa una clave API distinta para cada aplicación y vuelve a intentarlo.",
+    "ru": "Kraken отклонил порядок запросов. Используйте отдельный ключ API для каждого приложения и повторите попытку.",
+    "fr": "Kraken a refusé l’ordre des requêtes. Utilisez une clé API distincte pour chaque application, puis réessayez.",
+    "de": "Kraken hat die Reihenfolge der Anfragen abgelehnt. Nutze für jede App einen eigenen API-Schlüssel und versuche es dann erneut."
   },
   "Wait until the displayed retry time before contacting Kraken again.": {
     "tr": "Kraken’e tekrar bağlanmadan önce gösterilen yeniden deneme zamanını bekle."
@@ -5493,13 +5780,18 @@
     "tr": "Bu varlık için erişilebilir bir Kraken USD spot piyasası yok."
   },
   "Binance TR refused this date range (three-month limit). Saved records are kept.": {
-    "tr": "Binance TR bu tarih aralığını kabul etmedi (üç aylık sınır). Kayıtlı işlemler korunur."
-  },
-  "Requested from": {
-    "tr": "İstenen başlangıç"
+    "tr": "Binance TR bu tarih aralığını kabul etmedi (üç aylık sınır). Kayıtlı işlemler korunur.",
+    "es": "Binance TR rechazó este intervalo de fechas (límite de tres meses). Se conservan los registros guardados.",
+    "ru": "Binance TR отклонил этот диапазон дат (ограничение в три месяца). Сохранённые записи остаются.",
+    "fr": "Binance TR a refusé cette plage de dates (limite de trois mois). Les enregistrements sauvegardés sont conservés.",
+    "de": "Binance TR hat diesen Zeitraum abgelehnt (Grenze von drei Monaten). Gespeicherte Einträge bleiben erhalten."
   },
   "Trading pairs checked": {
-    "tr": "Kontrol edilen işlem çiftleri"
+    "tr": "Kontrol edilen işlem çiftleri",
+    "es": "Pares de negociación revisados",
+    "ru": "Проверено торговых пар",
+    "fr": "Paires de trading vérifiées",
+    "de": "Geprüfte Handelspaare"
   },
   "Deposit": {
     "tr": "Yatırma",
@@ -5516,7 +5808,11 @@
     "de": "Auszahlung"
   },
   "Reward": {
-    "tr": "Ödül"
+    "tr": "Ödül",
+    "es": "Recompensa",
+    "ru": "Вознаграждение",
+    "fr": "Récompense",
+    "de": "Belohnung"
   },
   "Transfer": {
     "tr": "Transfer",
@@ -5549,7 +5845,11 @@
     "de": "Erfasstes Kapital"
   },
   "tracked capital": {
-    "tr": "takip edilen sermaye"
+    "tr": "takip edilen sermaye",
+    "es": "de capital en seguimiento",
+    "ru": "отслеживаемого капитала",
+    "fr": "de capital suivi",
+    "de": "erfasstes Kapital"
   },
   "Includes entry-value estimate": {
     "tr": "Giriş değeri tahmini içerir",
@@ -5559,28 +5859,60 @@
     "de": "Enthält einen geschätzten Einstiegswert"
   },
   "Where this money came from": {
-    "tr": "Bu para nereden geldi?"
+    "tr": "Bu para nereden geldi?",
+    "es": "De dónde viene este dinero",
+    "ru": "Откуда эти деньги",
+    "fr": "D’où vient cet argent",
+    "de": "Woher dieses Geld kommt"
   },
   "Original invested capital follows linked transfers and conversions. Trade value is the USD market value at that moment. These are different figures; this is not a tax report.": {
-    "tr": "İlk yatırılan sermaye, eşleştirilen transferleri ve dönüşümleri takip eder. İşlem değeri ise işlem anındaki USD piyasa değeridir. Bunlar farklı tutarlardır; bu ekran vergi raporu değildir."
+    "tr": "İlk yatırılan sermaye, eşleştirilen transferleri ve dönüşümleri takip eder. İşlem değeri ise işlem anındaki USD piyasa değeridir. Bunlar farklı tutarlardır; bu ekran vergi raporu değildir.",
+    "es": "El capital invertido original sigue las transferencias y conversiones vinculadas. El valor de la operación es el valor de mercado en USD en ese momento. Son cifras distintas. No es un informe fiscal.",
+    "ru": "Изначально вложенный капитал прослеживается через связанные переводы и конвертации. Стоимость сделки равна рыночной стоимости в USD в тот момент. Это разные величины. Это не налоговый отчёт.",
+    "fr": "Le capital investi d’origine suit les transferts et conversions liés. La valeur de la transaction est la valeur de marché en USD à ce moment-là. Ce sont des montants différents. Ce n’est pas un rapport fiscal.",
+    "de": "Das ursprünglich investierte Kapital folgt verknüpften Transfers und Umwandlungen. Der Handelswert ist der USD-Marktwert in diesem Moment. Das sind verschiedene Zahlen. Dies ist kein Steuerbericht."
   },
   "Remaining original capital": {
-    "tr": "Kalan ilk sermaye"
+    "tr": "Kalan ilk sermaye",
+    "es": "Capital original restante",
+    "ru": "Оставшийся исходный капитал",
+    "fr": "Capital d’origine restant",
+    "de": "Verbleibendes ursprüngliches Kapital"
   },
   "Includes estimate": {
-    "tr": "Tahmin içerir"
+    "tr": "Tahmin içerir",
+    "es": "Incluye estimación",
+    "ru": "Включает оценку",
+    "fr": "Inclut une estimation",
+    "de": "Enthält Schätzung"
   },
   "First recorded value": {
-    "tr": "İlk kaydedilen değer"
+    "tr": "İlk kaydedilen değer",
+    "es": "Primer valor registrado",
+    "ru": "Первое зафиксированное значение",
+    "fr": "Première valeur enregistrée",
+    "de": "Erster erfasster Wert"
   },
   "Trade value": {
-    "tr": "İşlem değeri"
+    "tr": "İşlem değeri",
+    "es": "Valor de la operación",
+    "ru": "Стоимость сделки",
+    "fr": "Valeur de la transaction",
+    "de": "Handelswert"
   },
   "Price / unit": {
-    "tr": "Birim fiyat"
+    "tr": "Birim fiyat",
+    "es": "Precio / unidad",
+    "ru": "Цена / ед.",
+    "fr": "Prix / unité",
+    "de": "Preis / Einheit"
   },
   "Fees": {
-    "tr": "Ücretler"
+    "tr": "Ücretler",
+    "es": "Comisiones",
+    "ru": "Комиссии",
+    "fr": "Frais",
+    "de": "Gebühren"
   },
   "Matched by transaction hash": {
     "tr": "İşlem kimliğiyle eşleştirildi",
@@ -5597,91 +5929,200 @@
     "de": "Netzwerkgebühr"
   },
   "Estimated historical market value": {
-    "tr": "Tahmini geçmiş piyasa değeri"
+    "tr": "Tahmini geçmiş piyasa değeri",
+    "es": "Valor de mercado histórico estimado",
+    "ru": "Оценочная историческая рыночная стоимость",
+    "fr": "Valeur de marché historique estimée",
+    "de": "Geschätzter historischer Marktwert"
   },
   "External deposit entry value": {
-    "tr": "Dışarıdan gelen paranın giriş değeri"
+    "tr": "Dışarıdan gelen paranın giriş değeri",
+    "es": "Valor de entrada del depósito externo",
+    "ru": "Входная стоимость внешнего пополнения",
+    "fr": "Valeur d’entrée du dépôt externe",
+    "de": "Einstiegswert der externen Einzahlung"
   },
   "Reward entry value": {
-    "tr": "Ödülün giriş değeri"
+    "tr": "Ödülün giriş değeri",
+    "es": "Valor de entrada de la recompensa",
+    "ru": "Входная стоимость вознаграждения",
+    "fr": "Valeur d’entrée de la récompense",
+    "de": "Einstiegswert der Belohnung"
   },
   "First observed spend · earlier acquisition unavailable": {
-    "tr": "İlk görülen harcama · önceki alış kaydı eksik"
+    "tr": "İlk görülen harcama · önceki alış kaydı eksik",
+    "es": "Primer gasto observado · sin datos de la adquisición anterior",
+    "ru": "Первый замеченный расход · более ранняя покупка неизвестна",
+    "fr": "Première dépense observée · acquisition antérieure indisponible",
+    "de": "Erste beobachtete Ausgabe · frühere Anschaffung nicht verfügbar"
   },
   "Balance first observed by HardEarner · earlier acquisition unavailable": {
-    "tr": "HardEarner ilk gördüğündeki bakiye · önceki alış kaydı eksik"
+    "tr": "HardEarner ilk gördüğündeki bakiye · önceki alış kaydı eksik",
+    "es": "Saldo observado por primera vez por HardEarner · sin datos de la adquisición anterior",
+    "ru": "Баланс, впервые замеченный HardEarner · более ранняя покупка неизвестна",
+    "fr": "Solde observé pour la première fois par HardEarner · acquisition antérieure indisponible",
+    "de": "Von HardEarner zuerst beobachteter Bestand · frühere Anschaffung nicht verfügbar"
   },
   "Trail rows show the original full transactions. Remaining capital above is allocated to this lot after fees and partial sales.": {
-    "tr": "Zincirdeki satırlar ilk işlemlerin tamamını gösterir. Yukarıdaki kalan sermaye, ücretler ve kısmi satışlar sonrası bu alım payına ayrılan tutardır."
+    "tr": "Zincirdeki satırlar ilk işlemlerin tamamını gösterir. Yukarıdaki kalan sermaye, ücretler ve kısmi satışlar sonrası bu alım payına ayrılan tutardır.",
+    "es": "Las filas del recorrido muestran las transacciones originales completas. El capital restante de arriba se asigna a este lote después de comisiones y ventas parciales.",
+    "ru": "Строки цепочки показывают исходные операции целиком. Оставшийся капитал выше относится к этому лоту после комиссий и частичных продаж.",
+    "fr": "Les lignes du parcours montrent les transactions d’origine complètes. Le capital restant ci-dessus est attribué à ce lot après frais et ventes partielles.",
+    "de": "Die Zeilen der Kette zeigen die ursprünglichen Transaktionen vollständig. Das verbleibende Kapital oben ist diesem Kauf nach Gebühren und Teilverkäufen zugeordnet."
   },
   "Import missing Binance TR conversions": {
-    "tr": "Eksik Binance TR dönüşümlerini aktar"
+    "tr": "Eksik Binance TR dönüşümlerini aktar",
+    "es": "Importar conversiones de Binance TR que faltan",
+    "ru": "Импортировать недостающие конвертации Binance TR",
+    "fr": "Importer les conversions Binance TR manquantes",
+    "de": "Fehlende Binance-TR-Umwandlungen importieren"
   },
   "Binance TR does not expose Convert records through its documented Spot API. Export completed conversion records from Account statement → Account records, then copy their table from Excel including the column headings, or save that sheet as CSV. Nothing is sent to a server.": {
-    "tr": "Binance TR belgelenmiş Spot API üzerinden Dönüştür kayıtlarını sunmuyor. Hesap Dökümü → Hesap Kayıtları üzerinden tamamlanmış dönüşümleri dışa aktarın; Excel tablosunu başlıklarıyla kopyalayın veya CSV olarak kaydedin. Veriler bir sunucuya gönderilmez."
+    "tr": "Binance TR belgelenmiş Spot API üzerinden Dönüştür kayıtlarını sunmuyor. Hesap Dökümü → Hesap Kayıtları üzerinden tamamlanmış dönüşümleri dışa aktarın; Excel tablosunu başlıklarıyla kopyalayın veya CSV olarak kaydedin. Veriler bir sunucuya gönderilmez.",
+    "es": "Binance TR no ofrece los registros de Convert a través de su API Spot documentada. Exporta las conversiones completadas desde Account statement → Account records y copia su tabla desde Excel con los encabezados de columna, o guarda esa hoja como CSV. No se envía nada a ningún servidor.",
+    "ru": "Binance TR не отдаёт записи Convert через документированный Spot API. Экспортируйте завершённые конвертации в разделе Account statement → Account records, затем скопируйте таблицу из Excel вместе с заголовками столбцов или сохраните лист как CSV. Ничего не отправляется на сервер.",
+    "fr": "Binance TR ne fournit pas les enregistrements Convert via son API Spot documentée. Exportez les conversions terminées depuis Account statement → Account records, puis copiez leur tableau depuis Excel avec les en-têtes de colonnes, ou enregistrez cette feuille au format CSV. Rien n’est envoyé à un serveur.",
+    "de": "Binance TR stellt Convert-Einträge nicht über seine dokumentierte Spot-API bereit. Exportiere abgeschlossene Umwandlungen unter Account statement → Account records und kopiere die Tabelle samt Spaltenüberschriften aus Excel, oder speichere das Blatt als CSV. Es wird nichts an einen Server gesendet."
   },
   "Open Binance TR records": {
-    "tr": "Binance TR kayıtlarını aç"
+    "tr": "Binance TR kayıtlarını aç",
+    "es": "Abrir registros de Binance TR",
+    "ru": "Открыть записи Binance TR",
+    "fr": "Ouvrir les enregistrements Binance TR",
+    "de": "Binance-TR-Einträge öffnen"
   },
   "Choose CSV or text file": {
-    "tr": "CSV veya metin dosyası seç"
+    "tr": "CSV veya metin dosyası seç",
+    "es": "Elegir archivo CSV o de texto",
+    "ru": "Выбрать файл CSV или текстовый файл",
+    "fr": "Choisir un fichier CSV ou texte",
+    "de": "CSV- oder Textdatei wählen"
   },
   "Or paste the table": {
-    "tr": "Veya tabloyu yapıştır"
+    "tr": "Veya tabloyu yapıştır",
+    "es": "O pega la tabla",
+    "ru": "Или вставьте таблицу",
+    "fr": "Ou collez le tableau",
+    "de": "Oder füge die Tabelle ein"
   },
   "Paid coin": {
-    "tr": "Ödenen para birimi"
+    "tr": "Ödenen para birimi",
+    "es": "Moneda pagada",
+    "ru": "Монета оплаты",
+    "fr": "Actif payé",
+    "de": "Bezahlter Coin"
   },
   "Paid amount": {
-    "tr": "Ödenen tutar"
+    "tr": "Ödenen tutar",
+    "es": "Importe pagado",
+    "ru": "Оплаченная сумма",
+    "fr": "Montant payé",
+    "de": "Bezahlter Betrag"
   },
   "Received coin": {
-    "tr": "Alınan para birimi"
+    "tr": "Alınan para birimi",
+    "es": "Moneda recibida",
+    "ru": "Полученная монета",
+    "fr": "Actif reçu",
+    "de": "Erhaltener Coin"
   },
   "Received amount": {
-    "tr": "Alınan tutar"
+    "tr": "Alınan tutar",
+    "es": "Importe recibido",
+    "ru": "Полученная сумма",
+    "fr": "Montant reçu",
+    "de": "Erhaltener Betrag"
   },
   "Fee amount (optional)": {
-    "tr": "Ücret tutarı (isteğe bağlı)"
+    "tr": "Ücret tutarı (isteğe bağlı)",
+    "es": "Importe de la comisión (opcional)",
+    "ru": "Сумма комиссии (необязательно)",
+    "fr": "Montant des frais (facultatif)",
+    "de": "Gebührenbetrag (optional)"
   },
   "Fee coin (optional)": {
-    "tr": "Ücret para birimi (isteğe bağlı)"
+    "tr": "Ücret para birimi (isteğe bağlı)",
+    "es": "Moneda de la comisión (opcional)",
+    "ru": "Монета комиссии (необязательно)",
+    "fr": "Actif des frais (facultatif)",
+    "de": "Gebühren-Coin (optional)"
   },
   "Choose column": {
-    "tr": "Sütun seç"
+    "tr": "Sütun seç",
+    "es": "Elegir columna",
+    "ru": "Выберите столбец",
+    "fr": "Choisir une colonne",
+    "de": "Spalte wählen"
   },
   "Decimal format": {
-    "tr": "Sayı biçimi"
+    "tr": "Sayı biçimi",
+    "es": "Formato decimal",
+    "ru": "Формат чисел",
+    "fr": "Format décimal",
+    "de": "Dezimalformat"
   },
   "Date format": {
-    "tr": "Tarih biçimi"
+    "tr": "Tarih biçimi",
+    "es": "Formato de fecha",
+    "ru": "Формат даты",
+    "fr": "Format de date",
+    "de": "Datumsformat"
   },
   "Statement time zone": {
-    "tr": "Kayıt saat dilimi"
+    "tr": "Kayıt saat dilimi",
+    "es": "Zona horaria del extracto",
+    "ru": "Часовой пояс выписки",
+    "fr": "Fuseau horaire du relevé",
+    "de": "Zeitzone des Kontoauszugs"
   },
   "Unknown · preserve displayed time": {
-    "tr": "Bilinmiyor · görünen saati koru"
+    "tr": "Bilinmiyor · görünen saati koru",
+    "es": "Desconocida · conservar la hora mostrada",
+    "ru": "Неизвестен · сохранить показанное время",
+    "fr": "Inconnu · conserver l’heure affichée",
+    "de": "Unbekannt · angezeigte Uhrzeit beibehalten"
   },
   "Time zone unverified": {
-    "tr": "Saat dilimi doğrulanmadı"
+    "tr": "Saat dilimi doğrulanmadı",
+    "es": "Zona horaria sin verificar",
+    "ru": "Часовой пояс не проверен",
+    "fr": "Fuseau horaire non vérifié",
+    "de": "Zeitzone nicht überprüft"
   },
   "Preview conversions": {
-    "tr": "Dönüşümleri önizle"
-  },
-  "conversion rows": {
-    "tr": "dönüşüm kaydı"
+    "tr": "Dönüşümleri önizle",
+    "es": "Previsualizar conversiones",
+    "ru": "Предпросмотр конвертаций",
+    "fr": "Aperçu des conversions",
+    "de": "Vorschau der Umwandlungen"
   },
   "Preview shows first 30": {
-    "tr": "Önizlemede ilk 30 kayıt"
+    "tr": "Önizlemede ilk 30 kayıt",
+    "es": "La vista previa muestra las 30 primeras",
+    "ru": "В предпросмотре первые 30",
+    "fr": "L’aperçu affiche les 30 premières",
+    "de": "Vorschau zeigt die ersten 30"
   },
   "Import reviewed conversions": {
-    "tr": "Kontrol edilen dönüşümleri aktar"
+    "tr": "Kontrol edilen dönüşümleri aktar",
+    "es": "Importar conversiones revisadas",
+    "ru": "Импортировать проверенные конвертации",
+    "fr": "Importer les conversions vérifiées",
+    "de": "Geprüfte Umwandlungen importieren"
   },
   "I checked the amounts and times. These are completed conversions; paid and received amounts exclude any separately entered fee.": {
-    "tr": "Tutarları ve saatleri kontrol ettim. Bunlar tamamlanmış dönüşümlerdir; ayrıca girilen ücretler, ödenen ve alınan tutarlara dahil değildir."
+    "tr": "Tutarları ve saatleri kontrol ettim. Bunlar tamamlanmış dönüşümlerdir; ayrıca girilen ücretler, ödenen ve alınan tutarlara dahil değildir.",
+    "es": "He revisado los importes y las horas. Son conversiones completadas y los importes pagados y recibidos no incluyen ninguna comisión introducida por separado.",
+    "ru": "Суммы и время проверены. Это завершённые конвертации. Оплаченные и полученные суммы не включают отдельно указанную комиссию.",
+    "fr": "J’ai vérifié les montants et les heures. Ce sont des conversions terminées. Les montants payés et reçus excluent tous les frais saisis séparément.",
+    "de": "Ich habe Beträge und Zeiten geprüft. Es sind abgeschlossene Umwandlungen. Bezahlte und erhaltene Beträge enthalten keine separat eingegebene Gebühr."
   },
   "Conversions imported. Linked holdings have been recalculated. Re-importing the same records does not duplicate them.": {
-    "tr": "Dönüşümler aktarıldı. Bağlı varlıklar yeniden hesaplandı. Aynı kayıtları tekrar aktarmak kopya oluşturmaz."
+    "tr": "Dönüşümler aktarıldı. Bağlı varlıklar yeniden hesaplandı. Aynı kayıtları tekrar aktarmak kopya oluşturmaz.",
+    "es": "Conversiones importadas. Se han recalculado los activos vinculados. Volver a importar los mismos registros no los duplica.",
+    "ru": "Конвертации импортированы. Связанные активы пересчитаны. Повторный импорт тех же записей не создаёт дубликатов.",
+    "fr": "Conversions importées. Les avoirs liés ont été recalculés. Réimporter les mêmes enregistrements ne les duplique pas.",
+    "de": "Umwandlungen importiert. Verknüpfte Bestände wurden neu berechnet. Ein erneuter Import derselben Einträge erzeugt keine Duplikate."
   },
   "Your own wallets": {
     "tr": "Kendi cüzdanlarınız"
@@ -5739,10 +6180,18 @@
     "tr": "Karmaşık takaslar, köprüler ve DeFi pozisyonları inceleme gerektirebilir. Eşleşmeyen girişlerde alış işlemi uydurulmaz; giriş değeri tahmini kullanılır."
   },
   "Binance TR Spot fills and funding records. Convert records need a statement import.": {
-    "tr": "Binance TR Spot işlemleri ve para giriş/çıkış kayıtları. Dönüştür kayıtları için döküm aktarımı gerekir."
+    "tr": "Binance TR Spot işlemleri ve para giriş/çıkış kayıtları. Dönüştür kayıtları için döküm aktarımı gerekir.",
+    "es": "Operaciones Spot ejecutadas y registros de depósitos y retiros de Binance TR. Las conversiones requieren importar un extracto.",
+    "ru": "Исполненные спотовые сделки, пополнения и выводы Binance TR. Для конвертаций нужен импорт выписки.",
+    "fr": "Transactions Spot exécutées, dépôts et retraits Binance TR. Les conversions nécessitent l’import d’un relevé.",
+    "de": "Ausgeführte Spot-Trades sowie Ein- und Auszahlungen von Binance TR. Für Umwandlungen ist ein Kontoauszug-Import nötig."
   },
   "Transfers between connected accounts carry capital when transaction hashes and quantities match. External deposits use a labelled historical USD entry value where available. Missing history or prices remain visible.": {
-    "tr": "Bağlı hesaplar arasındaki transferler, işlem kimliği ve miktar eşleştiğinde sermayeyi taşır. Dış kaynaklı yatırmalarda mevcutsa açıkça belirtilen geçmiş USD giriş değeri kullanılır. Eksik kayıtlar ve fiyatlar gizlenmez."
+    "tr": "Bağlı hesaplar arasındaki transferler, işlem kimliği ve miktar eşleştiğinde sermayeyi taşır. Dış kaynaklı yatırmalarda mevcutsa açıkça belirtilen geçmiş USD giriş değeri kullanılır. Eksik kayıtlar ve fiyatlar gizlenmez.",
+    "es": "Las transferencias entre cuentas conectadas trasladan el capital cuando coinciden los hashes de transacción y las cantidades. Los depósitos externos usan un valor de entrada histórico en USD, indicado como tal, cuando está disponible. El historial o los precios que faltan se siguen mostrando.",
+    "ru": "Переводы между подключёнными счетами переносят капитал, если совпадают хеши транзакций и количества. Для внешних пополнений используется отмеченная историческая входная стоимость в USD, если она доступна. Недостающая история и цены не скрываются.",
+    "fr": "Les transferts entre comptes connectés reportent le capital lorsque les hash de transaction et les quantités correspondent. Les dépôts externes utilisent une valeur d’entrée historique en USD, signalée comme telle, lorsqu’elle est disponible. L’historique ou les prix manquants restent visibles.",
+    "de": "Transfers zwischen verbundenen Konten übertragen Kapital, wenn Transaktions-Hashes und Mengen übereinstimmen. Externe Einzahlungen verwenden einen gekennzeichneten historischen USD-Einstiegswert, sofern verfügbar. Fehlender Verlauf oder fehlende Preise bleiben sichtbar."
   },
   "See your funding trail": {
     "tr": "Paranın izini takip edin"
@@ -5794,10 +6243,18 @@
     "de": "Ein Teil des Kapitals beruht auf einem geschätzten Einstiegswert. Klappe das Kaufprotokoll auf, um die Nachweise zu sehen."
   },
   "Undo last conversion import": {
-    "tr": "Son dönüştürme aktarımını geri al"
+    "tr": "Son dönüştürme aktarımını geri al",
+    "es": "Deshacer la última importación de conversiones",
+    "ru": "Отменить последний импорт конвертаций",
+    "fr": "Annuler le dernier import de conversions",
+    "de": "Letzten Umwandlungsimport rückgängig machen"
   },
   "Historical USD values use daily fiat FX or a one-minute market close. They are reference estimates, not exact USD execution prices.": {
-    "tr": "Geçmiş USD değerleri günlük döviz kurlarını veya bir dakikalık piyasa kapanışını kullanır. Bunlar referans tahminleridir; işlemin kesin USD kuru değildir."
+    "tr": "Geçmiş USD değerleri günlük döviz kurlarını veya bir dakikalık piyasa kapanışını kullanır. Bunlar referans tahminleridir; işlemin kesin USD kuru değildir.",
+    "es": "Los valores históricos en USD usan tipos de cambio fiat diarios o el cierre de mercado de un minuto. Son estimaciones de referencia, no precios exactos de ejecución en USD.",
+    "ru": "Исторические значения в USD рассчитаны по дневным курсам фиатных валют или по цене закрытия минутной свечи. Это ориентировочные оценки, а не точные цены исполнения в USD.",
+    "fr": "Les valeurs historiques en USD utilisent les taux de change fiat quotidiens ou la clôture de marché à la minute. Ce sont des estimations de référence, pas des prix d’exécution exacts en USD.",
+    "de": "Historische USD-Werte nutzen tägliche Fiat-Wechselkurse oder den Marktschlusskurs einer Minute. Es sind Referenzschätzungen, keine exakten USD-Ausführungspreise."
   },
   "Stocks & funds": {
     "tr": "Hisseler ve fonlar",
@@ -6383,14 +6840,23 @@
   },
   "Corporate actions": {
     "tr": "Şirket işlemleri",
+    "es": "Operaciones corporativas",
+    "ru": "Корпоративные действия",
+    "fr": "Opérations sur titres",
     "de": "Kapitalmaßnahmen"
   },
   "Reported quantity": {
     "tr": "Bildirilen miktar",
+    "es": "Cantidad declarada",
+    "ru": "Заявленное количество",
+    "fr": "Quantité déclarée",
     "de": "Gemeldete Menge"
   },
   "Splits and other corporate actions change positions. Daily P/L remains unavailable when their impact cannot be fully reconciled.": {
     "tr": "Bölünme ve diğer şirket işlemleri pozisyonları değiştirir. Etkileri tam uzlaştırılamadığında günlük kâr/zarar gösterilmez.",
+    "es": "Los splits y otras operaciones corporativas cambian las posiciones. La ganancia/pérdida diaria no está disponible si su efecto no se puede conciliar por completo.",
+    "ru": "Сплиты и другие корпоративные действия меняют позиции. Дневная прибыль/убыток недоступны, если их влияние нельзя полностью сверить.",
+    "fr": "Les divisions d’actions et autres opérations sur titres modifient les positions. Le gain/perte du jour reste indisponible tant que leur effet ne peut pas être entièrement rapproché.",
     "de": "Splits und andere Kapitalmaßnahmen ändern Positionen. Kann ihr Einfluss nicht vollständig abgeglichen werden, bleibt das Tagesergebnis unbekannt."
   },
   "Missing historical flow price": {
@@ -7209,5 +7675,775 @@
     "ru": "Неверный актив Kraken.",
     "fr": "Actif Kraken invalide.",
     "de": "Ungültiger Kraken-Vermögenswert."
+  },
+  "Imported transactions": {
+    "tr": "Aktarılan işlemler",
+    "es": "Transacciones importadas",
+    "ru": "Импортировано операций",
+    "fr": "Transactions importées",
+    "de": "Importierte Transaktionen"
+  },
+  "Trading 212 filled orders, dividends, cash movements and reported fees. Corporate actions are kept separately; balances remain authoritative.": {
+    "tr": "Trading 212’de gerçekleşen emirler, temettüler, nakit hareketleri ve bildirilen ücretler. Şirket işlemleri ayrı tutulur. Bakiyeler her zaman esas alınır.",
+    "es": "Órdenes ejecutadas, dividendos, movimientos de efectivo y comisiones declaradas de Trading 212. Las operaciones corporativas se guardan aparte. Los saldos siguen siendo la referencia.",
+    "ru": "Исполненные ордера, дивиденды, движения денежных средств и указанные комиссии Trading 212. Корпоративные действия хранятся отдельно. Основой остаются балансы.",
+    "fr": "Ordres exécutés, dividendes, mouvements d’espèces et frais déclarés de Trading 212. Les opérations sur titres sont conservées à part. Les soldes font foi.",
+    "de": "Ausgeführte Orders, Dividenden, Bargeldbewegungen und gemeldete Gebühren von Trading 212. Kapitalmaßnahmen werden getrennt geführt. Maßgeblich bleiben die Bestände."
+  },
+  "Spot trades for held and previously discovered coins, plus Convert and fiat payments.": {
+    "tr": "Eldeki ve daha önce tespit edilen coin’lerin Spot işlemleri, ayrıca Convert ve itibari para ödemeleri.",
+    "es": "Operaciones Spot de las monedas que tienes o que se detectaron antes, además de pagos con Convert y pagos fiat.",
+    "ru": "Спотовые сделки по монетам, которые есть на счёте или были найдены ранее, а также операции Convert и оплаты фиатом.",
+    "fr": "Transactions Spot pour les cryptos détenues ou déjà repérées, ainsi que les paiements Convert et fiat.",
+    "de": "Spot-Trades für gehaltene und früher erkannte Coins sowie Convert- und Fiat-Zahlungen."
+  },
+  "Convert and fiat payments requested from": {
+    "tr": "Convert ve itibari para ödemeleri için başlangıç",
+    "es": "Inicio del historial de Convert y pagos fiat",
+    "ru": "Начало периода для Convert и оплат фиатом",
+    "fr": "Début de l’historique Convert et des paiements fiat",
+    "de": "Beginn für Convert- und Fiat-Zahlungen"
+  },
+  "History requested from": {
+    "tr": "Geçmiş için istenen başlangıç",
+    "es": "Inicio del historial solicitado",
+    "ru": "Начало запрошенной истории",
+    "fr": "Début de l’historique demandé",
+    "de": "Beginn des angeforderten Verlaufs"
+  },
+  "New transactions are checked every five minutes while HardEarner is running.": {
+    "tr": "HardEarner çalışırken yeni işlemler beş dakikada bir kontrol edilir.",
+    "es": "Mientras HardEarner está abierto, se buscan transacciones nuevas cada cinco minutos.",
+    "ru": "Пока HardEarner запущен, новые операции проверяются каждые пять минут.",
+    "fr": "Tant que HardEarner est ouvert, les nouvelles transactions sont vérifiées toutes les cinq minutes.",
+    "de": "Solange HardEarner läuft, wird alle fünf Minuten nach neuen Transaktionen gesucht."
+  },
+  "Column": {
+    "tr": "Sütun",
+    "es": "Columna",
+    "ru": "Столбец",
+    "fr": "Colonne",
+    "de": "Spalte"
+  },
+  "Türkiye": {
+    "tr": "Türkiye",
+    "es": "Turquía",
+    "ru": "Турция",
+    "fr": "Turquie",
+    "de": "Türkei"
+  },
+  "UK summer": {
+    "tr": "Birleşik Krallık yaz saati",
+    "es": "Reino Unido, horario de verano",
+    "ru": "Великобритания, летнее время",
+    "fr": "Royaume-Uni, heure d’été",
+    "de": "Vereinigtes Königreich, Sommerzeit"
+  },
+  "UK winter": {
+    "tr": "Birleşik Krallık kış saati",
+    "es": "Reino Unido, horario de invierno",
+    "ru": "Великобритания, зимнее время",
+    "fr": "Royaume-Uni, heure d’hiver",
+    "de": "Vereinigtes Königreich, Winterzeit"
+  },
+  "Conversion rows": {
+    "tr": "Dönüşüm satırları",
+    "es": "Filas de conversión",
+    "ru": "Строк конвертаций",
+    "fr": "Lignes de conversion",
+    "de": "Umwandlungszeilen"
+  },
+  "Statement must be under 2 MB.": {
+    "tr": "Döküm 2 MB’tan küçük olmalı.",
+    "es": "El extracto debe ocupar menos de 2 MB.",
+    "ru": "Выписка должна быть меньше 2 МБ.",
+    "fr": "Le relevé doit faire moins de 2 Mo.",
+    "de": "Der Kontoauszug muss kleiner als 2 MB sein."
+  },
+  "Invalid transaction amount.": {
+    "tr": "Geçersiz işlem tutarı.",
+    "es": "Importe de transacción no válido.",
+    "ru": "Неверная сумма операции.",
+    "fr": "Montant de transaction invalide.",
+    "de": "Ungültiger Transaktionsbetrag."
+  },
+  "Invalid transaction identifier.": {
+    "tr": "Geçersiz işlem kimliği.",
+    "es": "Identificador de transacción no válido.",
+    "ru": "Неверный идентификатор операции.",
+    "fr": "Identifiant de transaction invalide.",
+    "de": "Ungültige Transaktionskennung."
+  },
+  "Unsafe transaction identifier.": {
+    "tr": "Güvenli olmayan işlem kimliği.",
+    "es": "Identificador de transacción no seguro.",
+    "ru": "Небезопасный идентификатор операции.",
+    "fr": "Identifiant de transaction non sûr.",
+    "de": "Unsichere Transaktionskennung."
+  },
+  "Invalid transaction date.": {
+    "tr": "Geçersiz işlem tarihi.",
+    "es": "Fecha de transacción no válida.",
+    "ru": "Неверная дата операции.",
+    "fr": "Date de transaction invalide.",
+    "de": "Ungültiges Transaktionsdatum."
+  },
+  "Invalid transaction asset.": {
+    "tr": "Geçersiz işlem varlığı.",
+    "es": "Activo de transacción no válido.",
+    "ru": "Неверный актив операции.",
+    "fr": "Actif de transaction invalide.",
+    "de": "Ungültiger Vermögenswert in der Transaktion."
+  },
+  "Invalid trade response.": {
+    "tr": "İşlem yanıtı geçersiz.",
+    "es": "Respuesta de operaciones no válida.",
+    "ru": "Неверный ответ со сделками.",
+    "fr": "Réponse de transactions invalide.",
+    "de": "Ungültige Trade-Antwort."
+  },
+  "Transaction storage limit reached; saved history was kept.": {
+    "tr": "İşlem saklama sınırına ulaşıldı. Kaydedilmiş geçmiş korundu.",
+    "es": "Se alcanzó el límite de almacenamiento de transacciones. Se conservó el historial guardado.",
+    "ru": "Достигнут лимит хранения операций. Сохранённая история осталась.",
+    "fr": "Limite de stockage des transactions atteinte. L’historique enregistré a été conservé.",
+    "de": "Speicherlimit für Transaktionen erreicht. Der gespeicherte Verlauf blieb erhalten."
+  },
+  "Trading pairs are unavailable.": {
+    "tr": "İşlem çiftleri alınamıyor.",
+    "es": "Los pares de negociación no están disponibles.",
+    "ru": "Торговые пары недоступны.",
+    "fr": "Les paires de trading sont indisponibles.",
+    "de": "Handelspaare sind nicht verfügbar."
+  },
+  "Invalid trade history.": {
+    "tr": "İşlem geçmişi geçersiz.",
+    "es": "Historial de operaciones no válido.",
+    "ru": "Неверная история сделок.",
+    "fr": "Historique des transactions invalide.",
+    "de": "Ungültiger Trade-Verlauf."
+  },
+  "Trade pagination did not advance.": {
+    "tr": "İşlem geçmişinde sonraki sayfaya geçilemedi.",
+    "es": "No se pudo pasar a la página siguiente de operaciones.",
+    "ru": "Не удалось перейти к следующей странице сделок.",
+    "fr": "Impossible de passer à la page suivante des transactions.",
+    "de": "Die nächste Seite der Trades konnte nicht erreicht werden."
+  },
+  "Incomplete Convert history.": {
+    "tr": "Convert geçmişi eksik.",
+    "es": "Historial de Convert incompleto.",
+    "ru": "История Convert неполная.",
+    "fr": "Historique Convert incomplet.",
+    "de": "Convert-Verlauf unvollständig."
+  },
+  "Convert history is too dense; saved rows were kept.": {
+    "tr": "Convert geçmişi çok yoğun. Kaydedilmiş satırlar korundu.",
+    "es": "El historial de Convert es demasiado denso. Se conservaron las filas guardadas.",
+    "ru": "История Convert слишком плотная. Сохранённые строки остались.",
+    "fr": "L’historique Convert est trop dense. Les lignes enregistrées ont été conservées.",
+    "de": "Der Convert-Verlauf ist zu dicht. Gespeicherte Zeilen blieben erhalten."
+  },
+  "Incomplete fiat purchase history.": {
+    "tr": "İtibari para ile alış geçmişi eksik.",
+    "es": "Historial de compras fiat incompleto.",
+    "ru": "История покупок за фиат неполная.",
+    "fr": "Historique des achats fiat incomplet.",
+    "de": "Verlauf der Fiat-Käufe unvollständig."
+  },
+  "Fiat history pagination is incomplete.": {
+    "tr": "İtibari para geçmişinin bazı sayfaları eksik.",
+    "es": "Faltan páginas del historial fiat.",
+    "ru": "Не все страницы истории операций с фиатом загружены.",
+    "fr": "Des pages de l’historique fiat manquent.",
+    "de": "Seiten des Fiat-Verlaufs fehlen."
+  },
+  "Invalid Binance TR trade.": {
+    "tr": "Geçersiz Binance TR işlemi.",
+    "es": "Operación de Binance TR no válida.",
+    "ru": "Неверная сделка Binance TR.",
+    "fr": "Transaction Binance TR invalide.",
+    "de": "Ungültiger Binance-TR-Trade."
+  },
+  "Binance TR time is unavailable.": {
+    "tr": "Binance TR saati alınamıyor.",
+    "es": "La hora de Binance TR no está disponible.",
+    "ru": "Время Binance TR недоступно.",
+    "fr": "L’heure de Binance TR est indisponible.",
+    "de": "Die Binance-TR-Zeit ist nicht verfügbar."
+  },
+  "Binance TR returned trades outside the requested dates.": {
+    "tr": "Binance TR istenen tarihlerin dışında işlemler döndürdü.",
+    "es": "Binance TR devolvió operaciones fuera de las fechas solicitadas.",
+    "ru": "Binance TR вернул сделки за пределами запрошенных дат.",
+    "fr": "Binance TR a renvoyé des transactions hors des dates demandées.",
+    "de": "Binance TR hat Trades außerhalb des angefragten Zeitraums geliefert."
+  },
+  "Binance TR trade pagination did not advance.": {
+    "tr": "Binance TR işlem geçmişinde sonraki sayfaya geçilemedi.",
+    "es": "No se pudo pasar a la página siguiente de operaciones de Binance TR.",
+    "ru": "Не удалось перейти к следующей странице сделок Binance TR.",
+    "fr": "Impossible de passer à la page suivante des transactions Binance TR.",
+    "de": "Die nächste Seite der Binance-TR-Trades konnte nicht erreicht werden."
+  },
+  "Invalid Kraken ledger amount.": {
+    "tr": "Geçersiz Kraken kayıt tutarı.",
+    "es": "Importe del libro mayor de Kraken no válido.",
+    "ru": "Неверная сумма в журнале Kraken.",
+    "fr": "Montant du registre Kraken invalide.",
+    "de": "Ungültiger Betrag im Kraken-Ledger."
+  },
+  "Invalid Kraken ledger reference.": {
+    "tr": "Geçersiz Kraken kayıt referansı.",
+    "es": "Referencia del libro mayor de Kraken no válida.",
+    "ru": "Неверная ссылка в журнале Kraken.",
+    "fr": "Référence du registre Kraken invalide.",
+    "de": "Ungültige Referenz im Kraken-Ledger."
+  },
+  "Invalid Kraken ledger date.": {
+    "tr": "Geçersiz Kraken kayıt tarihi.",
+    "es": "Fecha del libro mayor de Kraken no válida.",
+    "ru": "Неверная дата в журнале Kraken.",
+    "fr": "Date du registre Kraken invalide.",
+    "de": "Ungültiges Datum im Kraken-Ledger."
+  },
+  "Invalid Kraken ledger fee.": {
+    "tr": "Geçersiz Kraken kayıt ücreti.",
+    "es": "Comisión del libro mayor de Kraken no válida.",
+    "ru": "Неверная комиссия в журнале Kraken.",
+    "fr": "Frais du registre Kraken invalides.",
+    "de": "Ungültige Gebühr im Kraken-Ledger."
+  },
+  "Invalid Kraken ledger identifier.": {
+    "tr": "Geçersiz Kraken kayıt kimliği.",
+    "es": "Identificador del libro mayor de Kraken no válido.",
+    "ru": "Неверный идентификатор в журнале Kraken.",
+    "fr": "Identifiant du registre Kraken invalide.",
+    "de": "Ungültige Kennung im Kraken-Ledger."
+  },
+  "Trading 212 returned an invalid amount. Saved balances were kept.": {
+    "tr": "Trading 212 geçersiz bir tutar döndürdü. Kaydedilmiş bakiyeler korundu.",
+    "es": "Trading 212 devolvió un importe no válido. Se conservaron los saldos guardados.",
+    "ru": "Trading 212 вернул неверную сумму. Сохранённые балансы остались.",
+    "fr": "Trading 212 a renvoyé un montant invalide. Les soldes enregistrés ont été conservés.",
+    "de": "Trading 212 hat einen ungültigen Betrag geliefert. Gespeicherte Bestände blieben erhalten."
+  },
+  "Trading 212 returned an invalid date.": {
+    "tr": "Trading 212 geçersiz bir tarih döndürdü.",
+    "es": "Trading 212 devolvió una fecha no válida.",
+    "ru": "Trading 212 вернул неверную дату.",
+    "fr": "Trading 212 a renvoyé une date invalide.",
+    "de": "Trading 212 hat ein ungültiges Datum geliefert."
+  },
+  "Confirm that this key has only account, portfolio and history read permissions.": {
+    "tr": "Bu anahtarda yalnızca hesap, portföy ve geçmiş okuma izinleri olduğunu onayla.",
+    "es": "Confirma que esta clave solo tiene permisos de lectura de cuenta, cartera e historial.",
+    "ru": "Подтвердите, что у этого ключа есть только права на чтение счёта, портфеля и истории.",
+    "fr": "Confirmez que cette clé n’a que les autorisations de lecture du compte, du portefeuille et de l’historique.",
+    "de": "Bestätige, dass dieser Schlüssel nur Leserechte für Konto, Portfolio und Verlauf hat."
+  },
+  "Enter the Trading 212 API key and secret.": {
+    "tr": "Trading 212 API anahtarını ve gizli anahtarını gir.",
+    "es": "Introduce la clave API y el secreto de Trading 212.",
+    "ru": "Введите ключ API и секрет Trading 212.",
+    "fr": "Saisissez la clé API et le secret Trading 212.",
+    "de": "Gib den Trading-212-API-Schlüssel und das Secret ein."
+  },
+  "Unsafe or invalid Trading 212 pagination path.": {
+    "tr": "Trading 212 sayfa yolu güvenli değil veya geçersiz.",
+    "es": "Ruta de paginación de Trading 212 no segura o no válida.",
+    "ru": "Небезопасный или неверный путь страниц Trading 212.",
+    "fr": "Chemin de pagination Trading 212 non sûr ou invalide.",
+    "de": "Unsicherer oder ungültiger Seitenpfad von Trading 212."
+  },
+  "Unsafe Trading 212 history cursor.": {
+    "tr": "Trading 212 geçmiş imleci güvenli değil.",
+    "es": "Cursor del historial de Trading 212 no seguro.",
+    "ru": "Небезопасный курсор истории Trading 212.",
+    "fr": "Curseur d’historique Trading 212 non sûr.",
+    "de": "Unsicherer Verlaufscursor von Trading 212."
+  },
+  "Unsupported Trading 212 instrument. Saved balances were kept.": {
+    "tr": "Desteklenmeyen Trading 212 enstrümanı. Kaydedilmiş bakiyeler korundu.",
+    "es": "Instrumento de Trading 212 no compatible. Se conservaron los saldos guardados.",
+    "ru": "Неподдерживаемый инструмент Trading 212. Сохранённые балансы остались.",
+    "fr": "Instrument Trading 212 non pris en charge. Les soldes enregistrés ont été conservés.",
+    "de": "Nicht unterstütztes Trading-212-Instrument. Gespeicherte Bestände blieben erhalten."
+  },
+  "Trading 212 returned an unsupported instrument type.": {
+    "tr": "Trading 212 desteklenmeyen bir enstrüman türü döndürdü.",
+    "es": "Trading 212 devolvió un tipo de instrumento no compatible.",
+    "ru": "Trading 212 вернул неподдерживаемый тип инструмента.",
+    "fr": "Trading 212 a renvoyé un type d’instrument non pris en charge.",
+    "de": "Trading 212 hat einen nicht unterstützten Instrumenttyp geliefert."
+  },
+  "Trading 212 returned incomplete account information.": {
+    "tr": "Trading 212 eksik hesap bilgisi döndürdü.",
+    "es": "Trading 212 devolvió información de cuenta incompleta.",
+    "ru": "Trading 212 вернул неполные данные счёта.",
+    "fr": "Trading 212 a renvoyé des informations de compte incomplètes.",
+    "de": "Trading 212 hat unvollständige Kontoinformationen geliefert."
+  },
+  "Trading 212 returned inconsistent position balances.": {
+    "tr": "Trading 212 birbiriyle tutarsız pozisyon bakiyeleri döndürdü.",
+    "es": "Trading 212 devolvió saldos de posiciones incoherentes.",
+    "ru": "Trading 212 вернул несогласованные балансы позиций.",
+    "fr": "Trading 212 a renvoyé des soldes de positions incohérents.",
+    "de": "Trading 212 hat widersprüchliche Positionsbestände geliefert."
+  },
+  "Trading 212 returned duplicate positions.": {
+    "tr": "Trading 212 yinelenen pozisyonlar döndürdü.",
+    "es": "Trading 212 devolvió posiciones duplicadas.",
+    "ru": "Trading 212 вернул повторяющиеся позиции.",
+    "fr": "Trading 212 a renvoyé des positions en double.",
+    "de": "Trading 212 hat doppelte Positionen geliefert."
+  },
+  "Incomplete Trading 212 fill.": {
+    "tr": "Trading 212 emir gerçekleşmesi eksik.",
+    "es": "Ejecución de Trading 212 incompleta.",
+    "ru": "Неполное исполнение Trading 212.",
+    "fr": "Exécution Trading 212 incomplète.",
+    "de": "Unvollständige Trading-212-Ausführung."
+  },
+  "Invalid Trading 212 trade.": {
+    "tr": "Geçersiz Trading 212 işlemi.",
+    "es": "Operación de Trading 212 no válida.",
+    "ru": "Неверная сделка Trading 212.",
+    "fr": "Transaction Trading 212 invalide.",
+    "de": "Ungültiger Trading-212-Trade."
+  },
+  "Trading 212 settlement currency is unavailable.": {
+    "tr": "Trading 212 takas para birimi alınamıyor.",
+    "es": "La moneda de liquidación de Trading 212 no está disponible.",
+    "ru": "Валюта расчётов Trading 212 недоступна.",
+    "fr": "La devise de règlement Trading 212 est indisponible.",
+    "de": "Die Abrechnungswährung von Trading 212 ist nicht verfügbar."
+  },
+  "Trading 212 settlement value is inconsistent.": {
+    "tr": "Trading 212 takas tutarı tutarsız.",
+    "es": "El valor de liquidación de Trading 212 no es coherente.",
+    "ru": "Сумма расчётов Trading 212 не сходится.",
+    "fr": "La valeur de règlement Trading 212 est incohérente.",
+    "de": "Der Abrechnungswert von Trading 212 ist widersprüchlich."
+  },
+  "Trading 212 rate limit reached. Retry later.": {
+    "tr": "Trading 212 istek sınırına ulaşıldı. Daha sonra tekrar dene.",
+    "es": "Se alcanzó el límite de solicitudes de Trading 212. Inténtalo más tarde.",
+    "ru": "Достигнут лимит запросов Trading 212. Повторите позже.",
+    "fr": "Limite de requêtes Trading 212 atteinte. Réessayez plus tard.",
+    "de": "Anfragelimit von Trading 212 erreicht. Versuche es später erneut."
+  },
+  "Trading 212 is unavailable. Saved balances were kept.": {
+    "tr": "Trading 212’ye ulaşılamıyor. Kaydedilmiş bakiyeler korundu.",
+    "es": "Trading 212 no está disponible. Se conservaron los saldos guardados.",
+    "ru": "Trading 212 недоступен. Сохранённые балансы остались.",
+    "fr": "Trading 212 est indisponible. Les soldes enregistrés ont été conservés.",
+    "de": "Trading 212 ist nicht erreichbar. Gespeicherte Bestände blieben erhalten."
+  },
+  "Trading 212 refused read access. Check key permissions and account type.": {
+    "tr": "Trading 212 okuma erişimini reddetti. Anahtar izinlerini ve hesap türünü kontrol et.",
+    "es": "Trading 212 rechazó el acceso de lectura. Revisa los permisos de la clave y el tipo de cuenta.",
+    "ru": "Trading 212 отказал в доступе на чтение. Проверьте права ключа и тип счёта.",
+    "fr": "Trading 212 a refusé l’accès en lecture. Vérifiez les autorisations de la clé et le type de compte.",
+    "de": "Trading 212 hat den Lesezugriff verweigert. Prüfe die Schlüsselrechte und den Kontotyp."
+  },
+  "Incomplete Trading 212 history.": {
+    "tr": "Trading 212 geçmişi eksik.",
+    "es": "Historial de Trading 212 incompleto.",
+    "ru": "История Trading 212 неполная.",
+    "fr": "Historique Trading 212 incomplet.",
+    "de": "Trading-212-Verlauf unvollständig."
+  },
+  "Unsupported Trading 212 movement.": {
+    "tr": "Desteklenmeyen Trading 212 hareketi.",
+    "es": "Movimiento de Trading 212 no compatible.",
+    "ru": "Неподдерживаемое движение средств Trading 212.",
+    "fr": "Mouvement Trading 212 non pris en charge.",
+    "de": "Nicht unterstützte Trading-212-Bewegung."
+  },
+  "Trading 212 history storage limit reached.": {
+    "tr": "Trading 212 geçmişi için saklama sınırına ulaşıldı.",
+    "es": "Se alcanzó el límite de almacenamiento del historial de Trading 212.",
+    "ru": "Достигнут лимит хранения истории Trading 212.",
+    "fr": "Limite de stockage de l’historique Trading 212 atteinte.",
+    "de": "Speicherlimit für den Trading-212-Verlauf erreicht."
+  },
+  "Older Trading 212 orders will continue on the next sync.": {
+    "tr": "Eski Trading 212 emirleri sonraki eşitlemede alınmaya devam edecek.",
+    "es": "Las órdenes anteriores de Trading 212 seguirán cargándose en la próxima sincronización.",
+    "ru": "Более ранние ордера Trading 212 продолжат загружаться при следующей синхронизации.",
+    "fr": "Les ordres Trading 212 plus anciens continueront d’être chargés à la prochaine synchronisation.",
+    "de": "Ältere Trading-212-Orders werden bei der nächsten Synchronisierung weiter geladen."
+  },
+  "Older Trading 212 dividends will continue on the next sync.": {
+    "tr": "Eski Trading 212 temettüleri sonraki eşitlemede alınmaya devam edecek.",
+    "es": "Los dividendos anteriores de Trading 212 seguirán cargándose en la próxima sincronización.",
+    "ru": "Более ранние дивиденды Trading 212 продолжат загружаться при следующей синхронизации.",
+    "fr": "Les dividendes Trading 212 plus anciens continueront d’être chargés à la prochaine synchronisation.",
+    "de": "Ältere Trading-212-Dividenden werden bei der nächsten Synchronisierung weiter geladen."
+  },
+  "Older Trading 212 transactions will continue on the next sync.": {
+    "tr": "Eski Trading 212 işlemleri sonraki eşitlemede alınmaya devam edecek.",
+    "es": "Las transacciones anteriores de Trading 212 seguirán cargándose en la próxima sincronización.",
+    "ru": "Более ранние операции Trading 212 продолжат загружаться при следующей синхронизации.",
+    "fr": "Les transactions Trading 212 plus anciennes continueront d’être chargées à la prochaine synchronisation.",
+    "de": "Ältere Trading-212-Transaktionen werden bei der nächsten Synchronisierung weiter geladen."
+  },
+  "Choose a supported network.": {
+    "tr": "Desteklenen bir ağ seç.",
+    "es": "Elige una red compatible.",
+    "ru": "Выберите поддерживаемую сеть.",
+    "fr": "Choisissez un réseau pris en charge.",
+    "de": "Wähle ein unterstütztes Netzwerk."
+  },
+  "Enter a public receive address for the selected network. Never enter a recovery phrase or private key.": {
+    "tr": "Seçilen ağ için herkese açık bir alma adresi gir. Asla kurtarma ifadesi veya özel anahtar girme.",
+    "es": "Introduce una dirección pública de recepción para la red elegida. Nunca introduzcas una frase de recuperación ni una clave privada.",
+    "ru": "Введите публичный адрес получения для выбранной сети. Никогда не вводите фразу восстановления или закрытый ключ.",
+    "fr": "Saisissez une adresse publique de réception pour le réseau choisi. Ne saisissez jamais de phrase de récupération ni de clé privée.",
+    "de": "Gib eine öffentliche Empfangsadresse für das gewählte Netzwerk ein. Gib niemals eine Wiederherstellungsphrase oder einen privaten Schlüssel ein."
+  },
+  "Wallet name must be 1–50 characters.": {
+    "tr": "Cüzdan adı 1 ile 50 karakter arasında olmalı.",
+    "es": "El nombre de la cartera debe tener entre 1 y 50 caracteres.",
+    "ru": "Название кошелька должно содержать от 1 до 50 символов.",
+    "fr": "Le nom du portefeuille doit comporter de 1 à 50 caractères.",
+    "de": "Der Wallet-Name muss 1 bis 50 Zeichen lang sein."
+  },
+  "Invalid on-chain amount.": {
+    "tr": "Geçersiz zincir üstü tutar.",
+    "es": "Importe on-chain no válido.",
+    "ru": "Неверная сумма в блокчейне.",
+    "fr": "Montant on-chain invalide.",
+    "de": "Ungültiger On-Chain-Betrag."
+  },
+  "On-chain amount is outside the supported range.": {
+    "tr": "Zincir üstü tutar desteklenen aralığın dışında.",
+    "es": "El importe on-chain está fuera del rango compatible.",
+    "ru": "Сумма в блокчейне вне поддерживаемого диапазона.",
+    "fr": "Le montant on-chain est hors de la plage prise en charge.",
+    "de": "Der On-Chain-Betrag liegt außerhalb des unterstützten Bereichs."
+  },
+  "Token decimals do not match the issuer contract.": {
+    "tr": "Token ondalık basamakları ihraççı sözleşmesiyle eşleşmiyor.",
+    "es": "Los decimales del token no coinciden con el contrato del emisor.",
+    "ru": "Число знаков после запятой у токена не совпадает с контрактом эмитента.",
+    "fr": "Les décimales du jeton ne correspondent pas au contrat de l’émetteur.",
+    "de": "Die Token-Dezimalstellen passen nicht zum Vertrag des Emittenten."
+  },
+  "Invalid on-chain transaction hash.": {
+    "tr": "Geçersiz zincir üstü işlem kimliği.",
+    "es": "Hash de transacción on-chain no válido.",
+    "ru": "Неверный хеш транзакции в блокчейне.",
+    "fr": "Hash de transaction on-chain invalide.",
+    "de": "Ungültiger On-Chain-Transaktions-Hash."
+  },
+  "Invalid Bitcoin transaction.": {
+    "tr": "Geçersiz Bitcoin işlemi.",
+    "es": "Transacción de Bitcoin no válida.",
+    "ru": "Неверная транзакция Bitcoin.",
+    "fr": "Transaction Bitcoin invalide.",
+    "de": "Ungültige Bitcoin-Transaktion."
+  },
+  "Wallet provider rate limit. Saved balances are kept.": {
+    "tr": "Cüzdan veri sağlayıcısının istek sınırına ulaşıldı. Kaydedilmiş bakiyeler korunur.",
+    "es": "Límite de solicitudes del proveedor de carteras. Se conservan los saldos guardados.",
+    "ru": "Лимит запросов провайдера кошельков. Сохранённые балансы остаются.",
+    "fr": "Limite de requêtes du fournisseur de portefeuilles. Les soldes enregistrés sont conservés.",
+    "de": "Anfragelimit des Wallet-Anbieters. Gespeicherte Bestände bleiben erhalten."
+  },
+  "Wallet provider is unavailable. Saved balances are kept.": {
+    "tr": "Cüzdan veri sağlayıcısına ulaşılamıyor. Kaydedilmiş bakiyeler korunur.",
+    "es": "El proveedor de carteras no está disponible. Se conservan los saldos guardados.",
+    "ru": "Провайдер кошельков недоступен. Сохранённые балансы остаются.",
+    "fr": "Le fournisseur de portefeuilles est indisponible. Les soldes enregistrés sont conservés.",
+    "de": "Der Wallet-Anbieter ist nicht erreichbar. Gespeicherte Bestände bleiben erhalten."
+  },
+  "Wallet address or network data is unavailable.": {
+    "tr": "Cüzdan adresi veya ağ verisi alınamıyor.",
+    "es": "Los datos de la dirección de cartera o de la red no están disponibles.",
+    "ru": "Данные адреса кошелька или сети недоступны.",
+    "fr": "Les données de l’adresse du portefeuille ou du réseau sont indisponibles.",
+    "de": "Daten zur Wallet-Adresse oder zum Netzwerk sind nicht verfügbar."
+  },
+  "Wallet history storage limit reached.": {
+    "tr": "Cüzdan geçmişi için saklama sınırına ulaşıldı.",
+    "es": "Se alcanzó el límite de almacenamiento del historial de la cartera.",
+    "ru": "Достигнут лимит хранения истории кошелька.",
+    "fr": "Limite de stockage de l’historique du portefeuille atteinte.",
+    "de": "Speicherlimit für den Wallet-Verlauf erreicht."
+  },
+  "Bitcoin balance is incomplete.": {
+    "tr": "Bitcoin bakiyesi eksik.",
+    "es": "El saldo de Bitcoin está incompleto.",
+    "ru": "Баланс Bitcoin неполный.",
+    "fr": "Le solde Bitcoin est incomplet.",
+    "de": "Der Bitcoin-Bestand ist unvollständig."
+  },
+  "Invalid Bitcoin balance.": {
+    "tr": "Geçersiz Bitcoin bakiyesi.",
+    "es": "Saldo de Bitcoin no válido.",
+    "ru": "Неверный баланс Bitcoin.",
+    "fr": "Solde Bitcoin invalide.",
+    "de": "Ungültiger Bitcoin-Bestand."
+  },
+  "Bitcoin history is incomplete.": {
+    "tr": "Bitcoin geçmişi eksik.",
+    "es": "El historial de Bitcoin está incompleto.",
+    "ru": "История Bitcoin неполная.",
+    "fr": "L’historique Bitcoin est incomplet.",
+    "de": "Der Bitcoin-Verlauf ist unvollständig."
+  },
+  "Bitcoin history pagination did not advance.": {
+    "tr": "Bitcoin geçmişinde sonraki sayfaya geçilemedi.",
+    "es": "No se pudo pasar a la página siguiente del historial de Bitcoin.",
+    "ru": "Не удалось перейти к следующей странице истории Bitcoin.",
+    "fr": "Impossible de passer à la page suivante de l’historique Bitcoin.",
+    "de": "Die nächste Seite des Bitcoin-Verlaufs konnte nicht erreicht werden."
+  },
+  "Older wallet history will continue on the next sync.": {
+    "tr": "Eski cüzdan geçmişi sonraki eşitlemede alınmaya devam edecek.",
+    "es": "El historial anterior de la cartera seguirá cargándose en la próxima sincronización.",
+    "ru": "Более ранняя история кошелька продолжит загружаться при следующей синхронизации.",
+    "fr": "L’historique plus ancien du portefeuille continuera d’être chargé à la prochaine synchronisation.",
+    "de": "Der ältere Wallet-Verlauf wird bei der nächsten Synchronisierung weiter geladen."
+  },
+  "This address has no indexed balance yet. Check the network and try a previously used address.": {
+    "tr": "Bu adresin henüz dizine eklenmiş bir bakiyesi yok. Ağı kontrol et ve daha önce kullanılmış bir adres dene.",
+    "es": "Esta dirección aún no tiene saldo indexado. Revisa la red y prueba con una dirección usada anteriormente.",
+    "ru": "У этого адреса пока нет проиндексированного баланса. Проверьте сеть и попробуйте адрес, который уже использовался.",
+    "fr": "Cette adresse n’a pas encore de solde indexé. Vérifiez le réseau et essayez une adresse déjà utilisée.",
+    "de": "Diese Adresse hat noch keinen indexierten Bestand. Prüfe das Netzwerk und versuche eine bereits genutzte Adresse."
+  },
+  "Token balances are incomplete.": {
+    "tr": "Token bakiyeleri eksik.",
+    "es": "Los saldos de tokens están incompletos.",
+    "ru": "Балансы токенов неполные.",
+    "fr": "Les soldes de jetons sont incomplets.",
+    "de": "Token-Bestände sind unvollständig."
+  },
+  "Duplicate token balance. Saved balances are kept.": {
+    "tr": "Yinelenen token bakiyesi. Kaydedilmiş bakiyeler korunur.",
+    "es": "Saldo de token duplicado. Se conservan los saldos guardados.",
+    "ru": "Повторяющийся баланс токена. Сохранённые балансы остаются.",
+    "fr": "Solde de jeton en double. Les soldes enregistrés sont conservés.",
+    "de": "Doppelter Token-Bestand. Gespeicherte Bestände bleiben erhalten."
+  },
+  "Token pagination did not advance.": {
+    "tr": "Token listesinde sonraki sayfaya geçilemedi.",
+    "es": "No se pudo pasar a la página siguiente de tokens.",
+    "ru": "Не удалось перейти к следующей странице токенов.",
+    "fr": "Impossible de passer à la page suivante des jetons.",
+    "de": "Die nächste Seite der Token konnte nicht erreicht werden."
+  },
+  "Token balances exceed the current import limit.": {
+    "tr": "Token bakiyeleri mevcut aktarım sınırını aşıyor.",
+    "es": "Los saldos de tokens superan el límite de importación actual.",
+    "ru": "Балансы токенов превышают текущий лимит импорта.",
+    "fr": "Les soldes de jetons dépassent la limite d’import actuelle.",
+    "de": "Die Token-Bestände überschreiten das aktuelle Importlimit."
+  },
+  "Wallet history is incomplete.": {
+    "tr": "Cüzdan geçmişi eksik.",
+    "es": "El historial de la cartera está incompleto.",
+    "ru": "История кошелька неполная.",
+    "fr": "L’historique du portefeuille est incomplet.",
+    "de": "Der Wallet-Verlauf ist unvollständig."
+  },
+  "Wallet pagination did not advance.": {
+    "tr": "Cüzdan geçmişinde sonraki sayfaya geçilemedi.",
+    "es": "No se pudo pasar a la página siguiente de la cartera.",
+    "ru": "Не удалось перейти к следующей странице кошелька.",
+    "fr": "Impossible de passer à la page suivante du portefeuille.",
+    "de": "Die nächste Seite der Wallet konnte nicht erreicht werden."
+  },
+  "Shared-input Bitcoin transactions need review; ownership and fees cannot be inferred.": {
+    "tr": "Ortak girdili Bitcoin işlemlerinin incelenmesi gerekiyor. Sahiplik ve ücretler çıkarılamaz.",
+    "es": "Hay que revisar las transacciones de Bitcoin con entradas compartidas. No se pueden deducir la propiedad ni las comisiones.",
+    "ru": "Транзакции Bitcoin с общими входами нужно проверить. Владение и комиссии определить нельзя.",
+    "fr": "Les transactions Bitcoin à entrées partagées doivent être vérifiées. La propriété et les frais ne peuvent pas être déduits.",
+    "de": "Bitcoin-Transaktionen mit geteilten Inputs müssen geprüft werden. Eigentum und Gebühren lassen sich nicht ableiten."
+  },
+  "Unrecognised token balances omitted because their amounts exceed the supported range:": {
+    "tr": "Tutarı desteklenen aralığı aştığı için atlanan tanınmayan token bakiyeleri:",
+    "es": "Saldos de tokens no reconocidos omitidos porque sus importes superan el rango compatible:",
+    "ru": "Пропущено нераспознанных балансов токенов, так как их суммы вне поддерживаемого диапазона:",
+    "fr": "Soldes de jetons non reconnus omis car leurs montants dépassent la plage prise en charge :",
+    "de": "Ausgelassene unbekannte Token-Bestände, weil ihre Beträge den unterstützten Bereich überschreiten:"
+  },
+  "Other returned balances were kept.": {
+    "tr": "Dönen diğer bakiyeler korundu.",
+    "es": "Se conservaron los demás saldos devueltos.",
+    "ru": "Остальные полученные балансы сохранены.",
+    "fr": "Les autres soldes renvoyés ont été conservés.",
+    "de": "Die übrigen gelieferten Bestände blieben erhalten."
+  },
+  "Unclosed quote in statement.": {
+    "tr": "Dökümde kapatılmamış bir tırnak işareti var.",
+    "es": "Hay unas comillas sin cerrar en el extracto.",
+    "ru": "В выписке есть незакрытая кавычка.",
+    "fr": "Guillemet non fermé dans le relevé.",
+    "de": "Nicht geschlossenes Anführungszeichen im Kontoauszug."
+  },
+  "Paste a header and up to 2,000 completed conversion rows.": {
+    "tr": "Bir başlık satırı ve en fazla 2.000 tamamlanmış dönüşüm satırı yapıştır.",
+    "es": "Pega una fila de encabezado y hasta 2000 filas de conversiones completadas.",
+    "ru": "Вставьте строку заголовков и до 2000 строк завершённых конвертаций.",
+    "fr": "Collez une ligne d’en-tête et jusqu’à 2 000 lignes de conversions terminées.",
+    "de": "Füge eine Kopfzeile und bis zu 2.000 Zeilen abgeschlossener Umwandlungen ein."
+  },
+  "Invalid amount. Check the decimal format.": {
+    "tr": "Geçersiz tutar. Sayı biçimini kontrol et.",
+    "es": "Importe no válido. Revisa el formato decimal.",
+    "ru": "Неверная сумма. Проверьте формат чисел.",
+    "fr": "Montant invalide. Vérifiez le format décimal.",
+    "de": "Ungültiger Betrag. Prüfe das Dezimalformat."
+  },
+  "Invalid amount.": {
+    "tr": "Geçersiz tutar.",
+    "es": "Importe no válido.",
+    "ru": "Неверная сумма.",
+    "fr": "Montant invalide.",
+    "de": "Ungültiger Betrag."
+  },
+  "Use day/month/year with a time.": {
+    "tr": "Saatle birlikte gün/ay/yıl biçimini kullan.",
+    "es": "Usa día/mes/año con hora.",
+    "ru": "Используйте формат день/месяц/год со временем.",
+    "fr": "Utilisez jour/mois/année avec une heure.",
+    "de": "Verwende Tag/Monat/Jahr mit Uhrzeit."
+  },
+  "Invalid date/time. Choose the matching date format.": {
+    "tr": "Geçersiz tarih/saat. Uygun tarih biçimini seç.",
+    "es": "Fecha u hora no válida. Elige el formato de fecha correspondiente.",
+    "ru": "Неверная дата или время. Выберите подходящий формат даты.",
+    "fr": "Date ou heure invalide. Choisissez le format de date correspondant.",
+    "de": "Ungültiges Datum oder ungültige Uhrzeit. Wähle das passende Datumsformat."
+  },
+  "Invalid calendar date.": {
+    "tr": "Takvimde olmayan bir tarih.",
+    "es": "Fecha de calendario no válida.",
+    "ru": "Такой даты нет в календаре.",
+    "fr": "Date de calendrier invalide.",
+    "de": "Ungültiges Kalenderdatum."
+  },
+  "Conversion date is outside the supported range.": {
+    "tr": "Dönüşüm tarihi desteklenen aralığın dışında.",
+    "es": "La fecha de conversión está fuera del rango compatible.",
+    "ru": "Дата конвертации вне поддерживаемого диапазона.",
+    "fr": "La date de conversion est hors de la plage prise en charge.",
+    "de": "Das Umwandlungsdatum liegt außerhalb des unterstützten Bereichs."
+  },
+  "Choose the statement format.": {
+    "tr": "Döküm biçimini seç.",
+    "es": "Elige el formato del extracto.",
+    "ru": "Выберите формат выписки.",
+    "fr": "Choisissez le format du relevé.",
+    "de": "Wähle das Format des Kontoauszugs."
+  },
+  "Choose a different column for each required field.": {
+    "tr": "Her zorunlu alan için farklı bir sütun seç.",
+    "es": "Elige una columna distinta para cada campo obligatorio.",
+    "ru": "Выберите отдельный столбец для каждого обязательного поля.",
+    "fr": "Choisissez une colonne différente pour chaque champ obligatoire.",
+    "de": "Wähle für jedes Pflichtfeld eine andere Spalte."
+  },
+  "Invalid coin symbol.": {
+    "tr": "Geçersiz coin sembolü.",
+    "es": "Símbolo de moneda no válido.",
+    "ru": "Неверный символ монеты.",
+    "fr": "Symbole de crypto invalide.",
+    "de": "Ungültiges Coin-Symbol."
+  },
+  "Choose different outgoing and incoming assets.": {
+    "tr": "Giden ve gelen varlık için farklı seçimler yap.",
+    "es": "Elige activos de salida y de entrada distintos.",
+    "ru": "Выберите разные исходящий и входящий активы.",
+    "fr": "Choisissez des actifs sortant et entrant différents.",
+    "de": "Wähle unterschiedliche abgehende und eingehende Vermögenswerte."
+  },
+  "Row": {
+    "tr": "Satır",
+    "es": "Fila",
+    "ru": "Строка",
+    "fr": "Ligne",
+    "de": "Zeile"
+  },
+  "This statement importer is for Binance TR conversions.": {
+    "tr": "Bu döküm aktarımı Binance TR dönüşümleri içindir.",
+    "es": "Este importador de extractos es para conversiones de Binance TR.",
+    "ru": "Этот импорт выписок предназначен для конвертаций Binance TR.",
+    "fr": "Cet import de relevés est destiné aux conversions Binance TR.",
+    "de": "Dieser Kontoauszug-Import ist für Binance-TR-Umwandlungen gedacht."
+  },
+  "Review and confirm completed conversion rows first.": {
+    "tr": "Önce tamamlanmış dönüşüm satırlarını incele ve onayla.",
+    "es": "Revisa y confirma primero las filas de conversiones completadas.",
+    "ru": "Сначала проверьте и подтвердите строки завершённых конвертаций.",
+    "fr": "Vérifiez et confirmez d’abord les lignes de conversions terminées.",
+    "de": "Prüfe und bestätige zuerst die Zeilen abgeschlossener Umwandlungen."
+  },
+  "Transaction storage limit reached.": {
+    "tr": "İşlem saklama sınırına ulaşıldı.",
+    "es": "Se alcanzó el límite de almacenamiento de transacciones.",
+    "ru": "Достигнут лимит хранения операций.",
+    "fr": "Limite de stockage des transactions atteinte.",
+    "de": "Speicherlimit für Transaktionen erreicht."
+  },
+  "Sync history to complete the import.": {
+    "tr": "Aktarımı tamamlamak için geçmişi eşitle.",
+    "es": "Sincroniza el historial para completar la importación.",
+    "ru": "Синхронизируйте историю, чтобы завершить импорт.",
+    "fr": "Synchronisez l’historique pour terminer l’import.",
+    "de": "Synchronisiere den Verlauf, um den Import abzuschließen."
+  },
+  "No conversion import to undo.": {
+    "tr": "Geri alınacak dönüşüm aktarımı yok.",
+    "es": "No hay ninguna importación de conversiones que deshacer.",
+    "ru": "Нет импорта конвертаций для отмены.",
+    "fr": "Aucun import de conversions à annuler.",
+    "de": "Kein Umwandlungsimport zum Rückgängigmachen."
+  },
+  "Trading 212 corporate action": {
+    "tr": "Trading 212 şirket işlemi",
+    "es": "Operación corporativa de Trading 212",
+    "ru": "Корпоративное действие Trading 212",
+    "fr": "Opération sur titres Trading 212",
+    "de": "Trading-212-Kapitalmaßnahme"
+  },
+  "Trading 212 trade": {
+    "tr": "Trading 212 işlemi",
+    "es": "Operación de Trading 212",
+    "ru": "Сделка Trading 212",
+    "fr": "Transaction Trading 212",
+    "de": "Trading-212-Trade"
+  },
+  "Dividend": {
+    "tr": "Temettü",
+    "es": "Dividendo",
+    "ru": "Дивиденд",
+    "fr": "Dividende",
+    "de": "Dividende"
+  },
+  "Interest": {
+    "tr": "Faiz",
+    "es": "Intereses",
+    "ru": "Проценты",
+    "fr": "Intérêts",
+    "de": "Zinsen"
+  },
+  "Fee": {
+    "tr": "Ücret",
+    "es": "Comisión",
+    "ru": "Комиссия",
+    "fr": "Frais",
+    "de": "Gebühr"
+  },
+  "Imported Convert": {
+    "tr": "Aktarılan Convert",
+    "es": "Convert importado",
+    "ru": "Импортированный Convert",
+    "fr": "Convert importé",
+    "de": "Importiertes Convert"
   }
 }
