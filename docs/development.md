@@ -24,7 +24,7 @@ The root has no dependency installation of its own. Setup runs `npm ci` separate
 | `npm run start:desktop` | Launches Windows Electron with a separate development profile. |
 | `npm run demo:web` | Starts the local, temporary web test harness at `http://127.0.0.1:8794`. |
 | `npm test` | Runs desktop and web unit/integration tests, preparing the test Worker first. |
-| `npm run test:web-ui` | Starts and stops its own local server, then runs ten suites in both Chromium and WebKit. |
+| `npm run test:web-ui` | Starts and stops its own local server, then runs eleven suites in both Chromium and WebKit. |
 | `npm run test:desktop-ui` | Runs three Electron UI suites with synthetic providers and separate temporary profiles. |
 
 Prepare browser engines with:
@@ -53,7 +53,7 @@ The current source contains 279 desktop/core tests and 32 web tests. Coverage in
 
 Research tests also cover funding percentages, open-interest side basis and history, ETF revisions, public-position changes, rate-limit isolation, liquidations, encrypted research settings and metric-alert cooldowns.
 
-Browser suites cover cross-device vault saves, separate identities, wrong-password rejection, encrypted backup/restore, password rotation, in-flight lock safety, visible pen/line drawings, streamed candle updates, alerts, securities, transfer review, the missing costs review in both themes, the Purchases tab, purchase log and conversion import in all six languages, and responsive navigation. Test evidence establishes behaviour against fixtures, not continuous live-provider availability.
+Browser suites cover cross-device vault saves, separate identities, wrong-password rejection, encrypted backup/restore, password rotation, in-flight lock safety, visible pen/line drawings, streamed candle updates, alerts, securities, transfer review, the missing costs review in both themes, the Purchases tab, purchase log and conversion import in all six languages, WCAG AA text contrast in both themes on every portfolio route at desktop and phone widths, and responsive navigation. Test evidence establishes behaviour against fixtures, not continuous live-provider availability.
 
 ## Dependency changes
 
