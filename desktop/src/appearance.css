@@ -1,6 +1,6 @@
 /* Shared appearance. Theme preference is non-sensitive device presentation state. */
 :root{--bg:#09090b;--panel:#111115;--raised:#1b1b22;--border:#2d2d36;--text:#f3f3f6;--muted:#b0aebd;--quiet:#8d8a9a;--yellow:#ef829e;--yellow-soft:#bd315218;--cherry:#bd3152;color-scheme:dark}
-:root[data-theme=light]{--bg:#f6f7f9;--panel:#fff;--raised:#eff0f5;--border:#d8dce5;--text:#20212a;--muted:#555d6c;--quiet:#677080;--yellow:#a61e43;--yellow-soft:#bd31520c;--cherry:#ae2347;color-scheme:light}
+:root[data-theme=light]{--bg:#f6f7f9;--panel:#fff;--raised:#eff0f5;--border:#d8dce5;--text:#20212a;--muted:#555d6c;--quiet:#677080;--yellow:#a61e43;--yellow-soft:#bd31520c;--cherry:#ae2347;--green:#11734c;--red:#b52b43;color-scheme:light}
 html,body,#root{background:var(--bg);color:var(--text);color-scheme:inherit}
 input,select,textarea,dialog{color-scheme:inherit}option{background:var(--panel);color:var(--text)}
 .research-shell{--research-bg:var(--bg);--research-panel:var(--panel);--research-border:var(--border);--research-accent:var(--yellow);--research-muted:var(--muted);--research-text:var(--text);background:radial-gradient(ellipse at 84% 0%,#bd31520c,transparent 40%),var(--bg);color-scheme:inherit}
@@ -19,6 +19,44 @@ details[open]>:not(summary){animation:soft-reveal .18s ease-out}
 [data-theme=light] :is(thead,th,.modal-head,.modal-header,.research-row-rank,.research-caption,.research-source,.widget-foot,.research-footer,small){color:var(--muted)}
 [data-theme=light] :is(h1,h2,h3,h4,strong,.numeric,.hero-market>strong){color:var(--text)}
 [data-theme=light] .up{color:#11734c}[data-theme=light] .down{color:#b52b43}
+/* Text contrast. web/tests/contrast-browser.cjs holds the portfolio's text to WCAG AA (4.5:1, or 3:1 for large
+   text) in both themes. Quiet labels follow the theme. */
+.version,.breadcrumb span{color:var(--quiet)}.holdings-panel tfoot small,.market-list .selected-row small{color:var(--muted)}
+/* The portfolio stylesheets give many surfaces and texts fixed colours for the dark theme. The light theme gives
+   them light surfaces, dark text and darker accents. */
+[data-theme=light] .portfolio-summary{background:linear-gradient(115deg,#f8e6eb,#f8eff2 65%,#f6f3f5);border-color:var(--border)}
+[data-theme=light] .help-hero{background:linear-gradient(135deg,#fff,#f4e9ef);border-color:var(--border)}
+[data-theme=light] :is(.portfolio-main,.portfolio-stats>div:last-child,.cost-preview,.closed-periods,.manual-cost-fallback,.capital-lot li,.account-footer,.fund-reference,td,.lot-notes,.conversion-import,.calculator-results,.purchase-event,.conversion-result,.tiny-balances-note){border-color:var(--border)}
+[data-theme=light] :is(.personal-nav .tabs,.holdings-connections-bar,th,.holdings-panel tfoot td,.history-status,.source .pill,.research-links button,.asset-type-picker button,.purchase-block,.metal-form,.tinted-fields,.cost-coverage,.purchase-log-row>td,.capital-lot,.duplicate-options,.quote-strip,.market-tile:hover,.banner.demo,.investment-search-results>button:hover){background:var(--raised);border-color:var(--border)}
+[data-theme=light] .research-links button:hover{border-color:#d47087}
+[data-theme=light] .lot-detail td{background:var(--raised)!important}
+[data-theme=light] :is(.modal-actions,.closed-period,.notification-panel,.movement-toasts,.toast,.investment-search-results){background:var(--panel);border-color:var(--border)}
+[data-theme=light] .toast{box-shadow:0 9px 40px #0002}
+[data-theme=light] :is(.personal-nav .tabs button.selected,.asset-type-picker button.active,.settings-nav.active){background:#bd315214;border-color:#bd315240;color:#941b3d}
+[data-theme=light] .market-list .selected-row{background:#bd315212}
+[data-theme=light] :is(.asset-badge:not(.crypto,.metal),.goal-icon,.section-icon){background:#bd315212;border-color:#bd315233;color:var(--yellow)}
+[data-theme=light] .asset-badge.crypto{color:var(--yellow)}[data-theme=light] .asset-badge.metal{color:#7a5a12}[data-theme=light] .asset-badge.custom{color:var(--muted)}
+[data-theme=light] :is(.page-kicker,.nav-label,.portfolio-main .card-label){color:#8f4a5c}
+[data-theme=light] :is(.text-button,.holding-source,.closed-periods summary,.manual-cost-fallback summary,.holdings-connections-bar>svg,.help-hero>svg,.performance-panel td details summary){color:var(--yellow)}[data-theme=light] .banner.demo>button{color:var(--yellow)}
+[data-theme=light] .text-button:hover{color:#7d1431}
+/* research.css gives starred items a pale gold with !important. */
+[data-theme=light] .starred{color:#8a6200!important}
+[data-theme=light] :is(.portfolio-total,.portfolio-conversions,.faq-item summary,.form-details summary,.research-links button,.holdings-panel tfoot td,.toast){color:var(--text)}
+[data-theme=light] :is(.page-heading p,.portfolio-main p,.portfolio-stats span,.portfolio-conversions small,.holdings-context,.breadcrumb,.muted,.check-label,.market-scope,.converter-fields>label,.calculator-results>span,.form-grid label,.full-label,.setup-steps,.accounts-intro p,.account-empty,.account-balance span,.account-balance small,.wallet-connect-intro p,.wallet-connect-form p,.provider-card p,.capital-lot small,.investment-intro p,.investment-search-results small,.research-controls small,.research-empty p,.lot-head span,.lot-metrics small,.lot-metrics span,.quote-strip small,.quote-strip p,.history-status,.cost-preview,.cost-coverage,.banner.demo,.notification-panel p,.notification-panel>small,.movement-item span,.movement-item small,.flow-caption,.flow-disclaimer,.account-footer p,.bank-access-note,.fund-reference p,.tiny-balances-note){color:var(--muted)}
+[data-theme=light] :is(.banner:not(.demo),.coverage-missing){background:#fdf6e3;border-color:#e8d9a8;color:#6d5200}
+[data-theme=light] :is(.holdings-connections-bar strong,.history-status details summary){color:#6d5200}
+[data-theme=light] :is(.coverage-ok,.movement-item.in){background:#e6f4ee;border-color:#b5dcc9;color:var(--green)}
+[data-theme=light] .movement-item.out{background:#fbecef;border-color:#efc3cd;color:var(--red)}
+[data-theme=light] .delete-confirm{border-color:#efc3cd;color:var(--red)}
+[data-theme=light] .chart-tooltip strong{color:var(--yellow)}
+/* Charts get their axis and grid colours as SVG attributes, which CSS overrides. */
+[data-theme=light] .recharts-cartesian-axis-tick-value{fill:var(--muted)}[data-theme=light] .recharts-cartesian-grid line{stroke:var(--border)}
+/* The lock screen follows the theme too. */
+[data-theme=light] .app-lock-screen{background:radial-gradient(ellipse at 50% 15%,#f8e6eb 0,var(--bg) 60%);color:var(--text)}
+[data-theme=light] .app-lock-card{background:var(--panel);border-color:var(--border);box-shadow:0 24px 90px #20212a1f}
+[data-theme=light] .app-lock-card p{color:var(--muted)}[data-theme=light] .app-lock-card label{color:var(--text)}[data-theme=light] .app-lock-foot{border-color:var(--border)}
+[data-theme=light] .reset-warning{background:#fdf6e3;border-color:#e8d9a8}[data-theme=light] .reset-warning :is(strong,p){color:#6d5200}
+[data-theme=light] .app-lock-symbol{color:var(--cherry)}[data-theme=light] .app-lock-card input:focus{outline-color:var(--cherry)}[data-theme=light] .app-lock-card .reset-consent input{accent-color:var(--cherry)}
 .analysis-grid.layout-2v{grid-template-columns:1fr}.analysis-grid.layout-3,.analysis-grid.layout-4{grid-template-columns:repeat(2,minmax(0,1fr))}.analysis-grid.layout-6,.analysis-grid.layout-8{grid-template-columns:repeat(3,minmax(0,1fr))}.analysis-grid.layout-8{grid-template-columns:repeat(4,minmax(0,1fr))}
 .multi-panel{min-width:0;position:relative}.panel-arrange{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:7px 10px;background:var(--raised);border:1px solid var(--border);border-radius:12px 12px 0 0}.panel-arrange button{font-size:12px}.multi-panel.full{grid-column:1/-1}.chart-layout-controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.chart-layout-controls select,.chart-layout-controls input{max-width:155px;padding:7px;border-radius:7px;border:1px solid var(--border)}
 @media(max-width:1100px){.analysis-grid.layout-6,.analysis-grid.layout-8{grid-template-columns:repeat(2,minmax(0,1fr))}}
