@@ -92,6 +92,18 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  const nav=async label=>{if(page.viewportSize().width<761)await page.getByRole('button',{name:'Navigation menu',exact:true}).click();await page.locator('aside').getByRole('button',{name:label,exact:true}).click();};
  const panel=page.locator('.performance-panel'),openPerformance=async s=>{await nav(s('Holdings'));await page.locator('.personal-nav .tabs').getByRole('button',{name:s('Performance'),exact:true}).click();await panel.getByRole('heading',{name:s('Daily performance'),exact:true}).waitFor();};
  const performanceTab=(s,label)=>panel.locator('.tabs').getByRole('button',{name:s(label),exact:true}).click();
+ // The demo shows sample holdings in the language and display currency the person chose, and leaving it brings
+ // back their own empty vault.
+ await page.locator('.language-select').selectOption('es');await page.locator('.currency-select').selectOption('USD');
+ // The select shows a setting once it is saved.
+ await page.waitForFunction(()=>document.querySelector('.currency-select').value==='USD');
+ await nav(say('es','Holdings'));await page.getByRole('button',{name:say('es','Explore demo'),exact:true}).click();
+ const demo=page.locator('.banner.demo span');await demo.waitFor();
+ assert.equal(await demo.textContent(),say('es','Demo holdings · illustrative purchases, real market quotes.'),'The demo keeps the chosen language');
+ assert.equal(await page.locator('.currency-select').inputValue(),'USD','The demo keeps the chosen display currency');
+ await page.getByRole('button',{name:say('es','Exit demo'),exact:true}).click();await page.getByRole('button',{name:say('es','Explore demo'),exact:true}).waitFor();
+ assert.deepEqual([await page.locator('.language-select').inputValue(),await page.locator('.currency-select').inputValue()],['es','USD']);
+ await page.locator('.currency-select').selectOption('TRY');
  // A new vault has no observations or fees yet.
  for(const language of LANGUAGES){
   const s=english=>say(language,english);await page.locator('.language-select').selectOption(language);await openPerformance(s);
@@ -242,6 +254,6 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   await performanceTab(s,'Daily log');
  }
  assert.equal(accountCalls,0,'Viewing these views never syncs accounts');assert.deepEqual(errors,[]);
- console.log('PASS '+name+': Performance tab and Stocks & funds in Turkish, English, Spanish, Russian, French and German, an empty vault, daily results with partial periods and asset notes, every fee type, listings with pence and dated prices, fund details and issuer facts, the comparison, research links, the data settings with the web key note, a provider search without results, an invalid ISIN, and both views on a phone in Russian and German');
+ console.log('PASS '+name+': Performance tab and Stocks & funds in Turkish, English, Spanish, Russian, French and German, the demo in the chosen language and currency, an empty vault, daily results with partial periods and asset notes, every fee type, listings with pence and dated prices, fund details and issuer facts, the comparison, research links, the data settings with the web key note, a provider search without results, an invalid ISIN, and both views on a phone in Russian and German');
 }catch(e){if(page){console.error((await page.locator('body').innerText()).slice(-4000));await page.screenshot({path:'../.artifacts/screenshots/performance-investments-'+name+'-failure.png',fullPage:true})}throw e}finally{await browser.close()}}
 (async()=>{if(process.env.TEST_ENGINE!=='webkit')await run(chromium,'chromium');if(process.env.TEST_ENGINE!=='chromium')await run(webkit,'webkit')})().catch(e=>{console.error(e);process.exitCode=1});
