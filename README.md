@@ -146,8 +146,8 @@ node desktop/node_modules/playwright/cli.js install chromium webkit
 npm run test:web-ui
 ```
 
-- **311 unit/integration tests** across the shared desktop core and web services.
-- **Twenty-two web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates, transfer review, the missing costs review, the Purchases tab in all six languages and text contrast in both themes.
+- **315 unit/integration tests** across the shared desktop core and web services.
+- **Twenty-four web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates, transfer review, the missing costs review, the Purchases tab, the Performance tab and Stocks & funds in all six languages and text contrast in both themes.
 - Responsive checks cover **11 portfolio routes and seven Research sections at four widths**, from phone to desktop.
 - Contrast checks hold every visible text to **WCAG AA in the dark and light themes** on the 11 portfolio routes at desktop and phone widths, and on the Holdings tabs, panels and editors, the lock screen, the password reset view and the vault panels.
 - Optional Windows Electron tests cover isolated profiles, restart persistence and the desktop interface: `npm run test:desktop-ui`.
