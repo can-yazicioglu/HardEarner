@@ -72,6 +72,13 @@ async function english(page,language,selector){
 // Everything in these parts stays on a phone screen. The page hides sideways overflow at this width, so each element
 // is measured. Tables scroll inside their own boxes and are left out.
 const outside=(page,parts)=>page.evaluate(parts=>[...document.querySelectorAll(parts)].flatMap(part=>[part,...part.querySelectorAll('h2,h3,h4,p,li,label,summary,button,input,select,textarea,strong,small,span')]).filter(e=>!e.closest('.table-wrap')).filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left<-1||r.right>innerWidth+1)}).map(e=>e.tagName+'.'+e.className+': '+e.textContent.trim().slice(0,50)),parts);
+// Words the layout breaks in the middle, as a long translated word can be in a narrow column. A word may still
+// break at a hyphen or slash, and tables scroll instead of wrapping.
+const split=(page,parts)=>page.evaluate(parts=>[...document.querySelectorAll(parts)].flatMap(part=>{const words=[],walker=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);
+ for(let node;node=walker.nextNode();){if(!node.parentElement.getClientRects().length||node.parentElement.closest('.table-wrap,svg'))continue;
+  for(const word of node.textContent.matchAll(/[^\s\-/]+/g)){const range=document.createRange();range.setStart(node,word.index);range.setEnd(node,word.index+word[0].length);
+   const lines=[...range.getClientRects()].filter(r=>r.width>0);if(lines.some(r=>r.top>lines[0].top+lines[0].height/2))words.push(word[0])}}
+ return words}),parts);
 async function run(engine,name){const browser=await engine.launch({headless:true});let page;try{
  const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce'});let accountCalls=0;
  await context.addCookies([{name:'test-user',value:'investments-'+name,url:URL}]);
@@ -223,11 +230,14 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   const s=english=>say(language,english);await page.locator('.language-select').selectOption(language);
   await openInvestments(s);
   assert.deepEqual(await outside(page,'.investment-workspace'),[],language+': everything in Stocks & funds fits at 390 px');
+  assert.deepEqual(await split(page,'.investment-workspace'),[],language+': no word in Stocks & funds is broken across two lines at 390 px');
   if(language==='ru')await page.screenshot({path:'../.artifacts/screenshots/investments-'+name+'-phone-ru.png',fullPage:true});
   await openPerformance(s);await panel.locator('tbody tr').first().waitFor();
   assert.deepEqual(await outside(page,'.performance-panel'),[],language+': everything in the daily log fits at 390 px');
+  assert.deepEqual(await split(page,'.performance-panel'),[],language+': no word in the daily log is broken across two lines at 390 px');
   await performanceTab(s,'Fees & taxes');await panel.locator('tbody tr').first().waitFor();
   assert.deepEqual(await outside(page,'.performance-panel'),[],language+': everything in the fees table fits at 390 px');
+  assert.deepEqual(await split(page,'.performance-panel'),[],language+': no word in the fees table is broken across two lines at 390 px');
   if(language==='ru')await page.screenshot({path:'../.artifacts/screenshots/performance-'+name+'-phone-ru.png',fullPage:true});
   await performanceTab(s,'Daily log');
  }
