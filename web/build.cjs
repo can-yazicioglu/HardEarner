@@ -19,7 +19,7 @@ function adapters(browser){return{name:'desktop-platform-adapters',setup(build){
     build.onResolve({filter:/^(node:)?(crypto|path|http)$/},()=>({path:resolveLocal('client/node-shim.cjs')}));
     build.onResolve({filter:/^\.\/app-lock$/},()=>({path:resolveLocal('client/app-lock.jsx')}));
     build.onResolve({filter:/^\.\/help$/},()=>({path:resolveLocal('client/private-help.jsx')}));
-    build.onLoad({filter:/[\\/]desktop[\\/]src[\\/]translations\.json$/},args=>({contents:JSON.stringify({...JSON.parse(fs.readFileSync(args.path,'utf8')),...JSON.parse(fs.readFileSync(resolveLocal('client/translations.json'),'utf8')),...Object.fromEntries(webCopy.map(x=>[x.to,{tr:x.tr}])),...vaultTranslations}),loader:'json'}));
+    build.onLoad({filter:/[\\/]desktop[\\/]src[\\/]translations\.json$/},args=>({contents:JSON.stringify({...JSON.parse(fs.readFileSync(args.path,'utf8')),...JSON.parse(fs.readFileSync(resolveLocal('client/translations.json'),'utf8')),...Object.fromEntries(webCopy.map(({from,to,...text})=>[to,text])),...vaultTranslations}),loader:'json'}));
     build.onLoad({filter:/[\\/]desktop[\\/]src[\\/].*\.jsx$/},args=>{
       let source=fs.readFileSync(args.path,'utf8');
       source=source.replaceAll('Sync runs every five minutes, including in the Windows tray.','Sync runs every five minutes while this browser is open and unlocked.').replaceAll('Stored on this device','Encrypted cloud vault').replaceAll('in the Windows tray','while the browser is open').replaceAll('Keep running in the Windows tray','Keep the browser open for alerts');

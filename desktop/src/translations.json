@@ -6265,14 +6265,23 @@
   },
   "Stocks": {
     "tr": "Hisseler",
+    "es": "Acciones",
+    "ru": "Акции",
+    "fr": "Actions",
     "de": "Aktien"
   },
   "ETFs": {
     "tr": "ETF’ler",
+    "es": "ETF",
+    "ru": "ETF",
+    "fr": "ETF",
     "de": "ETFs"
   },
   "Funds": {
     "tr": "Fonlar",
+    "es": "Fondos",
+    "ru": "Фонды",
+    "fr": "Fonds",
     "de": "Fonds"
   },
   "Performance": {
@@ -6296,490 +6305,842 @@
   },
   "INVESTMENT DESK": {
     "tr": "YATIRIM MASASI",
+    "es": "INVERSIONES",
+    "ru": "ИНВЕСТИЦИИ",
+    "fr": "INVESTISSEMENTS",
     "de": "ANLAGEN"
   },
   "A clear view of your investments": {
     "tr": "Yatırımlarını net gör",
+    "es": "Una vista clara de tus inversiones",
+    "ru": "Ясная картина ваших инвестиций",
+    "fr": "Une vue claire de vos investissements",
     "de": "Deine Anlagen im Überblick"
   },
   "Find the exact listing. Compare prices. Keep costs, income and research together.": {
     "tr": "Doğru borsa kaydını bul. Fiyatları karşılaştır. Maliyet, gelir ve araştırmanı birlikte tut.",
+    "es": "Encuentra el valor exacto. Compara precios. Reúne costes, ingresos e investigación.",
+    "ru": "Найдите нужный инструмент. Сравнивайте цены. Держите расходы, доходы и исследования в одном месте.",
+    "fr": "Trouvez le titre exact. Comparez les prix. Gardez coûts, revenus et recherches au même endroit.",
     "de": "Den richtigen Börsenwert finden. Preise vergleichen. Kosten, Erträge und Recherche zusammenhalten."
   },
   "Connect investment account": {
     "tr": "Yatırım hesabı bağla",
+    "es": "Conectar cuenta de inversión",
+    "ru": "Подключить инвестиционный счёт",
+    "fr": "Connecter un compte d’investissement",
     "de": "Depot verbinden"
   },
   "Data settings": {
     "tr": "Veri ayarları",
+    "es": "Ajustes de datos",
+    "ru": "Настройки данных",
+    "fr": "Paramètres des données",
     "de": "Dateneinstellungen"
   },
   "This investment workspace requires the updated desktop app.": {
     "tr": "Bu yatırım alanı güncel masaüstü uygulamasını gerektirir.",
+    "es": "Este espacio de inversión requiere la aplicación de escritorio actualizada.",
+    "ru": "Для этого раздела нужна обновлённая версия приложения для компьютера.",
+    "fr": "Cet espace d’investissement nécessite l’application de bureau à jour.",
     "de": "Dieser Anlagebereich benötigt die aktualisierte Desktop-App."
   },
   "Connect a personal Twelve Data key for supported stock, ETF and fund quotes. Exchange coverage and delays depend on your plan. Broker balances do not require this key.": {
     "tr": "Desteklenen hisse, ETF ve fon fiyatları için kişisel Twelve Data anahtarını ekle. Borsa kapsamı ve gecikmeler veri paketine bağlıdır. Bağlı hesap bakiyeleri için bu anahtar gerekmez.",
+    "es": "Conecta una clave personal de Twelve Data para cotizaciones de acciones, ETF y fondos compatibles. La cobertura de bolsas y los retrasos dependen de tu plan. Los saldos del bróker no necesitan esta clave.",
+    "ru": "Подключите личный ключ Twelve Data для котировок поддерживаемых акций, ETF и фондов. Охват бирж и задержки зависят от вашего тарифа. Для балансов брокера этот ключ не нужен.",
+    "fr": "Connectez une clé Twelve Data personnelle pour les cotations des actions, ETF et fonds pris en charge. La couverture des places de cotation et les délais dépendent de votre abonnement. Les soldes du courtier n’ont pas besoin de cette clé.",
     "de": "Für unterstützte Aktien-, ETF- und Fondskurse einen eigenen Twelve-Data-Schlüssel hinzufügen. Börsenabdeckung und Verzögerung hängen vom Tarif ab. Depotbestände benötigen diesen Schlüssel nicht."
   },
   "Set up prices": {
     "tr": "Fiyat verisini ayarla",
+    "es": "Configurar precios",
+    "ru": "Настроить цены",
+    "fr": "Configurer les prix",
     "de": "Kursdaten einrichten"
   },
   "Discover & compare": {
     "tr": "Keşfet ve karşılaştır",
+    "es": "Descubre y compara",
+    "ru": "Поиск и сравнение",
+    "fr": "Découvrir et comparer",
     "de": "Entdecken & vergleichen"
   },
   "A ticker is not enough: check the exchange, currency and ISIN.": {
     "tr": "Sembol tek başına yeterli değil: borsa, para birimi ve ISIN’i kontrol et.",
+    "es": "El símbolo no basta: comprueba la bolsa, la divisa y el ISIN.",
+    "ru": "Тикера недостаточно: проверьте биржу, валюту и ISIN.",
+    "fr": "Le symbole ne suffit pas : vérifiez la place de cotation, la devise et l’ISIN.",
     "de": "Das Kürzel allein reicht nicht: Börse, Währung und ISIN prüfen."
   },
   "Add exact listing": {
     "tr": "Borsa kaydı ekle",
+    "es": "Añadir valor exacto",
+    "ru": "Добавить инструмент",
+    "fr": "Ajouter un titre exact",
     "de": "Börsenwert hinzufügen"
   },
   "Search investments": {
     "tr": "Yatırımlarda ara",
+    "es": "Buscar inversiones",
+    "ru": "Поиск инвестиций",
+    "fr": "Rechercher des investissements",
     "de": "Anlagen suchen"
   },
   "Company, ticker or fund name": {
     "tr": "Şirket, sembol veya fon adı",
+    "es": "Empresa, símbolo o nombre del fondo",
+    "ru": "Компания, тикер или название фонда",
+    "fr": "Entreprise, symbole ou nom du fonds",
     "de": "Unternehmen, Kürzel oder Fondsname"
   },
   "Search provider": {
     "tr": "Veri sağlayıcıda ara",
+    "es": "Buscar en el proveedor",
+    "ru": "Искать у провайдера",
+    "fr": "Rechercher chez le fournisseur",
     "de": "Beim Anbieter suchen"
   },
   "Investment type": {
     "tr": "Yatırım türü",
+    "es": "Tipo de inversión",
+    "ru": "Тип инвестиции",
+    "fr": "Type d’investissement",
     "de": "Anlageart"
   },
   "All investments": {
     "tr": "Tüm yatırımlar",
+    "es": "Todas las inversiones",
+    "ru": "Все инвестиции",
+    "fr": "Tous les investissements",
     "de": "Alle Anlagen"
   },
   "Investment exchange": {
     "tr": "İşlem borsası",
+    "es": "Bolsa de la inversión",
+    "ru": "Биржа инструмента",
+    "fr": "Place de cotation",
     "de": "Handelsplatz"
   },
   "All exchanges": {
     "tr": "Tüm borsalar",
+    "es": "Todas las bolsas",
+    "ru": "Все биржи",
+    "fr": "Toutes les places de cotation",
     "de": "Alle Börsen"
   },
   "Sort investments": {
     "tr": "Yatırımları sırala",
+    "es": "Ordenar inversiones",
+    "ru": "Сортировка инвестиций",
+    "fr": "Trier les investissements",
     "de": "Anlagen sortieren"
   },
   "Name": {
     "tr": "Ad",
+    "es": "Nombre",
+    "ru": "Название",
+    "fr": "Nom",
     "de": "Name"
   },
   "Daily change": {
     "tr": "Günlük değişim",
+    "es": "Variación diaria",
+    "ru": "Изменение за день",
+    "fr": "Variation du jour",
     "de": "Tagesänderung"
   },
   "Provider search results": {
     "tr": "Sağlayıcı arama sonuçları",
+    "es": "Resultados del proveedor",
+    "ru": "Результаты поиска у провайдера",
+    "fr": "Résultats de recherche du fournisseur",
     "de": "Suchergebnisse des Anbieters"
   },
   "Compare": {
     "tr": "Karşılaştır",
+    "es": "Comparar",
+    "ru": "Сравнить",
+    "fr": "Comparer",
     "de": "Vergleichen"
   },
   "Investment / listing": {
     "tr": "Yatırım / borsa kaydı",
+    "es": "Inversión / valor",
+    "ru": "Инвестиция / инструмент",
+    "fr": "Investissement / titre",
     "de": "Anlage / Börsenwert"
   },
   "Price / NAV": {
     "tr": "Fiyat / birim pay değeri",
+    "es": "Precio / VL",
+    "ru": "Цена / стоимость пая",
+    "fr": "Prix / VL",
     "de": "Kurs / NAV"
   },
   "Source / date": {
     "tr": "Kaynak / tarih",
+    "es": "Fuente / fecha",
+    "ru": "Источник / дата",
+    "fr": "Source / date",
     "de": "Quelle / Datum"
   },
   "Pence, not pounds": {
     "tr": "Peni cinsinden (100 GBX = 1 GBP)",
+    "es": "En peniques (100 GBX = 1 GBP)",
+    "ru": "В пенсах (100 GBX = 1 GBP)",
+    "fr": "En pence (100 GBX = 1 GBP)",
     "de": "In Pence (100 GBX = 1 GBP)"
   },
   "No quote yet": {
     "tr": "Henüz fiyat yok",
+    "es": "Aún sin cotización",
+    "ru": "Котировки пока нет",
+    "fr": "Pas encore de cotation",
     "de": "Noch kein Kurs"
   },
   "Refresh after data setup": {
     "tr": "Veri ayarından sonra yenile",
+    "es": "Actualiza tras configurar los datos",
+    "ru": "Обновите после настройки данных",
+    "fr": "Actualisez après avoir configuré les données",
     "de": "Nach Dateneinrichtung aktualisieren"
   },
   "Dated reference": {
     "tr": "Tarihli referans",
+    "es": "Referencia con fecha",
+    "ru": "Справочная цена на дату",
+    "fr": "Référence datée",
     "de": "Datierter Referenzwert"
   },
   "Refresh": {
     "tr": "Yenile",
+    "es": "Actualizar",
+    "ru": "Обновить",
+    "fr": "Actualiser",
     "de": "Aktualisieren"
   },
   "Start with a company or fund you follow": {
     "tr": "Takip ettiğin bir şirket veya fonla başla",
+    "es": "Empieza con una empresa o un fondo que sigas",
+    "ru": "Начните с компании или фонда, за которыми следите",
+    "fr": "Commencez par une entreprise ou un fonds que vous suivez",
     "de": "Mit einem Unternehmen oder Fonds beginnen"
   },
   "Search the data provider, or add an exact listing from the issuer or broker. No example holdings or prices are added to your money.": {
     "tr": "Sağlayıcıda ara veya ihraççı/aracı kurumdan doğruladığın kaydı ekle. Birikimine örnek varlık veya fiyat eklenmez.",
+    "es": "Busca en el proveedor de datos o añade un valor exacto del emisor o del bróker. No se añaden posiciones ni precios de ejemplo a tu dinero.",
+    "ru": "Найдите инструмент у провайдера данных или добавьте его вручную по данным эмитента или брокера. Демонстрационные активы и цены к вашим деньгам не добавляются.",
+    "fr": "Recherchez chez le fournisseur de données ou ajoutez un titre exact de l’émetteur ou du courtier. Aucune position ni aucun prix d’exemple n’est ajouté à votre argent.",
     "de": "Beim Anbieter suchen oder einen geprüften Börsenwert ergänzen. Dem Vermögen werden keine Beispielbestände oder Beispielkurse hinzugefügt."
   },
   "Analyse & draw": {
     "tr": "Analiz et ve çiz",
+    "es": "Analizar y dibujar",
+    "ru": "Анализировать и рисовать",
+    "fr": "Analyser et tracer",
     "de": "Analysieren & zeichnen"
   },
   "Record purchase": {
     "tr": "Alımı kaydet",
+    "es": "Registrar compra",
+    "ru": "Записать покупку",
+    "fr": "Enregistrer un achat",
     "de": "Kauf erfassen"
   },
   "Latest provider price": {
     "tr": "Son sağlayıcı fiyatı",
+    "es": "Último precio del proveedor",
+    "ru": "Последняя цена провайдера",
+    "fr": "Dernier prix du fournisseur",
     "de": "Letzter Anbieterkurs"
   },
   "Session range": {
     "tr": "Seans aralığı",
+    "es": "Rango de la sesión",
+    "ru": "Диапазон за сессию",
+    "fr": "Fourchette de la séance",
     "de": "Tagesspanne"
   },
   "Reported volume": {
     "tr": "Bildirilen hacim",
+    "es": "Volumen informado",
+    "ru": "Объём по данным провайдера",
+    "fr": "Volume publié",
     "de": "Gemeldetes Volumen"
   },
   "Price type": {
     "tr": "Fiyat türü",
+    "es": "Tipo de precio",
+    "ru": "Тип цены",
+    "fr": "Type de prix",
     "de": "Kursart"
   },
   "Daily NAV": {
     "tr": "Günlük birim pay değeri",
+    "es": "VL diario",
+    "ru": "Ежедневная стоимость пая",
+    "fr": "VL quotidienne",
     "de": "Täglicher Nettoinventarwert"
   },
   "Exchange listing": {
     "tr": "Borsa kaydı",
+    "es": "Cotización en bolsa",
+    "ru": "Биржевая котировка",
+    "fr": "Cotation en bourse",
     "de": "Börsennotierung"
   },
   "Not an executable offer": {
     "tr": "İşlem yapılabilecek teklif değildir",
+    "es": "No es una oferta ejecutable",
+    "ru": "Не является исполнимой офертой",
+    "fr": "Ne constitue pas une offre exécutable",
     "de": "Kein ausführbares Angebot"
   },
   "Fund facts": {
     "tr": "Fon bilgileri",
+    "es": "Datos del fondo",
+    "ru": "Сведения о фонде",
+    "fr": "Caractéristiques du fonds",
     "de": "Fondsdaten"
   },
   "Add issuer facts": {
     "tr": "İhraççı bilgilerini ekle",
+    "es": "Añadir datos del emisor",
+    "ru": "Добавить данные эмитента",
+    "fr": "Ajouter les données de l’émetteur",
     "de": "Emittentendaten ergänzen"
   },
   "Annual ongoing charge": {
     "tr": "Yıllık devam eden gider",
+    "es": "Gastos corrientes anuales",
+    "ru": "Годовые текущие расходы",
+    "fr": "Frais courants annuels",
     "de": "Jährliche laufende Kosten"
   },
   "Income policy": {
     "tr": "Gelir dağıtım politikası",
+    "es": "Política de distribución",
+    "ru": "Распределение дохода",
+    "fr": "Politique de distribution",
     "de": "Ertragsverwendung"
   },
   "Benchmark": {
     "tr": "Karşılaştırma ölçütü",
+    "es": "Índice de referencia",
+    "ru": "Эталонный индекс",
+    "fr": "Indice de référence",
     "de": "Vergleichsindex"
   },
   "Domicile / risk": {
     "tr": "Yerleşim / risk",
+    "es": "Domicilio / riesgo",
+    "ru": "Страна регистрации / риск",
+    "fr": "Domiciliation / risque",
     "de": "Domizil / Risiko"
   },
   "Replication / currency hedging": {
     "tr": "Endeksi izleme / kur koruması",
+    "es": "Réplica / cobertura de divisa",
+    "ru": "Репликация / валютное хеджирование",
+    "fr": "Réplication / couverture de change",
     "de": "Replikation / Währungsabsicherung"
   },
   "Compare ongoing charges, benchmark, distribution policy, domicile, liquidity, replication and the issuer’s risk document. Unknown facts are left blank.": {
     "tr": "Sürekli giderleri, ölçütü, dağıtım politikasını, yerleşimi, likiditeyi, izleme yöntemini ve risk belgesini karşılaştır. Bilinmeyen bilgiler boş kalır.",
+    "es": "Compara los gastos corrientes, el índice de referencia, la política de distribución, el domicilio, la liquidez, la réplica y el documento de riesgos del emisor. Los datos desconocidos quedan en blanco.",
+    "ru": "Сравните текущие расходы, эталонный индекс, распределение дохода, страну регистрации, ликвидность, способ репликации и документ эмитента о рисках. Неизвестные сведения остаются пустыми.",
+    "fr": "Comparez les frais courants, l’indice de référence, la politique de distribution, la domiciliation, la liquidité, la réplication et le document de risque de l’émetteur. Les données inconnues restent vides.",
     "de": "Laufende Kosten, Index, Ausschüttung, Domizil, Liquidität, Replikation und Risikodokument vergleichen. Unbekannte Angaben bleiben leer."
   },
   "Issuer facts entered by you": {
     "tr": "Senin girdiğin ihraççı bilgileri",
+    "es": "Datos del emisor introducidos por ti",
+    "ru": "Данные эмитента, введённые вами",
+    "fr": "Données de l’émetteur saisies par vous",
     "de": "Von dir eingetragene Emittentendaten"
   },
   "Fund expenses are embedded in NAV; do not subtract the annual charge again from daily P/L.": {
     "tr": "Fon giderleri birim pay değerine yansır; yıllık gideri günlük kâr/zarardan tekrar düşme.",
+    "es": "Los gastos del fondo ya están incluidos en el VL. No restes otra vez el gasto anual de la ganancia/pérdida diaria.",
+    "ru": "Расходы фонда уже заложены в стоимость пая. Не вычитайте годовые расходы повторно из дневного результата.",
+    "fr": "Les frais du fonds sont déjà intégrés à la VL. Ne déduisez pas une seconde fois les frais annuels du gain/perte quotidien.",
     "de": "Fondskosten sind im NAV enthalten; die Jahreskosten nicht nochmals vom Tagesergebnis abziehen."
   },
   "Record purchase is for investments not already counted by a connected account. It records an existing purchase; it does not send an order.": {
     "tr": "Alımı kaydet, bağlı hesapta zaten sayılmayan yatırımlar içindir. Gerçekleşmiş alımı kaydeder; emir göndermez.",
+    "es": "Registrar compra sirve para inversiones que todavía no figuran en una cuenta conectada. Anota una compra ya realizada y no envía ninguna orden.",
+    "ru": "Кнопка «Записать покупку» нужна для инвестиций, которых ещё нет на подключённом счёте. Она записывает уже совершённую покупку и не отправляет заявку.",
+    "fr": "Enregistrer un achat sert aux investissements qui ne figurent pas déjà dans un compte connecté. Cette fonction enregistre un achat existant et n’envoie aucun ordre.",
     "de": "Kauf erfassen ist für Anlagen, die kein verbundenes Depot bereits zählt. Es wird ein bestehender Kauf erfasst, kein Auftrag gesendet."
   },
   "Compare price performance": {
     "tr": "Fiyat performansını karşılaştır",
+    "es": "Comparar la evolución de precios",
+    "ru": "Сравнение динамики цен",
+    "fr": "Comparer l’évolution des prix",
     "de": "Kursentwicklung vergleichen"
   },
   "Up to four listings, rebased to 100 over the common available period.": {
     "tr": "Ortak tarih aralığında 100’den başlayan en fazla dört yatırım.",
+    "es": "Hasta cuatro valores, en base 100 sobre el periodo común disponible.",
+    "ru": "До четырёх инструментов, приведённых к 100 за общий доступный период.",
+    "fr": "Jusqu’à quatre titres, en base 100 sur la période commune disponible.",
     "de": "Bis zu vier Werte, im gemeinsamen Zeitraum auf 100 normiert."
   },
   "Comparison period": {
     "tr": "Karşılaştırma dönemi",
+    "es": "Periodo de comparación",
+    "ru": "Период сравнения",
+    "fr": "Période de comparaison",
     "de": "Vergleichszeitraum"
   },
   "Loading…": {
     "tr": "Yükleniyor…",
+    "es": "Cargando…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
     "de": "Wird geladen…"
   },
   "Load comparison": {
     "tr": "Karşılaştırmayı getir",
+    "es": "Cargar comparación",
+    "ru": "Загрузить сравнение",
+    "fr": "Charger la comparaison",
     "de": "Vergleich laden"
   },
   "Listing": {
     "tr": "Borsa kaydı",
+    "es": "Valor",
+    "ru": "Инструмент",
+    "fr": "Titre",
     "de": "Börsenwert"
   },
   "Price return": {
     "tr": "Fiyat getirisi",
+    "es": "Rentabilidad por precio",
+    "ru": "Ценовая доходность",
+    "fr": "Variation du prix",
     "de": "Kursrendite"
   },
   "Maximum drawdown": {
     "tr": "En büyük düşüş",
+    "es": "Caída máxima",
+    "ru": "Максимальная просадка",
+    "fr": "Baisse maximale",
     "de": "Maximaler Rückgang"
   },
   "Annualised volatility": {
     "tr": "Yıllıklandırılmış oynaklık",
+    "es": "Volatilidad anualizada",
+    "ru": "Годовая волатильность",
+    "fr": "Volatilité annualisée",
     "de": "Annualisierte Volatilität"
   },
   "Select listings above to compare. Daily prices are split adjusted. Distributions, taxes and currency conversion are not included, so this is not total return.": {
     "tr": "Yukarıdan karşılaştırılacak yatırımları seç. Günlük fiyatlar bölünmeye göre düzeltilmiştir. Dağıtım, vergi ve kur dönüşümü dahil olmadığından toplam getiri değildir.",
+    "es": "Selecciona arriba los valores que quieres comparar. Los precios diarios están ajustados por splits. No incluyen distribuciones, impuestos ni conversión de divisas, así que no es la rentabilidad total.",
+    "ru": "Выберите инструменты выше для сравнения. Дневные цены скорректированы на сплиты. Выплаты, налоги и конвертация валют не учтены, поэтому это не полная доходность.",
+    "fr": "Sélectionnez ci-dessus les titres à comparer. Les prix quotidiens sont ajustés des divisions d’actions. Les distributions, impôts et conversions de devises ne sont pas inclus, ce n’est donc pas un rendement total.",
     "de": "Oben Werte wählen. Tageskurse sind splitbereinigt. Ausschüttungen, Steuern und Wechselkurse fehlen; dies ist keine Gesamtrendite."
   },
   "Each line uses its own listing currency. Volatility uses daily log returns and 252 trading days. Drawdown is the largest observed fall from a prior peak. Different currencies and missing sessions limit comparisons.": {
     "tr": "Her çizgi kendi işlem para birimini kullanır. Oynaklık günlük logaritmik getiri ve 252 işlem günüyle hesaplanır. En büyük düşüş, önceki zirveden gözlenen en yüksek kayıptır. Farklı para birimleri ve eksik seanslar karşılaştırmayı sınırlar.",
+    "es": "Cada línea usa la divisa de su valor. La volatilidad usa rentabilidades logarítmicas diarias y 252 días de negociación. La caída máxima es el mayor descenso observado desde un máximo anterior. Las divisas distintas y las sesiones que faltan limitan las comparaciones.",
+    "ru": "Каждая линия использует валюту своего инструмента. Волатильность считается по дневным логарифмическим доходностям и 252 торговым дням. Просадка означает наибольшее наблюдаемое падение от предыдущего пика. Разные валюты и пропущенные сессии ограничивают сравнение.",
+    "fr": "Chaque courbe utilise la devise de son titre. La volatilité repose sur les rendements logarithmiques quotidiens et 252 jours de bourse. La baisse maximale est la plus forte chute observée depuis un pic antérieur. Des devises différentes et des séances manquantes limitent les comparaisons.",
     "de": "Jede Linie nutzt ihre Notierungswährung. Volatilität basiert auf täglichen Log-Renditen und 252 Handelstagen. Drawdown ist der größte beobachtete Rückgang vom vorherigen Höchststand. Währungen und fehlende Handelstage begrenzen den Vergleich."
   },
   "Research library": {
     "tr": "Araştırma kaynakları",
+    "es": "Fuentes de investigación",
+    "ru": "Источники для анализа",
+    "fr": "Sources de recherche",
     "de": "Recherchequellen"
   },
   "Go deeper with the original sources. HardEarner keeps your portfolio in one place.": {
     "tr": "Asıl kaynaklarla derinleş. HardEarner portföyünü bir arada tutar.",
+    "es": "Profundiza con las fuentes originales. HardEarner mantiene tu cartera en un solo lugar.",
+    "ru": "Изучайте подробности в первоисточниках. HardEarner держит ваш портфель в одном месте.",
+    "fr": "Approfondissez avec les sources d’origine. HardEarner garde votre portefeuille au même endroit.",
     "de": "Mit Originalquellen tiefer recherchieren. HardEarner bündelt dein Portfolio."
   },
   "Midas, Garanti and Erste investment accounts do not have a verified personal connection in this release. These links open their official services; they do not connect or import an account.": {
     "tr": "Bu sürümde Midas, Garanti ve Erste yatırım hesapları için doğrulanmış kişisel bağlantı yoktur. Bu bağlantılar resmi siteleri açar; hesap bağlamaz veya içe aktarmaz.",
+    "es": "Las cuentas de inversión de Midas, Garanti y Erste no tienen una conexión personal verificada en esta versión. Estos enlaces abren sus servicios oficiales, pero no conectan ni importan ninguna cuenta.",
+    "ru": "В этой версии нет проверенного личного подключения инвестиционных счетов Midas, Garanti и Erste. Эти ссылки открывают их официальные сервисы, но не подключают и не импортируют счёт.",
+    "fr": "Les comptes d’investissement Midas, Garanti et Erste n’ont pas de connexion personnelle vérifiée dans cette version. Ces liens ouvrent leurs services officiels, sans connecter ni importer de compte.",
     "de": "Diese Version hat keine verifizierte persönliche Depotanbindung für Midas, Garanti oder Erste. Links öffnen offizielle Dienste, verbinden oder importieren aber kein Konto."
   },
   "Investment data settings": {
     "tr": "Yatırım verisi ayarları",
+    "es": "Ajustes de datos de inversión",
+    "ru": "Настройки данных об инвестициях",
+    "fr": "Paramètres des données d’investissement",
     "de": "Anlage-Dateneinstellungen"
   },
   "Use your own Twelve Data key. It is stored encrypted on this device and sent only to Twelve Data. Available exchanges, fundamentals and delays depend on your subscription; HardEarner does not buy a plan for you.": {
     "tr": "Kendi Twelve Data anahtarını kullan. Bu cihazda şifrelenir ve yalnızca Twelve Data’ya gönderilir. Borsalar, veriler ve gecikmeler aboneliğine bağlıdır; HardEarner senin adına paket satın almaz.",
+    "es": "Usa tu propia clave de Twelve Data. Se guarda cifrada en este equipo y solo se envía a Twelve Data. Las bolsas disponibles, los datos fundamentales y los retrasos dependen de tu suscripción. HardEarner no compra ningún plan por ti.",
+    "ru": "Используйте собственный ключ Twelve Data. Он хранится в зашифрованном виде на этом устройстве и отправляется только в Twelve Data. Доступные биржи, фундаментальные данные и задержки зависят от вашей подписки. HardEarner не покупает тариф за вас.",
+    "fr": "Utilisez votre propre clé Twelve Data. Elle est chiffrée sur cet appareil et envoyée uniquement à Twelve Data. Les places de cotation disponibles, les données fondamentales et les délais dépendent de votre abonnement. HardEarner n’achète pas d’abonnement à votre place.",
     "de": "Eigenen Twelve-Data-Schlüssel verwenden. Er wird auf diesem Gerät verschlüsselt gespeichert und nur an Twelve Data gesendet. Datenumfang und Verzögerungen hängen vom Abo ab; HardEarner kauft keinen Tarif für dich."
   },
   "Open provider API settings": {
     "tr": "Sağlayıcının API ayarlarını aç",
+    "es": "Abrir ajustes de API del proveedor",
+    "ru": "Открыть настройки API провайдера",
+    "fr": "Ouvrir les paramètres API du fournisseur",
     "de": "API-Einstellungen des Anbieters öffnen"
   },
   "Market data API key": {
     "tr": "Piyasa verisi API anahtarı",
+    "es": "Clave API de datos de mercado",
+    "ru": "Ключ API рыночных данных",
+    "fr": "Clé API des données de marché",
     "de": "Marktdaten-API-Schlüssel"
   },
   "Save key": {
     "tr": "Anahtarı kaydet",
+    "es": "Guardar clave",
+    "ru": "Сохранить ключ",
+    "fr": "Enregistrer la clé",
     "de": "Schlüssel speichern"
   },
   "A key is already saved. Leave this field empty to keep it.": {
     "tr": "Anahtar zaten kayıtlı. Korumak için alanı boş bırak.",
+    "es": "Ya hay una clave guardada. Deja este campo vacío para conservarla.",
+    "ru": "Ключ уже сохранён. Чтобы не менять его, оставьте поле пустым.",
+    "fr": "Une clé est déjà enregistrée. Laissez ce champ vide pour la conserver.",
     "de": "Ein Schlüssel ist gespeichert. Zum Beibehalten das Feld leer lassen."
   },
   "No key saved yet.": {
     "tr": "Henüz anahtar kaydedilmedi.",
+    "es": "Aún no hay ninguna clave guardada.",
+    "ru": "Ключ ещё не сохранён.",
+    "fr": "Aucune clé enregistrée pour l’instant.",
     "de": "Noch kein Schlüssel gespeichert."
   },
   "Add exact investment listing": {
     "tr": "Yatırımın borsa kaydını ekle",
+    "es": "Añadir un valor de inversión exacto",
+    "ru": "Добавить инструмент вручную",
+    "fr": "Ajouter un titre d’investissement exact",
     "de": "Genauen Börsenwert hinzufügen"
   },
   "Copy the ticker, exchange and trading currency from the data provider. Different share classes and exchanges must be separate listings.": {
     "tr": "Sembol, borsa ve işlem para birimini sağlayıcıdan kopyala. Farklı pay sınıflarını ve borsaları ayrı kaydet.",
+    "es": "Copia el símbolo, la bolsa y la divisa de negociación del proveedor de datos. Las distintas clases de acciones y bolsas deben ser valores separados.",
+    "ru": "Скопируйте тикер, биржу и валюту торгов у провайдера данных. Разные классы акций и биржи нужно добавлять отдельными инструментами.",
+    "fr": "Copiez le symbole, la place de cotation et la devise de négociation depuis le fournisseur de données. Les différentes catégories de parts et places de cotation doivent être des titres distincts.",
     "de": "Kürzel, Börse und Handelswährung vom Anbieter übernehmen. Anteilsklassen und Handelsplätze getrennt erfassen."
   },
   "Type": {
     "tr": "Tür",
+    "es": "Tipo",
+    "ru": "Тип",
+    "fr": "Type",
     "de": "Art"
   },
   "Ticker": {
     "tr": "Sembol",
+    "es": "Símbolo",
+    "ru": "Тикер",
+    "fr": "Symbole",
     "de": "Kürzel"
   },
   "Trading currency": {
     "tr": "İşlem para birimi",
+    "es": "Divisa de negociación",
+    "ru": "Валюта торгов",
+    "fr": "Devise de négociation",
     "de": "Handelswährung"
   },
   "Save listing": {
     "tr": "Kaydı ekle",
+    "es": "Guardar valor",
+    "ru": "Сохранить инструмент",
+    "fr": "Enregistrer le titre",
     "de": "Börsenwert speichern"
   },
   "Issuer facts": {
     "tr": "İhraççı bilgileri",
+    "es": "Datos del emisor",
+    "ru": "Данные эмитента",
+    "fr": "Données de l’émetteur",
     "de": "Emittentendaten"
   },
   "Copy from the current issuer factsheet or key information document. These fields are labelled as entered by you.": {
     "tr": "Güncel fon bilgi formundan veya temel bilgi belgesinden kopyala. Bu alanlar senin girdiğin bilgiler olarak işaretlenir.",
+    "es": "Copia los datos de la ficha actual del emisor o del documento de datos fundamentales. Estos campos se marcan como introducidos por ti.",
+    "ru": "Скопируйте данные из актуального информационного листа эмитента или документа с ключевой информацией. Эти поля помечаются как введённые вами.",
+    "fr": "Copiez les données depuis la fiche produit actuelle de l’émetteur ou le document d’informations clés. Ces champs sont indiqués comme saisis par vous.",
     "de": "Aus aktuellem Factsheet oder Basisinformationsblatt übernehmen. Diese Angaben werden als von dir eingetragen gekennzeichnet."
   },
   "Unknown": {
     "tr": "Bilinmiyor",
+    "es": "Desconocido",
+    "ru": "Неизвестно",
+    "fr": "Inconnu",
     "de": "Unbekannt"
   },
   "Accumulating": {
     "tr": "Geliri yeniden yatıran",
+    "es": "Acumulación",
+    "ru": "Реинвестирование дохода",
+    "fr": "Capitalisation",
     "de": "Thesaurierend"
   },
   "Distributing": {
     "tr": "Gelir dağıtan",
+    "es": "Distribución",
+    "ru": "Выплата дохода",
+    "fr": "Distribution",
     "de": "Ausschüttend"
   },
   "Save issuer facts": {
     "tr": "İhraççı bilgilerini kaydet",
+    "es": "Guardar datos del emisor",
+    "ru": "Сохранить данные эмитента",
+    "fr": "Enregistrer les données de l’émetteur",
     "de": "Emittentendaten speichern"
   },
   "Domicile": {
     "tr": "Yerleşim ülkesi",
+    "es": "Domicilio",
+    "ru": "Страна регистрации",
+    "fr": "Domiciliation",
     "de": "Domizil"
   },
   "Source document": {
     "tr": "Kaynak belge",
+    "es": "Documento de origen",
+    "ru": "Исходный документ",
+    "fr": "Document source",
     "de": "Quelldokument"
   },
   "Document date": {
     "tr": "Belge tarihi",
+    "es": "Fecha del documento",
+    "ru": "Дата документа",
+    "fr": "Date du document",
     "de": "Dokumentdatum"
   },
   "Risk indicator 1–7": {
     "tr": "Risk göstergesi 1–7",
+    "es": "Indicador de riesgo 1–7",
+    "ru": "Индикатор риска 1–7",
+    "fr": "Indicateur de risque 1–7",
     "de": "Risikoindikator 1–7"
   },
   "Daily performance": {
     "tr": "Günlük performans",
+    "es": "Rendimiento diario",
+    "ru": "Доходность по дням",
+    "fr": "Performance quotidienne",
     "de": "Tägliche Performance"
   },
   "Profit and loss after money flows. Deposits are not investment gains.": {
     "tr": "Para giriş ve çıkışlarından arındırılmış kâr/zarar. Para yatırmak yatırım kazancı değildir.",
+    "es": "Ganancias y pérdidas tras los flujos de dinero. Los depósitos no son ganancias de inversión.",
+    "ru": "Прибыль и убыток за вычетом движения денег. Пополнения не считаются инвестиционным доходом.",
+    "fr": "Gains et pertes après les flux d’argent. Les dépôts ne sont pas des gains d’investissement.",
     "de": "Gewinn und Verlust nach Geldflüssen. Einzahlungen sind keine Anlagegewinne."
   },
   "Daily log": {
     "tr": "Günlük kayıt",
+    "es": "Registro diario",
+    "ru": "Журнал по дням",
+    "fr": "Journal quotidien",
     "de": "Tagesprotokoll"
   },
   "Fees & taxes": {
     "tr": "Ücret ve vergiler",
+    "es": "Comisiones e impuestos",
+    "ru": "Комиссии и налоги",
+    "fr": "Frais et impôts",
     "de": "Gebühren & Steuern"
   },
   "Show performance for": {
     "tr": "Performans kapsamı",
+    "es": "Mostrar rendimiento de",
+    "ru": "Показать доходность для",
+    "fr": "Afficher la performance de",
     "de": "Performance anzeigen für"
   },
   "Performance asset": {
     "tr": "Performans varlığı",
+    "es": "Activo para el rendimiento",
+    "ru": "Актив для доходности",
+    "fr": "Actif pour la performance",
     "de": "Performance-Anlage"
   },
   "Whole portfolio": {
     "tr": "Tüm portföy",
+    "es": "Toda la cartera",
+    "ru": "Весь портфель",
+    "fr": "Tout le portefeuille",
     "de": "Gesamtes Portfolio"
   },
   "Daily boundaries: UTC.": {
     "tr": "Gün sınırları: UTC.",
+    "es": "Límites diarios: UTC.",
+    "ru": "Границы дня: UTC.",
+    "fr": "Limites des jours : UTC.",
     "de": "Tagesgrenzen: UTC."
   },
   "Tracking started": {
     "tr": "Takip başlangıcı",
+    "es": "Seguimiento desde",
+    "ru": "Начало отслеживания",
+    "fr": "Début du suivi",
     "de": "Tracking seit"
   },
   "Day / observation window": {
     "tr": "Gün / gözlem aralığı",
+    "es": "Día / ventana de observación",
+    "ru": "День / период наблюдения",
+    "fr": "Jour / fenêtre d’observation",
     "de": "Tag / Beobachtungszeitraum"
   },
   "Opening value": {
     "tr": "Başlangıç değeri",
+    "es": "Valor inicial",
+    "ru": "Начальная стоимость",
+    "fr": "Valeur d’ouverture",
     "de": "Anfangswert"
   },
   "Closing value": {
     "tr": "Bitiş değeri",
+    "es": "Valor final",
+    "ru": "Конечная стоимость",
+    "fr": "Valeur de clôture",
     "de": "Endwert"
   },
   "Net money flows": {
     "tr": "Net para hareketi",
+    "es": "Flujos netos de dinero",
+    "ru": "Чистое движение денег",
+    "fr": "Flux nets d’argent",
     "de": "Netto-Geldflüsse"
   },
   "Profit / loss": {
     "tr": "Kâr / zarar",
+    "es": "Ganancia / pérdida",
+    "ru": "Прибыль / убыток",
+    "fr": "Gain / perte",
     "de": "Gewinn / Verlust"
   },
   "Partial period": {
     "tr": "Kısmi dönem",
+    "es": "Periodo parcial",
+    "ru": "Неполный период",
+    "fr": "Période partielle",
     "de": "Teilzeitraum"
   },
   "Incomplete evidence": {
     "tr": "Eksik veri",
+    "es": "Datos incompletos",
+    "ru": "Неполные данные",
+    "fr": "Données incomplètes",
     "de": "Unvollständige Daten"
   },
   "Asset breakdown": {
     "tr": "Varlık ayrıntıları",
+    "es": "Desglose por activo",
+    "ru": "Разбивка по активам",
+    "fr": "Détail par actif",
     "de": "Aufschlüsselung"
   },
   "Your first observation is the starting line": {
     "tr": "İlk gözlem başlangıç noktan",
+    "es": "Tu primera observación es el punto de partida",
+    "ru": "Первое наблюдение станет точкой отсчёта",
+    "fr": "Votre première observation sert de point de départ",
     "de": "Die erste Beobachtung ist der Startpunkt"
   },
   "Daily results begin after the next price refresh. Earlier days are not invented. Keep HardEarner running in the tray to collect observations.": {
     "tr": "Günlük sonuçlar bir sonraki fiyat yenilemesiyle başlar. Eski günler üretilmez. Gözlem toplamak için HardEarner’ı sistem tepsisinde çalışır tut.",
+    "es": "Los resultados diarios empiezan tras la próxima actualización de precios. Los días anteriores no se inventan. Mantén HardEarner abierto en la bandeja del sistema para reunir observaciones.",
+    "ru": "Дневные результаты появятся после следующего обновления цен. Прошлые дни не выдумываются. Оставьте HardEarner работать в трее, чтобы собирать наблюдения.",
+    "fr": "Les résultats quotidiens commencent après la prochaine actualisation des prix. Les jours précédents ne sont pas inventés. Laissez HardEarner ouvert dans la zone de notification pour collecter des observations.",
     "de": "Tagesergebnisse beginnen nach der nächsten Kursaktualisierung. Frühere Tage werden nicht erfunden. HardEarner im Infobereich laufen lassen, um Beobachtungen zu sammeln."
   },
   "P/L = closing value − opening value − net money flows. Actual imported fees reduce value once. Manual edits and newly included accounts are tracking adjustments. Missing prices or unexplained quantity changes leave P/L unavailable. This is observed performance, not a tax report.": {
     "tr": "Kâr/zarar = bitiş değeri − başlangıç değeri − net para hareketi. İçe aktarılan ücretler bir kez düşülür. Manuel düzenlemeler ve yeni eklenen hesaplar takip düzeltmesidir. Eksik fiyat veya açıklanamayan miktar değişimi varsa sonuç gösterilmez. Bu gözlenen performanstır, vergi raporu değildir.",
+    "es": "Ganancia/pérdida = valor final − valor inicial − flujos netos de dinero. Las comisiones reales importadas reducen el valor una sola vez. Las ediciones manuales y las cuentas recién incluidas son ajustes de seguimiento. Si faltan precios o hay cambios de cantidad sin explicar, la ganancia/pérdida no está disponible. Es rendimiento observado, no un informe fiscal.",
+    "ru": "Прибыль/убыток = конечная стоимость − начальная стоимость − чистое движение денег. Фактические импортированные комиссии уменьшают стоимость один раз. Ручные правки и вновь добавленные счета считаются корректировками отслеживания. Если не хватает цен или количество изменилось без объяснения, результат недоступен. Это наблюдаемая доходность, а не налоговый отчёт.",
+    "fr": "Gain/perte = valeur de clôture − valeur d’ouverture − flux nets d’argent. Les frais réels importés réduisent la valeur une seule fois. Les modifications manuelles et les comptes nouvellement inclus sont des ajustements de suivi. Des prix manquants ou des variations de quantité inexpliquées rendent le gain/perte indisponible. Il s’agit de la performance observée, pas d’un rapport fiscal.",
     "de": "Ergebnis = Endwert − Anfangswert − Netto-Geldflüsse. Importierte Gebühren wirken einmal. Manuelle Änderungen und neu einbezogene Konten sind Tracking-Anpassungen. Fehlende Kurse oder ungeklärte Mengenänderungen verhindern ein Ergebnis. Dies ist keine Steuerabrechnung."
   },
   "Search fees": {
     "tr": "Ücretlerde ara",
+    "es": "Buscar comisiones",
+    "ru": "Поиск комиссий",
+    "fr": "Rechercher des frais",
     "de": "Gebühren suchen"
   },
   "Search asset or provider": {
     "tr": "Varlık veya sağlayıcı ara",
+    "es": "Buscar activo o proveedor",
+    "ru": "Поиск актива или провайдера",
+    "fr": "Rechercher un actif ou un fournisseur",
     "de": "Anlage oder Anbieter suchen"
-  },
-  "reported charges": {
-    "tr": "bildirilen ücret",
-    "de": "gemeldete Gebühren"
-  },
-  "known USD value": {
-    "tr": "bilinen USD değeri",
-    "de": "bekannter USD-Wert"
   },
   "Date": {
     "tr": "Tarih",
+    "es": "Fecha",
+    "ru": "Дата",
+    "fr": "Date",
     "de": "Datum"
   },
   "Source": {
     "tr": "Kaynak",
+    "es": "Fuente",
+    "ru": "Источник",
+    "fr": "Source",
     "de": "Quelle"
   },
   "Original charge": {
     "tr": "Asıl ücret",
+    "es": "Comisión original",
+    "ru": "Исходная комиссия",
+    "fr": "Frais d’origine",
     "de": "Originalgebühr"
   },
   "Already included in provider amount": {
     "tr": "Sağlayıcı tutarına zaten dahil",
+    "es": "Ya incluida en el importe del proveedor",
+    "ru": "Уже учтена в сумме провайдера",
+    "fr": "Déjà inclus dans le montant du fournisseur",
     "de": "Bereits im Anbieterbetrag enthalten"
   },
   "Reported separately": {
     "tr": "Ayrı bildirilmiş",
+    "es": "Declarada por separado",
+    "ru": "Указана отдельно",
+    "fr": "Déclarés séparément",
     "de": "Separat gemeldet"
   },
   "Historical price estimate": {
     "tr": "Geçmiş fiyat tahmini",
+    "es": "Estimación con precio histórico",
+    "ru": "Оценка по исторической цене",
+    "fr": "Estimation au prix historique",
     "de": "Historische Kursschätzung"
   },
   "No reported fees in the imported history. This does not mean every transaction was free.": {
     "tr": "İçe aktarılan geçmişte bildirilmiş ücret yok. Bu, her işlemin ücretsiz olduğu anlamına gelmez.",
+    "es": "No hay comisiones declaradas en el historial importado. Eso no significa que todas las transacciones fueran gratuitas.",
+    "ru": "В импортированной истории нет указанных комиссий. Это не значит, что все операции были бесплатными.",
+    "fr": "Aucun frais déclaré dans l’historique importé. Cela ne signifie pas que chaque transaction était gratuite.",
     "de": "Keine Gebühren im importierten Verlauf gemeldet. Das bedeutet nicht, dass alle Transaktionen kostenlos waren."
   },
   "Charges are shown in their original currency. Unknown conversions stay blank. Spread and embedded fund expenses are not separate broker charges; they are not deducted again.": {
     "tr": "Ücretler asıl para biriminde gösterilir. Bilinmeyen dönüşümler boş kalır. Makas ve fona gömülü giderler ayrı ücret değildir; tekrar düşülmez.",
+    "es": "Las comisiones se muestran en su divisa original. Las conversiones desconocidas quedan en blanco. El diferencial y los gastos incluidos en los fondos no son comisiones aparte del bróker, así que no se descuentan de nuevo.",
+    "ru": "Комиссии показаны в исходной валюте. Неизвестные пересчёты остаются пустыми. Спред и расходы, заложенные в фонды, не являются отдельными комиссиями брокера и повторно не вычитаются.",
+    "fr": "Les frais sont affichés dans leur devise d’origine. Les conversions inconnues restent vides. L’écart de prix et les frais intégrés aux fonds ne sont pas des frais de courtage distincts, ils ne sont donc pas déduits une seconde fois.",
     "de": "Gebühren erscheinen in ihrer Originalwährung. Unbekannte Umrechnungen bleiben leer. Spread und eingerechnete Fondskosten werden nicht nochmals abgezogen."
   },
   "Your buy / sell markers": {
@@ -6808,34 +7169,58 @@
   },
   "No supported listings matched this search. Try the ticker or exact fund name.": {
     "tr": "Desteklenen bir kayıt bulunamadı. Sembolü veya tam fon adını dene.",
+    "es": "Ningún valor compatible coincide con esta búsqueda. Prueba con el símbolo o el nombre exacto del fondo.",
+    "ru": "По этому запросу не найдено поддерживаемых инструментов. Попробуйте тикер или точное название фонда.",
+    "fr": "Aucun titre pris en charge ne correspond à cette recherche. Essayez le symbole ou le nom exact du fonds.",
     "de": "Keine unterstützten Werte gefunden. Kürzel oder genauen Fondsnamen versuchen."
   },
   "Turkish company financials and screening": {
     "tr": "Türkiye şirket finansalları ve tarama",
+    "es": "Estados financieros y filtros de empresas turcas",
+    "ru": "Финансовая отчётность и скрининг турецких компаний",
+    "fr": "Données financières et filtrage des sociétés turques",
     "de": "Türkische Unternehmensdaten und Screening"
   },
   "US stock screening and market maps": {
     "tr": "ABD hisse tarama ve piyasa haritaları",
+    "es": "Filtros de acciones de EE. UU. y mapas de mercado",
+    "ru": "Скрининг акций США и карты рынка",
+    "fr": "Filtrage d’actions américaines et cartes de marché",
     "de": "US-Aktienscreener und Marktübersichten"
   },
   "ETF comparison and issuer documents": {
     "tr": "ETF karşılaştırması ve ihraççı belgeleri",
+    "es": "Comparación de ETF y documentos de emisores",
+    "ru": "Сравнение ETF и документы эмитентов",
+    "fr": "Comparaison d’ETF et documents des émetteurs",
     "de": "ETF-Vergleich und Emittentendokumente"
   },
   "Turkish fund prices and comparisons": {
     "tr": "Türkiye fon fiyatları ve karşılaştırmalar",
+    "es": "Precios y comparaciones de fondos turcos",
+    "ru": "Цены и сравнение турецких фондов",
+    "fr": "Prix et comparaisons des fonds turcs",
     "de": "Türkische Fondskurse und Vergleiche"
   },
   "Broker statements and investment information": {
     "tr": "Hesap ekstreleri ve yatırım bilgileri",
+    "es": "Extractos del bróker e información de inversión",
+    "ru": "Брокерские отчёты и информация об инвестициях",
+    "fr": "Relevés de courtage et informations d’investissement",
     "de": "Depotabrechnungen und Anlageinformationen"
   },
   "Investment services and fund information": {
     "tr": "Yatırım hizmetleri ve fon bilgileri",
+    "es": "Servicios de inversión e información de fondos",
+    "ru": "Инвестиционные услуги и информация о фондах",
+    "fr": "Services d’investissement et informations sur les fonds",
     "de": "Anlagedienste und Fondsinformationen"
   },
   "Austrian investment services": {
     "tr": "Avusturya yatırım hizmetleri",
+    "es": "Servicios de inversión austriacos",
+    "ru": "Австрийские инвестиционные услуги",
+    "fr": "Services d’investissement autrichiens",
     "de": "Österreichische Anlagedienste"
   },
   "Corporate actions": {
@@ -6861,22 +7246,37 @@
   },
   "Missing historical flow price": {
     "tr": "Geçmiş hareket fiyatı eksik",
+    "es": "Falta el precio histórico de un flujo de dinero",
+    "ru": "Нет исторической цены для движения средств",
+    "fr": "Prix historique manquant pour un flux",
     "de": "Historischer Kurs für Geldfluss fehlt"
   },
   "Unexplained quantity change": {
     "tr": "Açıklanamayan miktar değişimi",
+    "es": "Cambio de cantidad sin explicar",
+    "ru": "Необъяснённое изменение количества",
+    "fr": "Variation de quantité inexpliquée",
     "de": "Ungeklärte Mengenänderung"
   },
   "Missing valuation": {
     "tr": "Değerleme eksik",
+    "es": "Falta la valoración",
+    "ru": "Нет оценки стоимости",
+    "fr": "Valorisation manquante",
     "de": "Bewertung fehlt"
   },
   "Corporate action needs reconciliation": {
     "tr": "Şirket işlemi uzlaştırılmalı",
+    "es": "Operación corporativa por conciliar",
+    "ru": "Корпоративное действие требует сверки",
+    "fr": "Opération sur titres à rapprocher",
     "de": "Kapitalmaßnahme muss abgeglichen werden"
   },
   "Account fee": {
     "tr": "Hesap ücreti",
+    "es": "Comisión de cuenta",
+    "ru": "Комиссия за обслуживание счёта",
+    "fr": "Frais de compte",
     "de": "Kontogebühr"
   },
   "Read your daily result": {
@@ -6949,6 +7349,9 @@
   },
   "Edit listing details": {
     "tr": "Borsa kaydını düzenle",
+    "es": "Editar datos del valor",
+    "ru": "Изменить данные инструмента",
+    "fr": "Modifier les informations du titre",
     "de": "Börsenwert bearbeiten"
   },
   "Investment chart listing": {
@@ -8445,5 +8848,222 @@
     "ru": "Импортированный Convert",
     "fr": "Convert importé",
     "de": "Importiertes Convert"
+  },
+  "3 years": {
+    "tr": "3 yıl",
+    "es": "3 años",
+    "ru": "3 года",
+    "fr": "3 ans",
+    "de": "3 Jahre"
+  },
+  "Trade": {
+    "tr": "Alım satım",
+    "es": "Operación",
+    "ru": "Сделка",
+    "fr": "Transaction",
+    "de": "Handel"
+  },
+  "Unsupported reporting currency.": {
+    "tr": "Desteklenmeyen raporlama para birimi.",
+    "es": "Divisa de informe no compatible.",
+    "ru": "Валюта отчёта не поддерживается.",
+    "fr": "Devise de rapport non prise en charge.",
+    "de": "Nicht unterstützte Berichtswährung."
+  },
+  "Daily history could not be opened. The original file was preserved.": {
+    "tr": "Günlük geçmiş açılamadı. Asıl dosya korundu.",
+    "es": "No se pudo abrir el historial diario. Se conservó el archivo original.",
+    "ru": "Не удалось открыть дневную историю. Исходный файл сохранён.",
+    "fr": "Impossible d’ouvrir l’historique quotidien. Le fichier d’origine a été conservé.",
+    "de": "Der Tagesverlauf konnte nicht geöffnet werden. Die Originaldatei bleibt erhalten."
+  },
+  "Investment settings could not be opened. The original file was preserved.": {
+    "tr": "Yatırım ayarları açılamadı. Asıl dosya korundu.",
+    "es": "No se pudieron abrir los ajustes de inversión. Se conservó el archivo original.",
+    "ru": "Не удалось открыть настройки инвестиций. Исходный файл сохранён.",
+    "fr": "Impossible d’ouvrir les paramètres d’investissement. Le fichier d’origine a été conservé.",
+    "de": "Die Anlageeinstellungen konnten nicht geöffnet werden. Die Originaldatei bleibt erhalten."
+  },
+  "Add your Twelve Data key in Stocks & funds → Data settings. Your data plan determines exchange coverage.": {
+    "tr": "Twelve Data anahtarını Hisseler ve fonlar → Veri ayarları bölümünden ekle. Borsa kapsamını veri paketin belirler.",
+    "es": "Añade tu clave de Twelve Data en Acciones y fondos → Ajustes de datos. Tu plan de datos determina qué bolsas se cubren.",
+    "ru": "Добавьте ключ Twelve Data в разделе «Акции и фонды» → «Настройки данных». Охват бирж зависит от вашего тарифа.",
+    "fr": "Ajoutez votre clé Twelve Data dans Actions et fonds → Paramètres des données. Votre abonnement détermine les places de cotation couvertes.",
+    "de": "Füge deinen Twelve-Data-Schlüssel unter Aktien & Fonds → Dateneinstellungen hinzu. Dein Datentarif bestimmt die Börsenabdeckung."
+  },
+  "Investment data is unavailable. Saved quotes were kept.": {
+    "tr": "Yatırım verisine ulaşılamıyor. Kayıtlı fiyatlar korundu.",
+    "es": "Los datos de inversión no están disponibles. Se conservan las cotizaciones guardadas.",
+    "ru": "Данные об инвестициях недоступны. Сохранённые котировки остаются.",
+    "fr": "Les données d’investissement sont indisponibles. Les cotations enregistrées sont conservées.",
+    "de": "Anlagedaten sind nicht verfügbar. Gespeicherte Kurse bleiben erhalten."
+  },
+  "Investment data rate limit reached. Please wait.": {
+    "tr": "Yatırım verisi için istek sınırına ulaşıldı. Lütfen bekle.",
+    "es": "Se alcanzó el límite de solicitudes de datos de inversión. Espera un momento.",
+    "ru": "Достигнут лимит запросов к данным об инвестициях. Подождите.",
+    "fr": "Limite de requêtes des données d’investissement atteinte. Patientez un instant.",
+    "de": "Anfragelimit für Anlagedaten erreicht. Bitte warte kurz."
+  },
+  "Investment data access was refused. Check your key and plan.": {
+    "tr": "Yatırım verisine erişim reddedildi. Anahtarını ve paketini kontrol et.",
+    "es": "Se rechazó el acceso a los datos de inversión. Revisa tu clave y tu plan.",
+    "ru": "Доступ к данным об инвестициях отклонён. Проверьте ключ и тариф.",
+    "fr": "L’accès aux données d’investissement a été refusé. Vérifiez votre clé et votre abonnement.",
+    "de": "Der Zugriff auf Anlagedaten wurde verweigert. Prüfe deinen Schlüssel und Tarif."
+  },
+  "This data is unavailable on your provider plan, or the request limit was reached.": {
+    "tr": "Bu veri, sağlayıcı paketinde sunulmuyor veya istek sınırına ulaşıldı.",
+    "es": "Estos datos no están disponibles en tu plan del proveedor o se alcanzó el límite de solicitudes.",
+    "ru": "Эти данные недоступны на вашем тарифе провайдера, или достигнут лимит запросов.",
+    "fr": "Ces données ne sont pas disponibles avec votre abonnement au fournisseur, ou la limite de requêtes est atteinte.",
+    "de": "Diese Daten sind in deinem Anbietertarif nicht verfügbar oder das Anfragelimit wurde erreicht."
+  },
+  "Choose a saved listing.": {
+    "tr": "Kaydettiğin bir borsa kaydını seç.",
+    "es": "Elige un valor guardado.",
+    "ru": "Выберите сохранённый инструмент.",
+    "fr": "Choisissez un titre enregistré.",
+    "de": "Wähle einen gespeicherten Börsenwert."
+  },
+  "Enter a valid personal market-data key.": {
+    "tr": "Geçerli bir kişisel piyasa verisi anahtarı gir.",
+    "es": "Introduce una clave personal de datos de mercado válida.",
+    "ru": "Введите действительный личный ключ рыночных данных.",
+    "fr": "Saisissez une clé personnelle de données de marché valide.",
+    "de": "Gib einen gültigen persönlichen Marktdaten-Schlüssel ein."
+  },
+  "Keep up to 100 investment listings.": {
+    "tr": "En fazla 100 borsa kaydı tutabilirsin.",
+    "es": "Guarda como máximo 100 valores de inversión.",
+    "ru": "Храните не более 100 инструментов.",
+    "fr": "Conservez au maximum 100 titres d’investissement.",
+    "de": "Speichere höchstens 100 Börsenwerte."
+  },
+  "An existing listing cannot change its investment type.": {
+    "tr": "Mevcut bir borsa kaydının yatırım türü değiştirilemez.",
+    "es": "Un valor existente no puede cambiar su tipo de inversión.",
+    "ru": "У существующего инструмента нельзя изменить тип инвестиции.",
+    "fr": "Un titre existant ne peut pas changer de type d’investissement.",
+    "de": "Die Anlageart eines vorhandenen Börsenwerts kann nicht geändert werden."
+  },
+  "Enter at least two characters.": {
+    "tr": "En az iki karakter gir.",
+    "es": "Introduce al menos dos caracteres.",
+    "ru": "Введите не менее двух символов.",
+    "fr": "Saisissez au moins deux caractères.",
+    "de": "Gib mindestens zwei Zeichen ein."
+  },
+  "Choose a valid listing and period.": {
+    "tr": "Geçerli bir borsa kaydı ve dönem seç.",
+    "es": "Elige un valor y un periodo válidos.",
+    "ru": "Выберите допустимый инструмент и период.",
+    "fr": "Choisissez un titre et une période valides.",
+    "de": "Wähle einen gültigen Börsenwert und Zeitraum."
+  },
+  "Choose a stock, ETF or fund with its exact exchange and currency.": {
+    "tr": "Borsası ve para birimi kesin olan bir hisse, ETF veya fon seç.",
+    "es": "Elige una acción, un ETF o un fondo con su bolsa y divisa exactas.",
+    "ru": "Выберите акцию, ETF или фонд с точной биржей и валютой.",
+    "fr": "Choisissez une action, un ETF ou un fonds avec sa place de cotation et sa devise exactes.",
+    "de": "Wähle eine Aktie, einen ETF oder einen Fonds mit genauer Börse und Währung."
+  },
+  "Invalid ISIN.": {
+    "tr": "Geçersiz ISIN.",
+    "es": "ISIN no válido.",
+    "ru": "Недействительный ISIN.",
+    "fr": "ISIN non valide.",
+    "de": "Ungültige ISIN."
+  },
+  "Listing identifier is too long.": {
+    "tr": "Borsa kaydı tanımlayıcısı çok uzun.",
+    "es": "El identificador del valor es demasiado largo.",
+    "ru": "Идентификатор инструмента слишком длинный.",
+    "fr": "L’identifiant du titre est trop long.",
+    "de": "Die Kennung des Börsenwerts ist zu lang."
+  },
+  "The data provider did not return a valid dated quote.": {
+    "tr": "Veri sağlayıcı geçerli ve tarihli bir fiyat döndürmedi.",
+    "es": "El proveedor de datos no devolvió una cotización válida con fecha.",
+    "ru": "Провайдер данных не вернул действительную котировку с датой.",
+    "fr": "Le fournisseur de données n’a pas renvoyé de cotation datée valide.",
+    "de": "Der Datenanbieter hat keinen gültigen datierten Kurs geliefert."
+  },
+  "The quote does not match this listing. Check exchange and currency.": {
+    "tr": "Fiyat bu borsa kaydıyla eşleşmiyor. Borsayı ve para birimini kontrol et.",
+    "es": "La cotización no coincide con este valor. Revisa la bolsa y la divisa.",
+    "ru": "Котировка не соответствует этому инструменту. Проверьте биржу и валюту.",
+    "fr": "La cotation ne correspond pas à ce titre. Vérifiez la place de cotation et la devise.",
+    "de": "Der Kurs passt nicht zu diesem Börsenwert. Prüfe Börse und Währung."
+  },
+  "No matching price history is available for this listing.": {
+    "tr": "Bu borsa kaydı için eşleşen fiyat geçmişi yok.",
+    "es": "No hay historial de precios coincidente para este valor.",
+    "ru": "Для этого инструмента нет подходящей истории цен.",
+    "fr": "Aucun historique de prix correspondant n’est disponible pour ce titre.",
+    "de": "Für diesen Börsenwert ist kein passender Kursverlauf verfügbar."
+  },
+  "Inconsistent price history.": {
+    "tr": "Tutarsız fiyat geçmişi.",
+    "es": "Historial de precios incoherente.",
+    "ru": "Противоречивая история цен.",
+    "fr": "Historique de prix incohérent.",
+    "de": "Widersprüchlicher Kursverlauf."
+  },
+  "Duplicate historical prices.": {
+    "tr": "Yinelenen geçmiş fiyatlar.",
+    "es": "Precios históricos duplicados.",
+    "ru": "Повторяющиеся исторические цены.",
+    "fr": "Prix historiques en double.",
+    "de": "Doppelte historische Kurse."
+  },
+  "Add the source document and a valid document date.": {
+    "tr": "Kaynak belgeyi ve geçerli bir belge tarihini ekle.",
+    "es": "Añade el documento de origen y una fecha de documento válida.",
+    "ru": "Укажите исходный документ и действительную дату документа.",
+    "fr": "Ajoutez le document source et une date de document valide.",
+    "de": "Füge das Quelldokument und ein gültiges Dokumentdatum hinzu."
+  },
+  "Enter a valid expense percentage and risk indicator (1–7).": {
+    "tr": "Geçerli bir gider yüzdesi ve risk göstergesi (1–7) gir.",
+    "es": "Introduce un porcentaje de gastos y un indicador de riesgo (1–7) válidos.",
+    "ru": "Введите допустимый процент расходов и индикатор риска (1–7).",
+    "fr": "Saisissez un pourcentage de frais et un indicateur de risque (1–7) valides.",
+    "de": "Gib einen gültigen Kostenprozentsatz und Risikoindikator (1–7) ein."
+  },
+  "These listings have no overlapping price history.": {
+    "tr": "Bu borsa kayıtlarının ortak fiyat geçmişi yok.",
+    "es": "Estos valores no tienen historial de precios en común.",
+    "ru": "У этих инструментов нет общего периода истории цен.",
+    "fr": "Ces titres n’ont pas d’historique de prix commun.",
+    "de": "Diese Börsenwerte haben keinen gemeinsamen Kursverlauf."
+  },
+  "Stock exchange": {
+    "tr": "Borsa",
+    "es": "Bolsa",
+    "ru": "Биржа",
+    "fr": "Place de cotation",
+    "de": "Börse"
+  },
+  "Listings, prices, and fund facts.": {
+    "tr": "Borsa kayıtları, fiyatlar ve fon bilgileri.",
+    "es": "Valores, precios y datos de fondos.",
+    "ru": "Инструменты, цены и данные фондов.",
+    "fr": "Titres, prix et informations sur les fonds.",
+    "de": "Börsenwerte, Kurse und Fondsdaten."
+  },
+  "Reported charges": {
+    "tr": "Bildirilen ücretler",
+    "es": "Comisiones declaradas",
+    "ru": "Комиссии в отчётах",
+    "fr": "Frais déclarés",
+    "de": "Gemeldete Gebühren"
+  },
+  "Known USD value": {
+    "tr": "Bilinen USD değeri",
+    "es": "Valor conocido en USD",
+    "ru": "Известная стоимость в USD",
+    "fr": "Valeur connue en USD",
+    "de": "Bekannter USD-Wert"
   }
 }

@@ -77,12 +77,20 @@
   {
     "from": "Use your own Twelve Data key. It is stored encrypted on this device and sent only to Twelve Data. Available exchanges, fundamentals and delays depend on your subscription; HardEarner does not buy a plan for you.",
     "to": "Your personal Twelve Data key is encrypted in your cloud vault. Requests pass through our Cloudflare relay to Twelve Data; the relay temporarily processes the key but does not intentionally log it. Your provider plan determines coverage and delays.",
-    "tr": "Kişisel Twelve Data anahtarın bulut kasanda şifrelenir. İstekler Cloudflare aracımız üzerinden Twelve Data’ya gider; aracı anahtarı geçici olarak işler, kaydetmeyi amaçlamaz. Kapsam ve gecikme sağlayıcı paketine bağlıdır."
+    "tr": "Kişisel Twelve Data anahtarın bulut kasanda şifrelenir. İstekler Cloudflare aracımız üzerinden Twelve Data’ya gider; aracı anahtarı geçici olarak işler, kaydetmeyi amaçlamaz. Kapsam ve gecikme sağlayıcı paketine bağlıdır.",
+    "es": "Tu clave personal de Twelve Data se cifra en tu bóveda en la nube. Las solicitudes pasan por nuestro servidor intermediario de Cloudflare hasta Twelve Data. El intermediario procesa la clave de forma temporal, pero no la registra intencionadamente. Tu plan del proveedor determina la cobertura y los retrasos.",
+    "ru": "Ваш личный ключ Twelve Data шифруется в вашем облачном хранилище. Запросы идут к Twelve Data через наш промежуточный сервер Cloudflare. Промежуточный сервер временно обрабатывает ключ, но намеренно его не записывает. Охват и задержки зависят от тарифа провайдера.",
+    "fr": "Votre clé Twelve Data personnelle est chiffrée dans votre coffre cloud. Les requêtes passent par notre relais Cloudflare jusqu’à Twelve Data. Le relais traite temporairement la clé mais ne l’enregistre pas intentionnellement. Votre abonnement au fournisseur détermine la couverture et les délais.",
+    "de": "Dein persönlicher Twelve-Data-Schlüssel wird in deinem Cloud-Tresor verschlüsselt. Anfragen laufen über unser Cloudflare-Relay zu Twelve Data. Das Relay verarbeitet den Schlüssel vorübergehend, protokolliert ihn aber nicht absichtlich. Dein Anbietertarif bestimmt Abdeckung und Verzögerungen."
   },
   {
     "from": "Daily results begin after the next price refresh. Earlier days are not invented. Keep HardEarner running in the tray to collect observations.",
     "to": "Daily results begin after the next price refresh. Earlier days are not invented. Keep this browser open and the vault unlocked to collect observations.",
-    "tr": "Günlük sonuçlar bir sonraki fiyat yenilemesiyle başlar. Eski günler üretilmez. Gözlem toplamak için bu tarayıcıyı ve kasayı açık tut."
+    "tr": "Günlük sonuçlar bir sonraki fiyat yenilemesiyle başlar. Eski günler üretilmez. Gözlem toplamak için bu tarayıcıyı ve kasayı açık tut.",
+    "es": "Los resultados diarios empiezan tras la próxima actualización de precios. Los días anteriores no se inventan. Mantén este navegador abierto y la bóveda desbloqueada para reunir observaciones.",
+    "ru": "Дневные результаты появятся после следующего обновления цен. Прошлые дни не выдумываются. Чтобы собирать наблюдения, держите этот браузер открытым, а хранилище разблокированным.",
+    "fr": "Les résultats quotidiens commencent après la prochaine actualisation des prix. Les jours précédents ne sont pas inventés. Gardez ce navigateur ouvert et le coffre déverrouillé pour collecter des observations.",
+    "de": "Tagesergebnisse beginnen nach der nächsten Kursaktualisierung. Frühere Tage werden nicht erfunden. Diesen Browser geöffnet und den Tresor entsperrt lassen, um Beobachtungen zu sammeln."
   },
   {
     "from": "Private desktop support: can.yazicioglu.p@gmail.com. Never send API secrets or passwords.",
@@ -97,7 +105,11 @@
   {
     "from": "Preferences, sources, and your local data.",
     "to": "Preferences, sources, and your private data.",
-    "tr": "Tercihler, kaynaklar ve özel verilerin."
+    "tr": "Tercihler, kaynaklar ve özel verilerin.",
+    "es": "Preferencias, fuentes y tus datos privados.",
+    "ru": "Настройки, источники и личные данные.",
+    "fr": "Préférences, sources et données privées.",
+    "de": "Einstellungen, Quellen und private Daten."
   },
   {
     "from": "Report saved on this computer. Nothing was sent.",
