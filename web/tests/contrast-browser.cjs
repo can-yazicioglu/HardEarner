@@ -1,12 +1,13 @@
 // Text contrast in both themes on every portfolio route, the Holdings tabs, open panels and editors, the lock
-// screen, the password reset view and the web vault's own panels, at desktop and phone widths. Every visible text,
-// field value and placeholder must meet WCAG AA: 4.5:1, or 3:1 for large text. The vault is synthetic, restored from an encrypted test backup. No provider is contacted:
-// account calls are refused, market data is a fixture and every other host is blocked.
+// screen, the password reset view, the web vault's own panels and the research window that Self Analysis opens, at
+// desktop and phone widths. Every visible text, field value and placeholder must meet WCAG AA: 4.5:1, or 3:1 for
+// large text. The vault is synthetic, restored from an encrypted test backup. No provider is contacted: account calls
+// are refused, market and research data are fixtures and every other host is blocked.
 const {chromium,webkit}=require('../../desktop/node_modules/playwright'),assert=require('node:assert/strict');
 const {version}=require('../../desktop/package.json');
 const URL='http://127.0.0.1:8794',password='Contrast fixture password';
 const H=3600000;
-// Self Analysis opens the research window in a new tab, which is not checked here.
+// Self Analysis opens the research window in a new tab, which researchWindow() checks.
 const ROUTES=['Holdings','Accounts','Crypto','Stocks & funds','Precious Metals','Currencies','Watchlist','FAQ','Customer service','Learn FAST','Settings & data'];
 // The breadcrumb names the page Settings.
 const PAGES={'Settings & data':'Settings'};
@@ -36,9 +37,31 @@ function marketData(route){
  const {op,args}=route.request().postDataJSON()||{},now=Date.now(),hour=Math.floor(now/H)*3600;
  if(op==='refresh')return route.fulfill({json:{...market,fetchedAt:new Date(now).toISOString()}});
  if(op==='history')return route.fulfill({json:{points:Array.from({length:30},(_,i)=>({time:now-(29-i)*24*H,value:100+i})),source:'Synthetic fixture',currency:'USD'}});
- if(op==='analysisHistory')return route.fulfill({json:{...args[0],bars:Array.from({length:200},(_,i)=>({time:hour-(199-i)*3600,open:100000+i,high:100010+i,low:99990+i,close:100000+i,volume:10})),source:'Synthetic fixture',fetchedAt:now}});
+ // The research window's chart shows all 300 hours, so the Binance purchase ten days ago has a marker.
+ if(op==='analysisHistory')return route.fulfill({json:{...args[0],bars:Array.from({length:300},(_,i)=>({time:hour-(299-i)*3600,open:100000+i,high:100010+i,low:99990+i,close:100000+i,volume:10})),rangeStart:hour-299*3600,source:'Synthetic fixture',fetchedAt:now}});
+ if(op==='research')return route.fulfill({json:researchMarket(now)});
  if(op==='activity')return route.fulfill({json:{asset:'BTC',trades:[{id:1,time:now-60000,side:'BUY',price:100000,quantity:.02},{id:2,time:now-30000,side:'SELL',price:99990,quantity:.01}],buy:2000,sell:1000,buyPct:66.7,count:2,from:now-60000,to:now-30000,fetched:now,source:'Synthetic fixture'}});
  return route.fulfill({json:{value:100000,at:now,rates:{USD:1,TRY:45,GBP:.75,EUR:.85},date:new Date(now).toISOString().slice(0,10)}});
+}
+// The research overview's market feeds. Search trends are unavailable, so the volume leaders and their note show
+// instead, and the DeFi feed is cached data, so its warning shows too.
+function researchMarket(now){
+ const feed=data=>({data,at:now,source:'Synthetic fixture',stale:false});
+ const coin=(asset,name,price,rank,change)=>({id:asset,asset,name,price,cap:price*1e7,rank,volume:1e9,supply:1e7,change,week:change*2,spark:[1,1.2,1.1,1.4]});
+ return{global:feed({cap:3e12,volume:2e11,change:1.5,coins:20000,dominance:[{asset:'BTC',value:60},{asset:'ETH',value:15}]}),coins:feed([coin('BTC','Bitcoin',100000,1,2.5),coin('ETH','Ethereum',3000,2,-1.2)]),
+  trending:{data:null,source:'CoinGecko searches',stale:true},defi:{...feed([{id:'aave',name:'Aave',category:'Lending',tvl:2e10,change:1}]),stale:true},stablecoins:feed({cap:3e11,change:1})};
+}
+// Research data: funding and open interest for the overview panels, a table, series and an order-book snapshot for
+// the Research Lab tools, and the setup notice for everything that needs provider access.
+function researchData(route){
+ const {kind,selection}=route.request().postDataJSON()||{},now=Date.now(),points=Array.from({length:90},(_,i)=>({time:now-(89-i)*24*H,value:40000+i*50}));
+ const ready=data=>route.fulfill({json:{state:'ready',stale:false,fetchedAt:now,asset:selection?.asset,period:selection?.period,data:{source:'Synthetic fixture',coverage:'Synthetic fixture only',at:now,unit:'USD',rows:[],series:[],stats:[],...data}}});
+ if(kind==='funding')return ready({value:.01,intervalMinutes:480,nextSettlement:now+H,unit:'% per settlement',points:points.map((p,i)=>({time:p.time,value:i%2?.01:-.005}))});
+ if(kind==='interest')return ready({value:1000,change:5,changeFrom:now-24*H,quoteNotional:8e7,unit:selection?.asset||'BTC',basis:'single side',points:points.map(p=>({...p,value:1000+p.value/1000}))});
+ if(kind==='lab:radar')return ready({rows:[{asset:'ETH',relative:5,return:8,price:3000},{asset:'SOL',relative:-2,return:1,price:150}],columns:['asset','relative','return','price'],value:50,stats:[{name:'Beat BTC',value:50,unit:'%'}]});
+ if(kind==='lab:orderbook')return ready({snapshot:{lastUpdateId:100,bids:[['100000','1']],asks:[['100001','1']]}});
+ if(kind?.startsWith('lab:')&&kind!=='lab:reserves')return ready({value:55,stats:[{name:'Observed',value:55,unit:'index'}],series:[{name:'Observed price',points}],points});
+ return route.fulfill({json:{state:'configuration',data:null,required:'Synthetic fixture: provider access is not configured.',why:'No value is invented.'}});
 }
 async function unlock(page){await page.getByLabel(/^(Kasa şifresi|Vault password)$/).fill(password);const setup=page.getByLabel(/^(Kasa şifresini tekrarla|Confirm vault password)$/);if(await setup.isVisible()){await setup.fill(password);await page.getByRole('button',{name:/^(Özel kasayı oluştur|Create private vault)$/}).click();}else await page.getByRole('button',{name:/^(Kasayı aç|Unlock vault)$/}).click();await page.locator('.private-toolbar').waitFor();}
 // Resolves once the page has not changed for a moment, so data that arrives after a click is drawn first.
@@ -71,6 +94,15 @@ function lowContrast(page){return page.evaluate(()=>{
   let worst=null;for(const background of backgrounds(e)){const value=ratio(over(text,background),background);if(!worst||value<worst.value)worst={value,background};}
   if(worst.value<(large?3:4.5))found.push({path:path(e),text:(placeholder?'placeholder: '+e.placeholder:field?e.value:e.textContent).trim().replace(/\s+/g,' ').slice(0,40),ratio:Math.round(worst.value*100)/100,color:hex(over(text,worst.background)),background:hex(worst.background)});
  }
+ // Text the order-book heatmap drew on its canvas, which the init script in run() records.
+ for(const canvas of document.querySelectorAll('.lab-book-canvas')){
+  const box=canvas.getBoundingClientRect();if(getComputedStyle(canvas).visibility!=='visible'||box.width<=1||box.height<=1)continue;
+  for(const drawn of canvas.drawnText||[]){
+   const text=parse(drawn.fill);if(!text)continue;text.a*=drawn.alpha;const size=parseFloat(drawn.font.match(/([\d.]+)px/)?.[1]),large=size>=24||/bold|[7-9]00/.test(drawn.font)&&size>=18.66;
+   let worst=null;for(const background of backgrounds(canvas)){const value=ratio(over(text,background),background);if(!worst||value<worst.value)worst={value,background};}
+   if(worst.value<(large?3:4.5))found.push({path:path(canvas),text:'canvas: '+drawn.text.slice(0,32),ratio:Math.round(worst.value*100)/100,color:hex(over(text,worst.background)),background:hex(worst.background)});
+  }
+ }
  return found;
 });}
 async function run(engine,name){const browser=await engine.launch({headless:true});try{
@@ -78,9 +110,16 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
  await context.addCookies([{name:'test-user',value:'contrast-'+name,url:URL}]);
  await context.route(url=>!url.href.startsWith(URL+'/'),r=>r.abort());
- await context.routeWebSocket(/^wss:\/\//,()=>{});
+ // Sockets open and stay quiet. The order-book heatmap's stream gets one depth update, and the research window's
+ // chart gets a trade when a step needs its live colours.
+ const sockets=[];await context.routeWebSocket(/^wss:\/\//,ws=>{sockets.push(ws);if(ws.url().includes('@depth'))ws.send(JSON.stringify({e:'depthUpdate',s:'BTCUSDT',U:101,u:101,b:[['100000','2']],a:[['100001','3']]}));});
+ // The order-book heatmap draws its price labels on a canvas, which has no text to walk, so its canvas keeps the
+ // text, colour and font of each label drawn since it was last cleared.
+ await context.addInitScript(()=>{const proto=CanvasRenderingContext2D.prototype,{clearRect,fillText}=proto,book=canvas=>canvas.classList?.contains('lab-book-canvas');
+  proto.clearRect=function(...args){if(book(this.canvas))this.canvas.drawnText=[];return clearRect.apply(this,args);};
+  proto.fillText=function(text,...args){if(book(this.canvas))(this.canvas.drawnText||=[]).push({text:String(text),fill:String(this.fillStyle),alpha:this.globalAlpha,font:this.font});return fillText.call(this,text,...args);};});
  await context.route('**/api/market',marketData);
- await context.route('**/api/research',r=>r.fulfill({json:{state:'unavailable',data:null,message:'Synthetic fixture'}}));
+ await context.route('**/api/research',researchData);
  await context.route('**/api/accounts',r=>r.fulfill({status:503,json:{error:'Synthetic fixture: provider access is disabled.'}}));
  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(URL);await unlock(page);await page.locator('.portfolio-summary').waitFor();
@@ -101,7 +140,7 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  // A new route has to be added here, so that it is checked too.
  assert.deepEqual((await sidebar.locator('button').allInnerTexts()).map(t=>t.trim()).filter(t=>t&&t!=='Self Analysis'&&!t.startsWith('HardEarner')),ROUTES);
  const failures=[];let checks=0;
- const check=async where=>{await settle(page);checks++;for(const f of await lowContrast(page))failures.push(`${where}: ${f.ratio}:1 ${JSON.stringify(f.text)} ${f.color} on ${f.background} (${f.path})`);};
+ const check=async(where,target=page)=>{await settle(target);checks++;for(const f of await lowContrast(target))failures.push(`${where}: ${f.ratio}:1 ${JSON.stringify(f.text)} ${f.color} on ${f.background} (${f.path})`);};
  const phone=()=>page.viewportSize().width<761;
  async function go(route){
   if(phone()){await page.getByRole('button',{name:'Navigation menu',exact:true}).click();await sidebar.getByRole('button',{name:route,exact:true}).waitFor();}
@@ -116,6 +155,88 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   await page.waitForFunction(value=>document.documentElement.dataset.theme===value,value);
  }
  async function closeModal(){await page.keyboard.press('Escape');await page.locator('.modal').waitFor({state:'detached'});}
+ // The research window that Self Analysis opens: every section, the Research Lab with the order-book heatmap, the
+ // market data panels, forms and dialogs, a live chart with a drawing and a purchase marker's details, and hover
+ // colours, in both themes at desktop and phone widths. A browser hides the portfolio tab while the research tab is
+ // in front, which pauses that tab's background vault checks. Headless tabs are never hidden, so the test hides it,
+ // or both tabs could save alert checks at once and the research tab would then ask to load cloud changes first.
+ async function researchWindow(){
+  await page.setViewportSize({width:1440,height:1000});await go('Holdings');
+  await page.evaluate(()=>{for(const [key,value] of [['hidden',true],['visibilityState','hidden']])Object.defineProperty(document,key,{configurable:true,get:()=>value});document.dispatchEvent(new Event('visibilitychange'));});
+  const opened=new Promise(resolve=>context.once('page',p=>{p.on('pageerror',e=>errors.push(e.message));resolve(p);}));
+  await sidebar.getByRole('button',{name:'Self Analysis',exact:true}).click();
+  const r=await opened;r.setDefaultTimeout(15000);await r.locator('.research-shell').waitFor();
+  const nav=r.getByRole('navigation',{name:'Research navigation'}),lab=r.locator('.lab-navigation'),insights=r.locator('.research-insights');
+  const section=async title=>{await nav.getByRole('button',{name:title,exact:true}).click();await r.mouse.move(0,0);};
+  // Panels, alerts and settings saved in the first theme are still there in the second, so these helpers set a panel
+  // or disclosure to the state a step needs instead of toggling it.
+  const panel=async(title,on=true)=>{const toggle=insights.getByRole('button',{name:title,exact:true});if(await toggle.getAttribute('aria-pressed')!==String(on))await toggle.click();await insights.getByRole('button',{name:title,exact:true,pressed:on}).waitFor();};
+  const openAll=async selector=>{const closed=r.locator(selector+':not([open])>summary');for(let i=0;i<10&&await closed.count();i++)await closed.first().click();};
+  const openFirst=async selector=>{const details=r.locator(selector).first();if(await details.getAttribute('open')===null)await details.locator('summary').first().click();};
+  // A trade on the chart's stream makes its feed live, which shows the live badge and the countdown to the next candle.
+  let trade=1;const live=async()=>{await r.locator('.feed-status:is(.connected,.delayed)').first().waitFor();sockets.filter(ws=>ws.url().includes('btcusdt@aggTrade')).at(-1).send(JSON.stringify({e:'aggTrade',s:'BTCUSDT',p:'100300',q:'0.2',a:trade++,T:Date.now()}));await r.locator('.live-price-badge').first().waitFor();await r.locator('.candle-countdown').first().waitFor();};
+  for(const mode of ['dark','light']){
+   await r.setViewportSize({width:1440,height:1000});
+   if(await r.evaluate(()=>document.documentElement.dataset.theme)!==mode){await r.getByRole('button',{name:mode==='light'?'Switch to light theme':'Switch to dark theme',exact:true}).click();await r.waitForFunction(value=>document.documentElement.dataset.theme===value,mode);}
+   const look=where=>check(`${mode} research window ${where}`,r);
+   await section('Research Lab');await lab.getByRole('button',{name:'My dashboard',exact:true}).click();await r.locator('.lab-widget').first().waitFor();await r.getByText('55',{exact:true}).first().waitFor();
+   await openAll('.lab-templates');if(!await r.locator('.lab-widget-picker').isVisible())await r.getByRole('button',{name:'Add widget',exact:true}).click();
+   await r.locator('.lab-widget-picker').waitFor();await look('Research Lab dashboard with its templates and widget picker');
+   await lab.getByRole('button',{name:'Tool library',exact:true}).click();await r.locator('.lab-catalog>button').first().waitFor();await look('Lab tool library');
+   await r.locator('.lab-catalog>button').first().hover();await look('Lab tool library with the pointer on a tool');
+   await r.locator('.lab-catalog>button').filter({hasText:'ALT / BTC radar'}).click();await r.locator('.lab-detail tbody tr').first().waitFor();
+   await r.getByRole('button',{name:'Metric alert',exact:true}).click();await r.locator('.insight-alert-form').waitFor();await look('Lab tool with a table and its metric alert form');
+   await lab.getByRole('button',{name:'Tool library',exact:true}).click();await r.locator('.lab-catalog>button').filter({hasText:'Exchange reserves'}).click();
+   await r.getByText('Synthetic fixture: provider access is not configured.').first().waitFor();await look('Lab tool that needs provider access');
+   await lab.getByRole('button',{name:'Tool library',exact:true}).click();await r.locator('.lab-catalog>button').filter({hasText:'Order-book heatmap'}).click();
+   await r.getByText('Live · observed session',{exact:true}).waitFor();await r.waitForFunction(()=>document.querySelector('.lab-book-canvas')?.drawnText?.length>0);await look('Lab order-book heatmap with its price labels');
+   await lab.getByRole('button',{name:'Learn FAST',exact:true}).click();await openFirst('.lab-lessons details');await look('Lab Learn FAST with a lesson open');
+   await lab.getByRole('button',{name:'Setup needed',exact:true}).click();await openFirst('.lab-setup-list details');await look('Lab setup with a provider open');
+   // Whale tracking starts switched off in both themes, so a switch that is off is checked too.
+   await section('Overview');await r.locator('.ranking tbody tr').first().waitFor();await r.locator('.insight-panel').first().waitFor();await panel('Whale tracking',false);await look('Overview');
+   await r.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-research-'+mode+'.png'});
+   await openFirst('.research-faq details');await panel('Whale tracking');await openAll('.research-insights details.insight-subpanel');await look('Overview with a question answered and whale tracking');
+   for(const title of ['BTC / ETH ETF flows','On-chain valuation','Observed liquidations'])await panel(title);await openAll('.research-insights details.insight-subpanel');await look('Overview ETF flows, on-chain valuation and liquidations');
+   await insights.getByRole('button',{name:'Metric alert',exact:true}).click();await insights.locator('.insight-alert-form').waitFor();await look('Overview metric alert form');
+   // A different threshold in each theme, so the second alert is not a duplicate of the first.
+   await insights.getByLabel('Threshold · % / settlement').fill(mode==='dark'?'.02':'.03');await insights.getByRole('button',{name:'Create alert',exact:true}).click();
+   await insights.locator('.insight-alert-form').waitFor({state:'detached'});await insights.locator('.insight-alert-row').first().waitFor();
+   if(!await insights.locator('.insight-config').count())await insights.getByRole('button',{name:'Research data settings',exact:true}).click();await insights.locator('.insight-config').first().waitFor();
+   await insights.getByRole('checkbox',{name:'Evidence summary',exact:true}).check();await insights.getByRole('heading',{name:'Evidence notebook'}).waitFor();
+   await look('Overview with a metric alert, data settings and the evidence notebook');
+   await r.locator('.research-coin-rows>button').first().hover();await look('Overview with the pointer on a coin');
+   await r.locator('.research-collections>button').first().hover();await look('Overview with the pointer on a collection');
+   await r.getByRole('button',{name:'Open your charts',exact:true}).hover();await look('Overview with the pointer on a primary button');
+   await r.locator('.segmented>button[aria-pressed=false]').first().hover();await look('Overview with the pointer on a filter');
+   await nav.getByRole('button',{name:'News',exact:true}).hover();await look('Overview with the pointer on a section');
+   // The pointer on the current section's tab keeps its selected colours.
+   const current=nav.getByRole('button',{name:'Overview',exact:true}),colours=()=>current.evaluate(e=>{const s=getComputedStyle(e);return s.color+' on '+s.backgroundColor;});
+   await r.mouse.move(0,0);const resting=await colours();await current.hover();assert.equal(await colours(),resting,mode+' research window: the current section keeps its colours under the pointer');
+   await section('Charts');await r.getByRole('button',{name:'My chart',exact:true}).click();await r.locator('.analysis-chart-panel[data-last-price]').first().waitFor();
+   // A horizontal line with its price label, drawn in the first theme and kept in the vault for the second.
+   if(mode==='dark'){await r.getByLabel('Horizontal line 1',{exact:true}).click();await r.locator('.drawing-input').first().click({position:{x:400,y:170}});await r.getByLabel('Pan / crosshair 1',{exact:true}).click();}
+   await r.locator('.drawing-overlay text').first().waitFor();
+   await openAll('.analysis-chart-panel details');await r.mouse.move(0,0);await live();await look('Charts with a live price, a drawing, markers, notes and data source open');
+   await r.getByRole('button',{name:'Purchase details · BTC · 1',exact:true}).hover();await r.getByRole('tooltip').waitFor();await look('Charts purchase details');await r.mouse.move(0,0);
+   await r.getByRole('button',{name:/^Choose chart market/}).first().click();const picker=r.getByRole('dialog');await picker.waitFor();
+   await picker.getByRole('button',{name:'Precious Metals',exact:true}).click();await picker.locator('.market-picker-results>button').first().hover();await look('Charts market picker with the pointer on a market');
+   await r.keyboard.press('Escape');await picker.waitFor({state:'detached'});
+   await r.getByRole('button',{name:'Market chart',exact:true}).click();await r.getByRole('button',{name:'My chart',exact:true}).hover();await look('Charts market chart with the pointer on a chart mode');
+   for(const sub of ['Crypto','Stocks','Crypto heatmap','Currencies','Economic calendar']){await section('Screener');await r.locator('.research-subnav').getByRole('button',{name:sub,exact:true}).click();await r.mouse.move(0,0);await look('Screener '+sub);}
+   for(const sub of ['Crypto','Stocks & funds','Currencies & metals']){await section('News');await r.locator('.research-subnav').getByRole('button',{name:sub,exact:true}).click();await r.mouse.move(0,0);await look('News '+sub);}
+   await section('Ideas & notes');await look('Ideas & notes');
+   await section('Price alerts');await look('Price alerts');
+   await r.getByRole('button',{name:'Create price alert',exact:true}).click();const dialog=r.getByRole('dialog');await dialog.waitFor();await look('Price alerts create dialog');
+   // A different target in each theme, so the second alert is not a duplicate of the first.
+   await dialog.getByLabel('Alert asset',{exact:true}).fill('BTC');await dialog.getByLabel('Target price',{exact:true}).fill(mode==='dark'?'110000':'120000');
+   await dialog.getByRole('button',{name:'Arm alert',exact:true}).click();await dialog.waitFor({state:'hidden'});await look('Price alerts with an armed alert');
+   await r.setViewportSize({width:390,height:844});
+   for(const title of ['Research Lab','Overview','Charts','Screener','News','Ideas & notes','Price alerts']){await section(title);await look(title+' on a phone');}
+   await section('Overview');await r.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-research-'+mode+'-phone.png'});
+  }
+  await r.close();
+  await page.evaluate(()=>{delete document.hidden;delete document.visibilityState;document.dispatchEvent(new Event('visibilitychange'));});
+ }
  for(const mode of ['dark','light']){
   await page.setViewportSize({width:1440,height:1000});await theme(mode);
   for(const route of ROUTES){await go(route);await check(`${mode} ${route}`);}
@@ -172,8 +293,9 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   for(const route of ROUTES){await go(route);await check(`${mode} ${route} on a phone`);}
   await go('Holdings');await page.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-'+mode+'-phone.png',fullPage:true});
  }
+ await researchWindow();
  await page.setViewportSize({width:1440,height:1000});await go('Holdings');await page.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-light.png',fullPage:true});
  assert.deepEqual(failures,[],'Text below WCAG AA contrast');assert.deepEqual(errors,[]);
- console.log(`PASS ${name}: ${checks} views meet WCAG AA text contrast in both themes: every portfolio route at desktop and phone widths, Holdings panels, tabs and editors, notices, chart tooltip, cloud sync, vault backup, the lock screen and password reset`);
+ console.log(`PASS ${name}: ${checks} views meet WCAG AA text contrast in both themes: every portfolio route at desktop and phone widths, Holdings panels, tabs and editors, notices, chart tooltip, cloud sync, vault backup, the lock screen, password reset, and the research window's sections, Research Lab tools, market data panels, forms, dialogs and hover colours at desktop and phone widths`);
 }finally{await browser.close()}}
 (async()=>{if(process.env.TEST_ENGINE!=='webkit')await run(chromium,'chromium');if(process.env.TEST_ENGINE!=='chromium')await run(webkit,'webkit')})().catch(e=>{console.error(e);process.exitCode=1});

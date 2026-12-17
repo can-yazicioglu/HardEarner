@@ -1,10 +1,11 @@
 import React,{useState,useEffect,useRef} from 'react';
 import {api,digits,stamp} from './shared';
 import {getLocale} from './i18n';
+import {useTheme} from './theme';
 import {createBook} from '../electron/research-book.cjs';
 const t=(en,tr)=>getLocale()==='tr-TR'?tr:en;
 export function OrderBook({config}){
- const[view,setView]=useState(null),[status,setStatus]=useState('Connecting'),[frames,setFrames]=useState([]),[threshold,setThreshold]=useState(0),[zoom,setZoom]=useState(1),canvas=useRef();
+ const[view,setView]=useState(null),[status,setStatus]=useState('Connecting'),[frames,setFrames]=useState([]),[threshold,setThreshold]=useState(0),[zoom,setZoom]=useState(1),canvas=useRef(),theme=useTheme();
  useEffect(()=>{let alive=true,socket=null,retry=null,buffer=[],ready=false,last=0;const book=createBook();setFrames([]);setView(null);
   function invalidate(message){book.invalidate();ready=false;setView(null);if(message)setStatus(message);}
   async function connect(){if(!alive||document.hidden)return;clearTimeout(retry);ready=false;buffer=[];book.reset();setView(null);setStatus(t('Connecting','Bağlanıyor'));
@@ -21,7 +22,7 @@ export function OrderBook({config}){
  },[config.asset]);
  useEffect(()=>{const el=canvas.current;if(!el||!frames.length)return;const width=el.clientWidth||600,height=300,dpr=window.devicePixelRatio||1;el.width=width*dpr;el.height=height*dpr;const ctx=el.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,width,height);const latest=frames.at(-1),mid=(latest.bids[0]?.[0]+latest.asks[0]?.[0])/2;if(!mid)return;const span=Math.max(mid*.001/zoom,(latest.asks.at(-1)?.[0]-latest.bids.at(-1)?.[0])/zoom),lo=mid-span/2;const max=Math.max(1,...frames.flatMap(f=>[...f.bids,...f.asks].map(([p,q])=>p*q)));
   frames.forEach((f,i)=>{for(const [side,rows]of [['bid',f.bids],['ask',f.asks]])for(const[p,q]of rows){if(p*q<threshold||p<lo||p>lo+span)continue;const y=height-(p-lo)/span*height,a=.15+.85*Math.sqrt(p*q/max);ctx.fillStyle=side==='bid'?`rgba(49,195,163,${a})`:`rgba(230,76,117,${a})`;ctx.fillRect(i/120*width,y,Math.max(2,width/120),3)}});
-  ctx.strokeStyle='#c8b5ff';ctx.beginPath();ctx.moveTo(0,height/2);ctx.lineTo(width,height/2);ctx.stroke();ctx.font='11px sans-serif';ctx.fillStyle='#aa94d2';ctx.fillText(digits(lo+span)+' USDT',6,14);ctx.fillText(digits(mid),6,height/2-4);ctx.fillText(digits(lo)+' USDT',6,height-6);
- },[frames,threshold,zoom]);
+  ctx.strokeStyle='#c8b5ff';ctx.beginPath();ctx.moveTo(0,height/2);ctx.lineTo(width,height/2);ctx.stroke();ctx.font='11px sans-serif';ctx.fillStyle=theme==='light'?'#5b4a91':'#aa94d2';ctx.fillText(digits(lo+span)+' USDT',6,14);ctx.fillText(digits(mid),6,height/2-4);ctx.fillText(digits(lo)+' USDT',6,height-6);
+ },[frames,threshold,zoom,theme]);
  return <section className="research-card lab-tool"><h2>{config.asset}/USDT · Binance</h2><p className="lab-status">{status}</p><div className="lab-form"><label>{t('Minimum level notional · USDT','En düşük seviye değeri · USDT')}<input type="number" min="0" value={threshold} onChange={e=>setThreshold(Number(e.target.value))}/></label><label>{t('Price zoom','Fiyat yakınlaştırma')}<input type="range" min="1" max="5" step=".5" value={zoom} onChange={e=>setZoom(Number(e.target.value))}/></label></div><canvas ref={canvas} className="lab-book-canvas" role="img" aria-label={t('Observed resting bid and ask liquidity over this session','Bu oturumda gözlenen bekleyen alış ve satış likiditesi')}/><small>{frames.length?stamp(frames[0].at)+' → '+stamp(frames.at(-1).at):'—'} · {t('Last minute of observations · green bids / red asks','Son bir dakikalık gözlem · yeşil alış / kırmızı satış')}</small><div className="lab-book-quotes"><span>{t('Best bid','En iyi alış')}: {digits(view?.valid?view.bids[0]?.[0]:null)}</span><span>{t('Best ask','En iyi satış')}: {digits(view?.valid?view.asks[0]?.[0]:null)}</span></div><p className="research-caption">{t('1,000-level REST snapshot with sequenced WebSocket deltas. A sequence gap stops observations until resynchronization. This is resting spot liquidity, not liquidation exposure; cancellations are not executions. Only the current session is recorded.','1.000 seviyeli REST görüntüsü ve sıra numaralı WebSocket güncellemeleri. Sıra boşluğunda yeniden eşleşene kadar gözlem durur. Bekleyen spot likiditesidir, tasfiye riski değildir; iptal edilen emir işlem sayılmaz. Yalnızca bu oturum kaydedilir.')}</p></section>
 }

@@ -7,6 +7,8 @@ input,select,textarea,dialog{color-scheme:inherit}option{background:var(--panel)
 .sidebar,.topbar,.research-header,.research-ticker{background:var(--panel);border-color:var(--border)}
 .panel,.research-card,.modal,.chart-tooltip,.widget-frame,.widget-frame iframe,.analysis-chart,.research-shell .research-widget .widget-loading{background:var(--panel);color:var(--text);border-color:var(--border);color-scheme:inherit}
 .research-header{backdrop-filter:blur(18px)}.button.primary,.research-shell .button.primary{background:var(--cherry);border-color:var(--cherry);color:#fff}
+/* research.css gives the research window's primary buttons a pale gold hover, which white text cannot be read on. */
+.research-shell .button.primary:hover{background:#bb3659}
 .research-shell .research-brand{color:var(--text)}.research-shell .research-brand b{color:var(--yellow)}.research-shell .research-header nav button{color:var(--muted)}.research-shell .research-header nav button.selected{color:var(--yellow);background:var(--yellow-soft)}.research-shell :is(.analysis-chart-panel,.alerts-panel,.trade-tooltip,.single-observation){background:var(--panel);border-color:var(--border);color:var(--text)}.research-shell .button:not(.primary){background:var(--raised);border-color:var(--border);color:var(--text)}.research-shell :is(.research-search,.market-picker-button,.chart-feed-options[open]>.segmented){background:var(--raised);border-color:var(--border);color:var(--text)}.research-shell :is(thead,th){background:var(--raised);color:var(--muted)}.research-shell :is(td,tr,th){border-color:var(--border)}.research-shell .research-ticker>button{color:var(--text);border-color:var(--border)}.research-shell .research-ticker strong,.research-shell .research-feed-label{color:var(--muted)}.research-shell .text-button{color:var(--yellow)}.research-shell .research-card :is(h2,h3){color:var(--text)}
 .button,.icon-button,.text-button,input,select,textarea{transition:background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
 .button:active,.icon-button:active{transform:translateY(1px)}.research-main>.research-overview,.research-main>.lab-workspace,.modal{animation:soft-reveal .22s ease-out}
@@ -57,6 +59,31 @@ details[open]>:not(summary){animation:soft-reveal .18s ease-out}
 [data-theme=light] .app-lock-card p{color:var(--muted)}[data-theme=light] .app-lock-card label{color:var(--text)}[data-theme=light] .app-lock-foot{border-color:var(--border)}
 [data-theme=light] .reset-warning{background:#fdf6e3;border-color:#e8d9a8}[data-theme=light] .reset-warning :is(strong,p){color:#6d5200}
 [data-theme=light] .app-lock-symbol{color:var(--cherry)}[data-theme=light] .app-lock-card input:focus{outline-color:var(--cherry)}[data-theme=light] .app-lock-card .reset-consent input{accent-color:var(--cherry)}
+/* The research window. research.css and the chart stylesheets give its surfaces, texts and borders fixed colours for
+   the dark theme. The light theme gives them light surfaces, dark text and darker accents. These rules outrank the
+   dark hover and selected rules, so the light hover and selected colours follow them. */
+[data-theme=light] .research-shell :is(.insight-config,.insight-alert-form,.insight-summary){background:var(--raised);border-color:var(--border)}
+[data-theme=light] .research-shell :is(.insight-key-grid,.insight-funds)>div{background:var(--panel)}
+[data-theme=light] .research-shell .analysis-loading{background:#ffffffd9}
+[data-theme=light] .research-shell :is(.insight-panel>summary,.insight-subpanel>summary,.research-faq summary,.chart-trades summary,.analysis-below summary,.ohlc b){color:var(--text)}
+[data-theme=light] .research-shell :is(.research-monogram>span,.insight-panel>summary b,.insight-onchain h3 span,.insight-evidence,.chart-credit button,.drawing-hint button,.candle-countdown){color:var(--yellow)}
+[data-theme=light] .research-shell :is(.research-hero p,.research-hero h1 span,.hero-market>span:first-child,.metric>span,.dominance-legend span,.ideas-preview ol,.research-empty,.research-empty p,.risk-inputs label,.risk-result>span,.market-picker-button span,.market-picker-results>button>span:last-child,.trade-tooltip header>span,.trade-tooltip time,.trade-tooltip dt,.chart-feed-options>summary,.live-feed-row,.chart-trades p,.chart-credit,.research-insights label,.insight-datum span,.insight-source,.insight-chart-caption,.insight-empty,.insight-key-grid h4>span,.insight-summary li,.insight-funds span,.feed-status.reference,.lab-number){color:var(--muted)}
+[data-theme=light] .research-shell :is(.research-eyebrow,.feed-status,.lab-status.stale,.lab-status.unavailable,.research-symbol.metal){color:#7a5a12}
+[data-theme=light] .research-shell :is(.research-coin-symbol,.research-symbol:not(.metal)){background:#bd315212;border-color:#bd315233;color:var(--yellow)}
+[data-theme=light] .research-shell :is(.feed-status.live,.lab-status.ready){color:var(--green)}
+[data-theme=light] .research-shell .live-price-badge{background:#11734c1a;color:var(--green)}
+/* A drawing's price label is SVG text, coloured by its fill. */
+[data-theme=light] .research-shell .drawing-overlay text{fill:#7a5a12}
+[data-theme=light] .research-shell .insight-caution{color:#6d5200!important}
+[data-theme=light] .research-shell .drawing-hint{color:#6d5200}
+[data-theme=light] .research-shell :is(.insight-panel[open]>summary,.insight-subpanel,.insight-source,.insight-alert-row,.insight-alerts,.research-faq>details,.ideas-preview hr,.risk-result,.chart-trades,.chart-periods,.tvl-rows>div,.widget-foot,.trade-tooltip article+article,.research-coin-rows>button,.research-footer,.research-subnav>button,.market-chart-chips>button,.market-picker-types button,.market-picker-results>button){border-color:var(--border)}
+[data-theme=light] .research-shell .drawing-toolbar .icon-button:not(.selected-tool){border-color:var(--border)}
+/* Filters, switches and collections, then their hover and selected colours, come last, so those win. */
+[data-theme=light] .research-shell :is(.segmented>button:not(.button),.research-subnav>button,.market-chart-chips>button,.market-picker-types button){color:var(--muted)}
+[data-theme=light] .research-shell :is(.insight-panel-toggles>button,.research-collections>button){background:var(--raised);border-color:var(--border);color:var(--text)}
+[data-theme=light] .research-shell :is(.segmented>button[aria-pressed=true],.insight-panel-toggles>button[aria-pressed=true],.research-subnav>button.selected,.market-chart-chips>button.selected,.market-picker-types button.selected){background:#bd315214;border-color:#bd315240;color:#941b3d}
+[data-theme=light] .research-shell :is(.segmented>button,.research-header nav button:not(.selected),.research-collections>button):hover{background:#bd31520f;color:var(--text)}
+[data-theme=light] .research-shell :is(.research-coin-rows,.market-picker-results)>button:hover{background:#bd31520f}
 .analysis-grid.layout-2v{grid-template-columns:1fr}.analysis-grid.layout-3,.analysis-grid.layout-4{grid-template-columns:repeat(2,minmax(0,1fr))}.analysis-grid.layout-6,.analysis-grid.layout-8{grid-template-columns:repeat(3,minmax(0,1fr))}.analysis-grid.layout-8{grid-template-columns:repeat(4,minmax(0,1fr))}
 .multi-panel{min-width:0;position:relative}.panel-arrange{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:7px 10px;background:var(--raised);border:1px solid var(--border);border-radius:12px 12px 0 0}.panel-arrange button{font-size:12px}.multi-panel.full{grid-column:1/-1}.chart-layout-controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.chart-layout-controls select,.chart-layout-controls input{max-width:155px;padding:7px;border-radius:7px;border:1px solid var(--border)}
 @media(max-width:1100px){.analysis-grid.layout-6,.analysis-grid.layout-8{grid-template-columns:repeat(2,minmax(0,1fr))}}
