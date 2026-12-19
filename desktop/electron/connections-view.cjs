@@ -14,10 +14,14 @@ function holdingLots(c,asset,allocations){
 function linkedHoldings(connections){const scope=projectionScope(connections),combined=scope?require('./portfolio-ledger.cjs').project(scope):null;return connections.filter(c=>c.included&&!c.sandbox).flatMap(c=>{
  if(c.kind==='trading212')return(c.balances||[]).filter(b=>b.quantity!==0).map(b=>({id:'connected:'+c.id+':'+b.id,type:b.type,asset:b.asset,name:b.name,quantity:b.quantity,purity:1,location:c.label,connected:true,connectionId:c.id,sourceKind:c.kind,sourceLabel:c.label,availableQuantity:b.available,cost:b.type==='cash'?null:b.brokerCost,costCurrency:b.brokerCostCurrency||b.asset,purchaseDate:'',purchaseTime:null,purchaseFee:0,saleFee:0,saleFeePct:0,brokerPrice:b.brokerPrice,brokerPriceCurrency:b.brokerPriceCurrency,positionOpenedAt:b.positionOpenedAt,syncedAt:c.lastSync,isin:b.isin,costStatus:b.type==='cash'?'Cash balance':"Broker aggregate cost. Converted cost uses current FX; original fills are in Purchases.",notes:'Trading 212 authoritative position; uninvested Pie cash is included once.'}));
  const allocations=combined?.allocations[c.id]||reconcileLots(c),offsets={},result=[];
+ // Assets with an amount owed in one of the account's wallets, such as a negative margin balance.
+ const owed=new Set((c.balances||[]).filter(b=>b.quantity<0).map(b=>b.asset));
  for(const b of (c.balances||[]).filter(b=>b.quantity!==0)){
   const common={type:b.type,asset:b.asset,name:b.name,quantity:b.quantity,purity:1,cost:null,costCurrency:b.asset,location:c.label+(b.wallet?' · '+b.wallet:''),connected:true,connectionId:c.id,availableQuantity:Math.max(0,Math.min(b.quantity,b.available??0)),purchaseDate:'',purchaseFee:0,saleFee:0,saleFeePct:0,quoteDate:'',syncedAt:c.lastSync,balanceAt:b.at||c.lastSync,sourceKind:c.kind,sourceLabel:c.label,notes:''};
   const {match,entered,manualCost}=holdingLots(c,b.asset,allocations);
-  if(!match?.matched||b.quantity<=0){result.push({...common,id:'connected:'+c.id+':'+b.id,costStatus:match?.reason});continue;}
+  // A balance that its records do not explain keeps both figures for the missing costs review, unless
+  // an amount owed in another wallet makes the account's balance of the asset smaller than this one.
+  if(!match?.matched||b.quantity<=0){result.push({...common,id:'connected:'+c.id+':'+b.id,costStatus:match?.reason,...(!match?.matched&&!owed.has(b.asset)&&Number.isFinite(match?.historyQuantity)&&{historyQuantity:match.historyQuantity,balanceQuantity:match.balanceQuantity})});continue;}
   let skip=offsets[b.asset]||0,left=b.quantity;
   for(const lot of match.lots){if(skip>=lot.quantity){skip-=lot.quantity;continue;}const q=Math.min(left,lot.quantity-skip);skip=0;if(q<=1e-12)continue;
    const cost=lotCost(lot,manualCost?{fx:{[entered.currency+':'+entered.date]:{rates:entered.fx,date:entered.fxDate}}}:{...c.history,fx:combined?.fx||c.history?.fx}),fraction=q/lot.quantity;

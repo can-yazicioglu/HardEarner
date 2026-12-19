@@ -41,6 +41,11 @@ function project(connections){
  const links=matchTransfers(active),outlinks=new Map([...links.values()].map(l=>[l.from.key,l]));
  const books=new Map(),reservations=new Map(),eventDetails={},problems=new Map();
  const book=(id,asset)=>{const key=id+'|'+asset;if(!books.has(key))books.set(key,[]);return books.get(key)};
+ // What the records add up to, per account and asset, is the lots in the book plus this difference: a
+ // spend beyond the lots counts in full, and a balance observed at the checkpoint, or when it went to
+ // zero, replaces the records before it. The lots and their costs never use it.
+ const unbooked=new Map(),held=(id,asset)=>(books.get(id+'|'+asset)||[]).reduce((s,l)=>s+l.quantity,0);
+ const observe=(id,asset,quantity)=>unbooked.set(id+'|'+asset,quantity-held(id,asset));
  const problem=(id,asset,reason)=>{const key=id+'|'+asset;if(!problems.has(key))problems.set(key,new Set());problems.get(key).add(reason)};
  const step=(c,e,extra)=>({id:c.id+':'+e.id,time:e.time,account:c.label,connectionId:c.id,timeZoneUnverified:e.timeZoneUnverified,displayTime:e.displayTime,...extra});
  const baseline=(c,asset,quantity,time,source)=>({id:'entry:'+asset+':'+time,asset,quantity,time:null,receivedAt:time,source,parts:FIAT.has(asset)?[{amount:quantity,currency:asset,date:day(time)}]:usdPrice(c,asset,time)?[{amount:quantity*usdPrice(c,asset,time),currency:'USD',date:day(time),estimated:true,entry:true}]:null,
@@ -53,11 +58,15 @@ function project(connections){
    const l=baseline(c,asset,left,time,'First observed spend · earlier acquisition unavailable');slices.push(l);
    problem(c.id,asset,'Earlier acquisition records are unavailable; entry value is an estimate.');
   }
+  // What the lots did not cover still counts in what the records add up to, however small.
+  if(left>0)unbooked.set(c.id+'|'+asset,(unbooked.get(c.id+'|'+asset)||0)-left);
   return slices;
  }
  const provenance=lots=>{const rows=new Map();for(const l of lots)for(const p of l.provenance||[])rows.set(p.id,p);return [...rows.values()].sort((a,b)=>a.time-b.time).slice(-250);};
  const partsOf=lots=>lots.length&&lots.every(l=>l.parts?.length)?lots.flatMap(l=>l.parts):null;
- const events=active.flatMap(c=>[...(c.history?.events||[]).map(e=>({...e,cid:c.id})),...(c.history?.movements||[]).map(e=>({...e,cid:c.id,movement:true})),...(c.tracking?.at?[{id:'checkpoint',time:c.tracking.at,cid:c.id,checkpoint:true}]:[])]);
+ // A zero balance that a sync found joins the records at its time. One without a valid time is left
+ // out, so the order of every other record stays as it was.
+ const events=active.flatMap(c=>[...(c.history?.events||[]).map(e=>({...e,cid:c.id})),...(c.history?.movements||[]).map(e=>({...e,cid:c.id,movement:true})),...(c.tracking?.at?[{id:'checkpoint',time:c.tracking.at,cid:c.id,checkpoint:true}]:[]),...Object.entries(c.tracking?.resets||{}).filter(([,time])=>Number.isFinite(time)).map(([asset,time])=>({id:'reset:'+asset,time,cid:c.id,reset:true,asset}))]);
  // Providers may timestamp the receipt before final withdrawal settlement. Process
  // the source withdrawal before its matched receipt without moving earlier purchases.
  const effective=e=>{const link=outlinks.get(e.cid+':'+e.id);return link?Math.min(e.time,link.to.time):e.time;};
@@ -69,8 +78,12 @@ function project(connections){
    const quantities={};for(const l of c.tracking.lots||[])quantities[l.asset]=(quantities[l.asset]||0)+l.quantity;
    // Nothing was received here at the checkpoint, so Holdings explains this as a balance held when tracking started.
    for(const [asset,q]of Object.entries(quantities)){const present=book(c.id,asset).reduce((s,l)=>s+l.quantity,0);if(q-present>tolerance(q))book(c.id,asset).push({...baseline(c,asset,q-present,e.time,'Balance first observed by HardEarner · earlier acquisition unavailable'),receivedAt:null});}
+   // From here, what the records add up to starts from the balances observed, and from zero for an asset not held.
+   for(const k of books.keys())if(k.startsWith(c.id+'|')){const asset=k.slice(c.id.length+1);observe(c.id,asset,quantities[asset]||0);}
    continue;
   }
+  // A sync found this balance at zero. Only what the records add up to starts again from there.
+  if(e.reset){observe(c.id,e.asset,0);continue;}
   if(e.movement){
    if(e.delta<0){const lots=consume(c,e.asset,-e.delta,e.time);reservations.set(key,lots);continue;}
    if(e.delta<=0)continue;
@@ -108,7 +121,8 @@ function project(connections){
    const walletOK=!(c.coverage||[]).some(w=>!w.ok);
    const matched=complete&&walletOK&&Math.abs(sum-q)<=tolerance(q);
    if(!matched){const legacy=reconcileLots(c)[asset];if(legacy?.matched){allocations[c.id][asset]=legacy;continue;}}
-   allocations[c.id][asset]={matched,lots:matched?lots:[],mode:'portfolio',reason:!complete?'Transaction history is incomplete':!walletOK?'Some wallet balances are unavailable':!matched?'Balance differs from imported history; missing transactions need review':lots.some(l=>!l.parts)?'Historical entry price is unavailable; cost remains incomplete':null};
+   // What the records add up to next to the balance, so a balance that differs can show by how much.
+   allocations[c.id][asset]={matched,lots:matched?lots:[],mode:'portfolio',historyQuantity:held(c.id,asset)+(unbooked.get(c.id+'|'+asset)||0),balanceQuantity:q,reason:!complete?'Transaction history is incomplete':!walletOK?'Some wallet balances are unavailable':!matched?'Balance differs from imported history; missing transactions need review':lots.some(l=>!l.parts)?'Historical entry price is unavailable; cost remains incomplete':null};
   }
  }
  return{allocations,fx,eventDetails,transfers:[...links.values()].map(l=>({from:l.from.cid,to:l.to.cid,asset:l.to.asset,quantity:l.to.delta,time:l.to.time,method:l.method}))};

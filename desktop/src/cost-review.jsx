@@ -1,7 +1,7 @@
 import React,{useEffect,useId,useRef,useState} from 'react';
 import {ArrowRight,ChevronDown,Info} from 'lucide-react';
 import {names,price,Badge} from './shared';
-import {t as tr,dateLabel} from './i18n';
+import {t as tr,dateLabel,getLocale,label as named} from './i18n';
 import {reviewMissingCosts} from '../electron/cost-review.cjs';
 import {projectionScope} from '../electron/connections-view.cjs';
 import './cost-review.css';
@@ -28,12 +28,14 @@ export function CostReview({rows,connections,currency,hidden,onEdit,onAcquisitio
  const worth=x=>x.unvalued===x.count?'—':hidden?'••••••':price(x.value,currency);
  const partial=x=>x.unvalued>0&&x.unvalued<x.count;
  const label=h=>h.lot.connected?tr(names[h.asset]||h.name||h.asset):h.name||tr(names[h.asset]||h.asset);
+ // A balance and its imported history with enough decimals to tell them apart.
+ const quantity=(h,q)=>hidden?'••••':new Intl.NumberFormat(getLocale(),{maximumFractionDigits:h.difference.decimals}).format(q)+' '+h.asset;
  return <section className="cost-review" aria-labelledby={id+'title'}>
   <div className="cost-review-bar">
    <Info size={15} aria-hidden="true"/>
    <div className="cost-review-summary">
     <h2 id={id+'title'}>{tr('Missing costs')}</h2>
-    <p><span>{tr('Lots without a known cost')}: <strong>{review.count}</strong></span><span>{tr('Worth now')}: <strong>{worth(review)}</strong>{partial(review)&&<small> · {tr('Partial valuation')}</small>}</span></p>
+    <p><span>{named('Lots without a known cost')}<strong>{review.count}</strong></span><span>{named('Worth now')}<strong>{worth(review)}</strong>{partial(review)&&<small> · {tr('Partial valuation')}</small>}</span></p>
     <p>{tr('Tracked capital and profit/loss leave these lots out.')}</p>
    </div>
    <button className="button cost-review-toggle" ref={toggle} aria-expanded={open} aria-controls={open?id+'groups':undefined} onClick={()=>setOpen(!open)}>{tr('Review missing costs')}<ChevronDown size={15} aria-hidden="true"/></button>
@@ -43,12 +45,12 @@ export function CostReview({rows,connections,currency,hidden,onEdit,onAcquisitio
    {review.groups.map(g=>{
     const key=g.reason+'\n'+g.step,place=PLACES[g.step],all=expanded[key],list=all?g.holdings:g.holdings.slice(0,SHOWN);
     return <div className="cost-review-group" key={key}>
-     <div className="cost-review-reason"><h3>{tr(g.reason)}</h3><p><span>{tr('Lots')}: {g.count}</span><span>{tr('Worth now')}: {worth(g)}</span></p></div>
+     <div className="cost-review-reason"><h3>{tr(g.reason)}</h3><p><span>{named('Lots')}{g.count}</span><span>{named('Worth now')}{worth(g)}</span></p></div>
      <p className="cost-review-advice">{tr(g.advice)}</p>
      {place&&(place[0]!=='transfers'||transfers)&&<button className="text-button cost-review-place" aria-label={tr(place[1])+' · '+tr(g.reason)} onClick={()=>onOpen(place[0])}>{tr(place[1])}<ArrowRight size={14} aria-hidden="true"/></button>}
      <ul className="cost-review-holdings">{list.map(h=><li key={h.key}>
       <Badge asset={h.asset} type={h.type}/>
-      <span className="cost-review-holding"><strong>{label(h)} <span className="holding-source">({tr(h.source)})</span></strong><small>{h.asset}{h.count>1?' · '+tr('Lots')+': '+h.count:''}{h.purchaseDate?' · '+dateLabel(h.purchaseDate):''}</small>{h.note&&<small>{tr(h.note)}</small>}</span>
+      <span className="cost-review-holding"><strong>{label(h)} <span className="holding-source">({tr(h.source)})</span></strong><small>{h.asset}{h.count>1?' · '+named('Lots')+h.count:''}{h.purchaseDate?' · '+dateLabel(h.purchaseDate):''}</small>{h.note&&<small>{tr(h.note)}</small>}{h.difference&&<><small className="cost-review-difference">{named('Balance')}{quantity(h,h.difference.balance)} · {named('Imported history')}{quantity(h,h.difference.history)}</small><small>{tr(h.difference.note)}</small></>}</span>
       <span className="cost-review-value"><strong>{worth(h)}</strong>{partial(h)&&<small>{tr('Partial valuation')}</small>}</span>
       {h.action&&<button className="button" aria-label={tr(ACTIONS[h.action])+' · '+label(h)+' ('+tr(h.source)+')'} onClick={e=>{opened.current=e.currentTarget;h.action==='edit'?onEdit(h.lot):onAcquisition(h.lot)}}>{tr(ACTIONS[h.action])}</button>}
      </li>)}</ul>

@@ -7757,12 +7757,40 @@
     "fr": "Les unités crypto venant d’un autre compte connecté conservent leur coût lorsque le transfert est rapproché. La vérification des transferts indique quels dépôts ont été rapprochés et pourquoi les autres ne l’ont pas été. Pour celles achetées ailleurs, ajoutez les détails d’achat de votre justificatif.",
     "de": "Coins aus einem anderen verbundenen Konto bringen ihre Kosten mit, wenn der Transfer verknüpft ist. Die Transferprüfung zeigt, welche Einzahlungen verknüpft wurden und warum andere nicht. Für anderswo gekaufte Coins füge die Kaufdaten aus deinem Beleg hinzu."
   },
-  "Part of this balance is not explained by the imported records. Import older history in Purchases where the account offers it, or add the purchase details from your receipt.": {
-    "tr": "Bu bakiyenin bir kısmı aktarılan kayıtlarla açıklanmıyor. Hesap sunuyorsa Alımlar sekmesinden daha eski alışları getir ya da alış bilgilerini dekontuna bakarak ekle.",
-    "es": "Parte de este saldo no se explica con los registros importados. Importa el historial anterior en Compras si la cuenta lo permite, o añade los datos de compra de tu comprobante.",
-    "ru": "Часть этого баланса не объясняется импортированными записями. Импортируйте более раннюю историю на вкладке «Покупки», если счёт это позволяет, или добавьте данные о покупке из подтверждения сделки.",
-    "fr": "Une partie de ce solde n’est pas expliquée par les enregistrements importés. Importez l’historique plus ancien dans Achats si le compte le permet, ou ajoutez les détails d’achat de votre justificatif.",
-    "de": "Ein Teil dieses Bestands wird von den importierten Einträgen nicht erklärt. Importiere älteren Verlauf unter Käufe, wenn das Konto es anbietet, oder füge die Kaufdaten aus deinem Beleg hinzu."
+  "The imported records do not match the balance. Import older history in Purchases where the account offers it, or add the purchase details from your receipt.": {
+    "tr": "Aktarılan kayıtlar bakiyeyle eşleşmiyor. Hesap sunuyorsa Alımlar sekmesinden daha eski alışları getir ya da alış bilgilerini dekontuna bakarak ekle.",
+    "es": "Los registros importados no coinciden con el saldo. Importa el historial anterior en Compras si la cuenta lo permite, o añade los datos de compra de tu comprobante.",
+    "ru": "Импортированные записи не совпадают с балансом. Импортируйте более раннюю историю на вкладке «Покупки», если счёт это позволяет, или добавьте данные о покупке из подтверждения сделки.",
+    "fr": "Les enregistrements importés ne correspondent pas au solde. Importez l’historique plus ancien dans Achats si le compte le permet, ou ajoutez les détails d’achat de votre justificatif.",
+    "de": "Die importierten Einträge stimmen nicht mit dem Bestand überein. Importiere älteren Verlauf unter Käufe, wenn das Konto es anbietet, oder füge die Kaufdaten aus deinem Beleg hinzu."
+  },
+  "Balance": {
+    "tr": "Bakiye",
+    "es": "Saldo",
+    "ru": "Баланс",
+    "fr": "Solde",
+    "de": "Bestand"
+  },
+  "Imported history": {
+    "tr": "Aktarılan geçmiş",
+    "es": "Historial importado",
+    "ru": "Импортированная история",
+    "fr": "Historique importé",
+    "de": "Importierter Verlauf"
+  },
+  "The account holds more than its imported history shows. A deposit, a reward or an older purchase may be missing.": {
+    "tr": "Hesaptaki miktar, aktarılan geçmişin gösterdiğinden fazla. Bir yatırma, ödül ya da daha eski bir alış eksik olabilir.",
+    "es": "La cuenta tiene más de lo que muestra su historial importado. Puede faltar un depósito, una recompensa o una compra anterior.",
+    "ru": "На счёте больше, чем показывает импортированная история. Возможно, не хватает пополнения, вознаграждения или более ранней покупки.",
+    "fr": "Le compte détient plus que ce que montre son historique importé. Il manque peut-être un dépôt, une récompense ou un achat plus ancien.",
+    "de": "Das Konto hält mehr, als sein importierter Verlauf zeigt. Möglicherweise fehlt eine Einzahlung, eine Belohnung oder ein älterer Kauf."
+  },
+  "The imported history shows more than the account holds. A sale, a withdrawal or a fee may be missing.": {
+    "tr": "Aktarılan geçmiş, hesaptaki miktardan fazlasını gösteriyor. Bir satış, çekme ya da ücret eksik olabilir.",
+    "es": "El historial importado muestra más de lo que tiene la cuenta. Puede faltar una venta, un retiro o una comisión.",
+    "ru": "Импортированная история показывает больше, чем есть на счёте. Возможно, не хватает продажи, вывода или комиссии.",
+    "fr": "L’historique importé montre plus que ce que détient le compte. Il manque peut-être une vente, un retrait ou des frais.",
+    "de": "Der importierte Verlauf zeigt mehr, als das Konto hält. Möglicherweise fehlt ein Verkauf, eine Auszahlung oder eine Gebühr."
   },
   "Sync the account again in Connections. The cost can appear once its history and balances have fully loaded.": {
     "tr": "Hesabı Bağlantılar sekmesinde yeniden eşitle. Geçmişi ve bakiyeleri tamamen yüklendiğinde maliyet görünebilir.",

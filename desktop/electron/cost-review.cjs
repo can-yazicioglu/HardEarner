@@ -28,7 +28,7 @@ const UNKNOWN='Purchase cost marked as unknown',RATE='Historical FX for the purc
 const ADVICE={
  receipt:'If you have the receipt, add the purchase details from it.',
  transfer:'Coins from another connected account bring their cost when the transfer is linked. Transfer review shows which deposits were linked and why others were not. For coins bought elsewhere, add the purchase details from your receipt.',
- history:'Part of this balance is not explained by the imported records. Import older history in Purchases where the account offers it, or add the purchase details from your receipt.',
+ history:'The imported records do not match the balance. Import older history in Purchases where the account offers it, or add the purchase details from your receipt.',
  sync:'Sync the account again in Connections. The cost can appear once its history and balances have fully loaded.',
  payment:'They were bought with an asset whose own cost is not fully known, such as coins received by transfer. Add the purchase details from your receipt to complete their cost.',
  entered:'Update the purchase details you entered so they match the current balance.',
@@ -40,6 +40,27 @@ const ADVICE={
  negative:'A negative balance is an amount owed, so it has no purchase cost to add.',
  other:'Open Purchase log for this holding on the Assets tab to see the records behind it.'
 };
+// Which records a balance that differs from its imported history is likely missing: coins that
+// came in when the account holds more, and coins that went out when it holds less.
+const MORE_HELD='The account holds more than its imported history shows. A deposit, a reward or an older purchase may be missing.',
+ LESS_HELD='The imported history shows more than the account holds. A sale, a withdrawal or a fee may be missing.';
+// A figure that rounds to zero at d decimals is zero, so it never reads -0.
+const rounded=(x,d)=>Math.abs(x)<5/10**(d+1)?0:x;
+// Decimals that show two different quantities as different numbers: the 8 that Holdings shows, or
+// more when they differ only further down, up to the 20 that every browser can format. They are
+// compared as the review formats them, since Intl rounds a half up where toFixed may round it down.
+const formats=new Map(),formatted=(x,d)=>{if(!formats.has(d))formats.set(d,new Intl.NumberFormat('en',{maximumFractionDigits:d,useGrouping:false}));return formats.get(d).format(rounded(x,d));};
+function decimals(a,b){let d=8;while(d<20&&formatted(a,d)===formatted(b,d))d++;return d;}
+// How far an account's balance of an asset is from what its imported history adds up to, as the review
+// shows them. Only lots that Holdings explains with both figures have one. Records that add up to the
+// balance within the tolerance that matches them, but in an order that leaves part of it unexplained,
+// have none.
+function difference(h){
+ const balance=h.balanceQuantity,history=h.historyQuantity;
+ if(!Number.isFinite(balance)||!Number.isFinite(history)||Math.abs(balance-history)<=Math.max(1e-10,Math.abs(balance)*1e-8))return null;
+ const d=decimals(balance,history);
+ return{balance:rounded(balance,d),history:rounded(history,d),decimals:d,note:balance>history?MORE_HELD:LESS_HELD};
+}
 // Why a lot has no cost basis. A negative balance is owed rather than bought, and a cost known in
 // its own currency is missing only because it cannot be converted.
 function explain(h){
@@ -76,10 +97,11 @@ function reviewMissingCosts(rows){
   const g=groups.get(reason+'\n'+step)||{reason,step,advice:ADVICE[step],count:0,value:0,unvalued:0,holdings:new Map()};
   groups.set(reason+'\n'+step,g);g.count++;if(known)g.value+=h.value;else g.unvalued++;
   const key=h.connected?'account:'+h.connectionId+':'+h.type+':'+h.asset:'lot:'+h.id;
-  const entry=g.holdings.get(key)||{key,type:h.type,asset:h.asset,name:h.name,source:holdingSource(h),purchaseDate:h.connected?'':h.purchaseDate||'',note:'',count:0,value:0,unvalued:0,lot:h,action:action(h,step)};
+  // Every lot of one connected holding shares its account's balance and history, so the first gives the difference.
+  const entry=g.holdings.get(key)||{key,type:h.type,asset:h.asset,name:h.name,source:holdingSource(h),purchaseDate:h.connected?'':h.purchaseDate||'',note:'',count:0,value:0,unvalued:0,lot:h,action:action(h,step),difference:step==='history'?difference(h):null};
   g.holdings.set(key,entry);entry.count++;if(known)entry.value+=h.value;else entry.unvalued++;
   if(step==='cash'&&!entry.note&&h.costStatus&&h.costStatus!==CASH)entry.note=h.costStatus;
  }
  return{count,value,unvalued,groups:[...groups.values()].map(g=>({...g,holdings:[...g.holdings.values()].sort(byValue)})).sort(byValue)};
 }
-module.exports={reviewMissingCosts,STEPS,ADVICE,REASONS:[UNKNOWN,RATE,RATE_NOW,CASH,OTHER,NEGATIVE,BALANCES]};
+module.exports={reviewMissingCosts,decimals,STEPS,ADVICE,REASONS:[UNKNOWN,RATE,RATE_NOW,CASH,OTHER,NEGATIVE,BALANCES],DIFFERENCES:[MORE_HELD,LESS_HELD]};

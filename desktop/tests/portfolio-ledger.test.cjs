@@ -17,6 +17,16 @@ test('TRY capital follows USDT transfer and ONDO conversion, with dates, fees an
  assert.deepEqual(h[0].provenance.map(p=>p.kind),['entry','trade','transfer','trade']);near(h[0].provenance.at(-1).valueUSD,498.498);near(h[0].provenance.at(-1).unitUSD,498.498/998);
  assert.equal(project([a,b]).transfers.length,1);assert.deepEqual(linkedHoldings([a,b]),h);
 });
+test('A zero balance without a valid time leaves every record where it was',()=>{
+ // Trades listed in an order that a comparison with no answer mixes up, next to an account whose zero
+ // balance has a time that is not a number. Only zero balances with a valid time join the records.
+ const trades=[['h3',-.8,9],['q5',-1,15],['u4',5,12],['l12',-1.7,36],['w13',14,39],['h10',11,30],['d1',-.6,3],['o11',12,33],['h0',-.5,0],['a8',9,24],['p2',-.7,6],['f6',-1.1,18],['z7',-1.2,21],['j9',-1.4,27]]
+  .map(([id,q,n],i)=>buy(id,'BTC','USD',Math.abs(q),100*(i+1),n,q<0?{side:'SELL'}:{}));
+ const accounts=resets=>[{...c('A',[bal('ETH',1)],[buy('a1','ETH','USD',1,100,1)]),tracking:{at:at(-100),lots:[],resets}},c('B',[bal('BTC',44.6)],trades)];
+ const valid=project(accounts({})),invalid=project(accounts({ETH:'not a time'}));
+ assert.equal(valid.allocations.B.BTC.matched,true);
+ assert.deepEqual(invalid,valid);assert.deepEqual(Object.keys(invalid.eventDetails),Object.keys(valid.eventDetails));
+});
 test('$20,000 SOL lot preserves original date and cost after a transfer fee',()=>{
  const a=c('Binance',[],[buy('buy','SOL','USD',200,20000,0)],[movement('out','SOL',-200,1,{txid:'tx',fee:1,netQuantity:199})]);
  const b=c('Kraken',[bal('SOL',199)],[],[movement('in','SOL',199,2,{txid:'tx'})]);const h=linkedHoldings([a,b]);near(h[0].cost,20000);assert.equal(h[0].purchaseTime,at(0));assert.equal(h[0].provenance.at(-1).from,'Binance');
