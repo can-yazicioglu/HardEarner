@@ -8,7 +8,7 @@ HardEarner's vision is a simple place to manage a financial life spread across a
 - [x] Manual/physical holdings alongside supported account balances.
 - [x] Purchase logs, cost provenance, conversion evidence and fees for supported histories.
 - [x] Transfer review that shows which deposits and withdrawals were linked between connected accounts, and why others were not.
-- [x] A missing costs review in Holdings that groups lots without a known cost by reason, with the step that can complete each cost.
+- [x] A missing costs review in Holdings that groups lots without a known cost by reason, with the step that can complete each cost, and shows how far a balance is from its imported history.
 - [x] Daily performance records and per-asset views.
 - [x] Chart drawings, streamed crypto updates, markers and price alerts.
 - [x] Stocks, ETFs and fund research with source-labelled data.

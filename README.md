@@ -25,7 +25,7 @@ This repository contains the Windows application and private website together. T
 
 | Workspace | What it does |
 | --- | --- |
-| **Holdings** | Combines physical assets, manual purchases and included connected accounts; values the portfolio in TRY, USD, GBP and EUR. Missing costs groups the lots without a known cost by reason, with what they are worth and the next step for each. |
+| **Holdings** | Combines physical assets, manual purchases and included connected accounts; values the portfolio in TRY, USD, GBP and EUR. Missing costs groups the lots without a known cost by reason, with what they are worth and the next step for each. A balance that differs from its imported history shows both figures and which records are likely missing. |
 | **Purchase history** | Shows dated lots, known costs, purchase and conversion evidence, fees and sale estimates. Supported transfers preserve cost provenance when matching evidence exists, and Transfer review explains why a deposit or withdrawal was not linked. Missing history stays explicitly incomplete. |
 | **Performance** | Daily portfolio and asset logs, fee and tax records, and favourites that include held assets. Tracking starts from available evidence; it does not invent a complete historical portfolio. |
 | **HardEarner Research** | A dedicated window with a market overview, rankings, dominance, TVL, heatmap, news and screeners. Personal charts retain streamed crypto candles, four metals, exact trade popups, drawings, notes and alerts. |
@@ -146,7 +146,7 @@ node desktop/node_modules/playwright/cli.js install chromium webkit
 npm run test:web-ui
 ```
 
-- **315 unit/integration tests** across the shared desktop core and web services.
+- **319 unit/integration tests** across the shared desktop core and web services.
 - **Twenty-four web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates, transfer review, the missing costs review, the Purchases tab, the Performance tab and Stocks & funds in all six languages and text contrast in both themes.
 - Responsive checks cover **11 portfolio routes and seven Research sections at four widths**, from phone to desktop.
 - Contrast checks hold every visible text to **WCAG AA in the dark and light themes** on the 11 portfolio routes at desktop and phone widths, on the Holdings tabs, panels and editors, the lock screen, the password reset view and the vault panels, and in the research window on its seven sections at desktop and phone widths, the Research Lab tools with the order-book heatmap's canvas labels, a live chart with a drawing, the market data panels, forms, dialogs and hover colours.
