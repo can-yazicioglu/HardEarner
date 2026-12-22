@@ -1,13 +1,14 @@
 import React,{useEffect,useState} from 'react';
 import {api,price,digits,stamp} from './shared';
 import {t as tr,label,getLocale} from './i18n';
+import {searchFor} from '../electron/search-text.cjs';
 // Errors from the desktop app process arrive with Electron's prefix, which the translations do not include.
 const clean=e=>e.message.replace(/^Error invoking remote method '[^']+': (Error: )?/,'');
 export function Performance({currency,hidden,tick}){
  const[data,setData]=useState(null),[error,setError]=useState(''),[asset,setAsset]=useState(''),[tab,setTab]=useState('days'),[query,setQuery]=useState('');
  useEffect(()=>{let live=true;api.performance?.(currency).then(d=>{if(live)setData(d)}).catch(e=>{if(live)setError(clean(e))});return()=>{live=false}},[currency,tick]);
  const money=(v,c=currency)=>hidden?'••••':price(v,c),assets=[...new Map((data?.days||[]).flatMap(d=>d.assets).map(a=>[a.key,a])).values()];
- const days=(data?.days||[]).map(d=>({...d,selected:asset?d.assets.find(a=>a.key===asset):d})),fees=(data?.fees||[]).filter(f=>[f.asset,f.source,f.kind,tr(f.kind)].join(' ').toLowerCase().includes(query.toLowerCase()));
+ const days=(data?.days||[]).map(d=>({...d,selected:asset?d.assets.find(a=>a.key===asset):d})),found=searchFor(query),fees=(data?.fees||[]).filter(f=>found([f.asset,f.source,f.kind,tr(f.kind)]));
  return <section className="panel performance-panel"><div className="panel-heading"><div><h2>{tr('Daily performance')}</h2><p>{tr('Profit and loss after money flows. Deposits are not investment gains.')}</p></div><div className="tabs"><button className={tab==='days'?'selected':''} onClick={()=>setTab('days')}>{tr('Daily log')}</button><button className={tab==='fees'?'selected':''} onClick={()=>setTab('fees')}>{tr('Fees & taxes')}</button></div></div>
  {(error||data?.error)&&<p role="alert" className="inset-note down">{tr(error||data.error)}</p>}
  {tab==='days'?<><div className="research-controls"><label>{tr('Show performance for')}<select aria-label={tr('Performance asset')} value={asset} onChange={e=>setAsset(e.target.value)}><option value="">{tr('Whole portfolio')}</option>{assets.map(a=><option key={a.key} value={a.key}>{tr(a.name)} · {a.asset}</option>)}</select></label><small>{tr('Daily boundaries: UTC.')} {data?.startedAt&&<>{label('Tracking started')}{stamp(data.startedAt)}</>}</small></div>
