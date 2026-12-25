@@ -9,6 +9,7 @@ After `npm run build` and `npm run test:web-ui`, the source captures are in `.ar
 | `holdings.png` | `HardEarner-gallery-holdings-chromium.png` |
 | `analysis.png` | `HardEarner-web-parity-chromium-analysis.png` |
 | `investments.png` | `HardEarner-private-2.13-chromium.png` |
+| `performance.png` | `HardEarner-gallery-performance-chromium.png` |
 | `mobile.png` | `HardEarner-gallery-mobile-chromium.png` |
 | `research-lab.png` | `HardEarner-2.16-lab-dark-chromium.png` |
 | `research-light.png` | `HardEarner-2.16-lab-light-chromium.png` |

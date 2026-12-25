@@ -27,7 +27,7 @@ This repository contains the Windows application and private website together. T
 | --- | --- |
 | **Holdings** | Combines physical assets, manual purchases and included connected accounts; values the portfolio in TRY, USD, GBP and EUR. Missing costs groups the lots without a known cost by reason, with what they are worth and the next step for each. A balance that differs from its imported history shows both figures and which records are likely missing. |
 | **Purchase history** | Shows dated lots, known costs, purchase and conversion evidence, fees and sale estimates. Supported transfers preserve cost provenance when matching evidence exists, and Transfer review explains why a deposit or withdrawal was not linked. Missing history stays explicitly incomplete. |
-| **Performance** | Daily portfolio and asset logs, fee and tax records, and favourites that include held assets. Tracking starts from available evidence; it does not invent a complete historical portfolio. |
+| **Performance** | The result of a week, a month, a year or everything tracked, for the portfolio or one asset: profit or loss after money flows, time-weighted return, maximum drawdown, a chart and what each asset made. Daily portfolio and asset logs, fee and tax records, and favourites that include held assets. Tracking starts from available evidence; it does not invent a complete historical portfolio. |
 | **HardEarner Research** | A dedicated window with a market overview, rankings, dominance, TVL, heatmap, news and screeners. Personal charts retain streamed crypto candles, four metals, exact trade popups, drawings, notes and alerts. |
 | **Market intelligence** | Optional funding, open-interest, observed-liquidation, whale, BTC/ETH ETF flow and on-chain panels. Source coverage, history limits and missing access stay explicit. Personal provider keys use the encrypted vault; metric alerts have duplicate prevention and cooldowns. |
 | **Stocks, ETFs & funds** | Instrument search, watchlists, comparisons, listing metadata and source-labelled market data, plus supported read-only investment account access. |
@@ -57,6 +57,12 @@ Black by default, with optional light mode, saved dashboards, 1–8 synchronized
 ![Research data panels with synthetic funding and open interest](docs/media/insights.png)
 
 Read the [provider coverage, API access and research alert guide](docs/research-data.md). CoinGlass/Glassnode features need individual API entitlements; no paid-data integration is claimed live without one.
+
+### The result of a period
+
+![Performance tab with the profit or loss, return and chart of three months of synthetic holdings](docs/media/performance.png)
+
+Money added or taken out is neither a gain nor a loss. Assets without a price or a complete history, and a first or last day with such a gap, are left out of the result and named with the reason.
 
 ### Investments in the same workspace
 
@@ -146,8 +152,8 @@ node desktop/node_modules/playwright/cli.js install chromium webkit
 npm run test:web-ui
 ```
 
-- **326 unit/integration tests** across the shared desktop core and web services.
-- **Twenty-six web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates, transfer review, the missing costs review, the Purchases tab, the Performance tab and Stocks & funds in all six languages, search in Turkish and Spanish and text contrast in both themes.
+- **345 unit/integration tests** across the shared desktop core and web services.
+- **Twenty-eight web UI runs** across Chromium and WebKit, including vault sync, conflicting saves, recovery, investments, drawings, streamed chart updates, transfer review, the missing costs review, the Purchases tab, the Performance tab and Stocks & funds in all six languages, the result of a period in Performance against figures worked out by hand, search in Turkish and Spanish and text contrast in both themes.
 - Responsive checks cover **11 portfolio routes and seven Research sections at four widths**, from phone to desktop.
 - Contrast checks hold every visible text to **WCAG AA in the dark and light themes** on the 11 portfolio routes at desktop and phone widths, on the Holdings tabs, panels and editors, the lock screen, the password reset view and the vault panels, and in the research window on its seven sections at desktop and phone widths, the Research Lab tools with the order-book heatmap's canvas labels, a live chart with a drawing, the market data panels, forms, dialogs and hover colours.
 - Optional Windows Electron tests cover isolated profiles, restart persistence and the desktop interface: `npm run test:desktop-ui`.
