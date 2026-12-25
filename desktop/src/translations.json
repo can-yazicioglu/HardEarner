@@ -7281,11 +7281,17 @@
   },
   "Read your daily result": {
     "tr": "Günlük sonucunu oku",
+    "es": "Lee tu resultado diario",
+    "ru": "Как читать дневной результат",
+    "fr": "Lire votre résultat quotidien",
     "de": "Dein Tagesergebnis lesen"
   },
-  "Open Holdings → Performance → Daily log. Choose Whole portfolio or one asset. P/L is closing value minus opening value minus net money flows: a deposit is not a gain. Results start with the first observation after this update, use UTC day boundaries and show partial periods when the app was not running. Missing prices, incomplete history and unresolved corporate actions remain unavailable.": {
-    "tr": "Birikimler → Performans → Günlük kayıt yolunu aç. Tüm portföyü veya tek varlığı seç. Kâr/zarar, bitiş değeri eksi başlangıç değeri eksi net para hareketidir: para yatırmak kazanç değildir. Sonuçlar bu güncellemeden sonraki ilk gözlemle başlar. Gün sınırı UTC’dir; uygulama çalışmadığında kısmi dönem gösterilir. Eksik fiyat, eksik geçmiş veya uzlaştırılmamış şirket işlemi varsa sonuç bilinmiyor olarak kalır.",
-    "de": "Bestände → Performance → Tagesprotokoll öffnen. Gesamtes Portfolio oder eine Anlage wählen. Ergebnis = Endwert − Anfangswert − Netto-Geldflüsse: Einzahlungen sind kein Gewinn. Die erste Beobachtung nach diesem Update ist der Start. Tagesgrenzen sind UTC; bei Laufzeitlücken werden Teilzeiträume angezeigt. Fehlende Kurse, unvollständiger Verlauf und ungeklärte Kapitalmaßnahmen bleiben unbekannt."
+  "Open Holdings → Performance → Daily log. Choose Whole portfolio or one asset, and a period from one week to everything tracked. The result of the period comes first: profit or loss, the time-weighted return, the largest fall and what each asset made. Every day follows. P/L is closing value minus opening value minus net money flows: a deposit is not a gain. Results start with the first observation after this update, use UTC day boundaries and show partial periods when the app was not running. Assets with missing prices, incomplete history or unresolved corporate actions are left out of the result, and the reason is named.": {
+    "tr": "Varlıklar → Performans → Günlük kayıt yolunu aç. Tüm portföyü veya tek varlığı ve bir haftadan tüm takip süresine kadar bir dönem seç. Önce dönemin sonucu gelir: kâr veya zarar, zaman ağırlıklı getiri, en büyük düşüş ve her varlığın katkısı. Ardından günler sıralanır. Kâr/zarar, bitiş değeri eksi başlangıç değeri eksi net para hareketidir: para yatırmak kazanç değildir. Sonuçlar bu güncellemeden sonraki ilk gözlemle başlar. Gün sınırı UTC’dir. Uygulama çalışmadığında kısmi dönem gösterilir. Fiyatı veya geçmişi eksik olan ya da şirket işlemi uzlaştırılmamış varlıklar sonuca katılmaz ve nedeni yazılır.",
+    "es": "Abre Patrimonio → Rendimiento → Registro diario. Elige toda la cartera o un activo, y un periodo desde una semana hasta todo lo registrado. Primero aparece el resultado del periodo: ganancia o pérdida, rentabilidad ponderada por tiempo, mayor caída y lo que aportó cada activo. Después siguen todos los días. La ganancia o pérdida es el valor final menos el valor inicial menos los flujos netos de dinero: un depósito no es una ganancia. Los resultados empiezan con la primera observación después de esta actualización, usan días UTC y muestran periodos parciales cuando la aplicación no estaba abierta. Los activos sin precio, con historial incompleto o con operaciones corporativas por conciliar quedan fuera del resultado y se indica el motivo.",
+    "ru": "Откройте Активы → Доходность → Журнал по дням. Выберите весь портфель или один актив и период от одной недели до всего времени наблюдения. Сначала показан результат периода: прибыль или убыток, доходность, взвешенная по времени, наибольшая просадка и вклад каждого актива. Ниже идут все дни. Прибыль или убыток равны конечной стоимости минус начальная стоимость минус чистое движение денег: пополнение не считается прибылью. Результаты начинаются с первого наблюдения после этого обновления, границы дня заданы по UTC, а если приложение не работало, показан неполный период. Активы без цены, с неполной историей или с несверенными корпоративными действиями не входят в результат, и причина указана.",
+    "fr": "Ouvrez Patrimoine → Performance → Journal quotidien. Choisissez tout le portefeuille ou un seul actif, et une période allant d’une semaine à tout l’historique suivi. Le résultat de la période vient en premier : gain ou perte, rendement pondéré par le temps, plus forte baisse et contribution de chaque actif. Tous les jours suivent. Le gain ou la perte est la valeur finale moins la valeur initiale moins les flux nets d’argent : un dépôt n’est pas un gain. Les résultats commencent à la première observation après cette mise à jour, utilisent des jours UTC et montrent des périodes partielles quand l’application n’était pas ouverte. Les actifs sans prix, à l’historique incomplet ou avec des opérations sur titres à rapprocher ne sont pas inclus, et la raison est indiquée.",
+    "de": "Vermögen → Performance → Tagesprotokoll öffnen. Gesamtes Portfolio oder einen Vermögenswert wählen, dazu einen Zeitraum von einer Woche bis zur gesamten Aufzeichnung. Zuerst steht das Ergebnis des Zeitraums: Gewinn oder Verlust, zeitgewichtete Rendite, größter Rückgang und der Beitrag jedes Vermögenswerts. Danach folgt jeder Tag. Ergebnis = Endwert − Anfangswert − Netto-Geldflüsse: Einzahlungen sind kein Gewinn. Die erste Beobachtung nach diesem Update ist der Start. Tagesgrenzen sind UTC. War die App nicht geöffnet, werden Teilzeiträume angezeigt. Vermögenswerte ohne Kurs, mit unvollständigem Verlauf oder mit ungeklärten Kapitalmaßnahmen fehlen im Ergebnis, und der Grund wird genannt."
   },
   "Check every reported fee": {
     "tr": "Bildirilen her ücreti kontrol et",
@@ -9093,5 +9099,96 @@
     "ru": "Известная стоимость в USD",
     "fr": "Valeur connue en USD",
     "de": "Bekannter USD-Wert"
+  },
+  "All": {
+    "tr": "Tümü",
+    "es": "Todo",
+    "ru": "Всё",
+    "fr": "Tout",
+    "de": "Alles"
+  },
+  "Performance period": {
+    "tr": "Performans dönemi",
+    "es": "Periodo de rendimiento",
+    "ru": "Период доходности",
+    "fr": "Période de performance",
+    "de": "Performance-Zeitraum"
+  },
+  "Observed period": {
+    "tr": "Gözlenen dönem",
+    "es": "Periodo observado",
+    "ru": "Наблюдаемый период",
+    "fr": "Période observée",
+    "de": "Beobachteter Zeitraum"
+  },
+  "Time-weighted return": {
+    "tr": "Zaman ağırlıklı getiri",
+    "es": "Rentabilidad ponderada por tiempo",
+    "ru": "Доходность, взвешенная по времени",
+    "fr": "Rendement pondéré par le temps",
+    "de": "Zeitgewichtete Rendite"
+  },
+  "No fall between closes": {
+    "tr": "Kapanışlar arasında düşüş yok",
+    "es": "Sin caídas entre cierres",
+    "ru": "Без просадки между закрытиями",
+    "fr": "Aucune baisse entre les clôtures",
+    "de": "Kein Rückgang zwischen den Tagesendständen"
+  },
+  "Best day": {
+    "tr": "En iyi gün",
+    "es": "Mejor día",
+    "ru": "Лучший день",
+    "fr": "Meilleur jour",
+    "de": "Bester Tag"
+  },
+  "Worst day": {
+    "tr": "En kötü gün",
+    "es": "Peor día",
+    "ru": "Худший день",
+    "fr": "Pire jour",
+    "de": "Schlechtester Tag"
+  },
+  "Left out of this result": {
+    "tr": "Bu sonuca dahil olmayanlar",
+    "es": "No incluidos en este resultado",
+    "ru": "Не вошли в этот результат",
+    "fr": "Non inclus dans ce résultat",
+    "de": "Nicht in diesem Ergebnis enthalten"
+  },
+  "No result for this period": {
+    "tr": "Bu dönem için sonuç yok",
+    "es": "Sin resultado para este periodo",
+    "ru": "Нет результата за этот период",
+    "fr": "Aucun résultat pour cette période",
+    "de": "Kein Ergebnis für diesen Zeitraum"
+  },
+  "Profit / loss since the start of the period": {
+    "tr": "Dönem başından beri kâr / zarar",
+    "es": "Ganancia / pérdida desde el inicio del periodo",
+    "ru": "Прибыль / убыток с начала периода",
+    "fr": "Gain / perte depuis le début de la période",
+    "de": "Gewinn / Verlust seit Beginn des Zeitraums"
+  },
+  "You did not hold this asset in this period.": {
+    "tr": "Bu dönemde bu varlığa sahip değildin.",
+    "es": "No tenías este activo en este periodo.",
+    "ru": "В этот период у вас не было этого актива.",
+    "fr": "Vous ne déteniez pas cet actif pendant cette période.",
+    "de": "In diesem Zeitraum hattest du diesen Vermögenswert nicht."
+  },
+  "No daily result starts within this period. Choose a longer one.": {
+    "tr": "Bu dönem içinde başlayan günlük sonuç yok. Daha uzun bir dönem seç.",
+    "es": "Ningún resultado diario empieza en este periodo. Elige uno más largo.",
+    "ru": "В этом периоде не начинается ни один дневной результат. Выберите более длинный период.",
+    "fr": "Aucun résultat quotidien ne commence pendant cette période. Choisissez-en une plus longue.",
+    "de": "In diesem Zeitraum beginnt kein Tagesergebnis. Wähle einen längeren."
+  },
+  "The return links the results between closes, so money you add or take out is not a gain or a loss. Money added between two closes counts from the first of them, so after several days without a close a large deposit brings the return closer to zero. The maximum drawdown is the largest fall of this return between two closes. A close with a missing price or a late balance is skipped, and the next complete one is used. At the start or the end of the period, that day is left out instead. The return is not annualised.": {
+    "tr": "Getiri kapanışlar arasındaki sonuçları birbirine bağlar, bu yüzden eklediğin veya çektiğin para kazanç ya da kayıp sayılmaz. İki kapanış arasında eklenen para ilk kapanıştan itibaren hesaba katılır. Bu yüzden kapanış olmayan birkaç günün ardından büyük bir para girişi getiriyi sıfıra yaklaştırır. En büyük düşüş, bu getirinin iki kapanış arasındaki en büyük kaybıdır. Fiyatı eksik veya bakiyesi gecikmiş bir kapanış atlanır ve sonraki eksiksiz kapanış kullanılır. Dönemin başında veya sonunda ise o gün hesaba katılmaz. Getiri yıllıklandırılmaz.",
+    "es": "La rentabilidad enlaza los resultados entre cierres, así que el dinero que añades o retiras no cuenta como ganancia ni como pérdida. El dinero añadido entre dos cierres cuenta desde el primero de ellos, así que tras varios días sin cierre un depósito grande acerca la rentabilidad a cero. La caída máxima es el mayor descenso de esta rentabilidad entre dos cierres. Un cierre sin precio o con un saldo atrasado se omite y se usa el siguiente completo. Al principio o al final del periodo, en cambio, ese día queda fuera. La rentabilidad no está anualizada.",
+    "ru": "Доходность связывает результаты между закрытиями, поэтому внесённые или выведенные деньги не считаются прибылью или убытком. Деньги, внесённые между двумя закрытиями, учитываются с первого из них, поэтому после нескольких дней без закрытия крупное пополнение приближает доходность к нулю. Максимальная просадка показывает наибольшее падение этой доходности между двумя закрытиями. Закрытие без цены или с запоздавшим балансом пропускается, и берётся следующее полное. В начале или в конце периода такой день не учитывается. Доходность не приведена к годовой.",
+    "fr": "Le rendement relie les résultats entre les clôtures, donc l’argent que vous ajoutez ou retirez n’est ni un gain ni une perte. L’argent ajouté entre deux clôtures compte dès la première. Après plusieurs jours sans clôture, un dépôt important rapproche donc le rendement de zéro. La baisse maximale est la plus forte chute de ce rendement entre deux clôtures. Une clôture sans prix ou avec un solde en retard est ignorée, et la suivante complète est utilisée. Au début ou à la fin de la période, ce jour n’est pas compté. Le rendement n’est pas annualisé.",
+    "de": "Die Rendite verkettet die Ergebnisse zwischen den Tagesendständen. Geld, das du einzahlst oder abhebst, ist deshalb weder Gewinn noch Verlust. Geld, das zwischen zwei Tagesendständen hinzukommt, zählt ab dem ersten davon. Nach mehreren Tagen ohne Tagesendstand rückt eine große Einzahlung die Rendite deshalb näher an null. Der maximale Rückgang ist der größte Rückgang dieser Rendite zwischen zwei Tagesendständen. Ein Tagesendstand ohne Kurs oder mit verspätetem Bestand wird übersprungen, und der nächste vollständige wird verwendet. Am Anfang oder Ende des Zeitraums wird dieser Tag stattdessen weggelassen. Die Rendite ist nicht annualisiert."
   }
 }

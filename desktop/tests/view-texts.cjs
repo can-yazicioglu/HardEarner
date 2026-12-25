@@ -12,8 +12,8 @@ function walk(node,visit,parents=[]){
  }
 }
 // Reads a file and gives the texts an expression in it can be: a string, a branch of ?:, either side of || and ??,
-// an item of a list the expression is mapped from, or a value of a constant object. Any other expression is listed
-// in values, so a test can check where its texts come from.
+// an item of a list the expression is mapped from, a constant, or a value of a constant object. Any other expression
+// is listed in values, so a test can check where its texts come from.
 function scanner(folder,file){
  const code=read(folder,file),ast=parse(code,{sourceType:folder==='src'?'module':'script',plugins:folder==='src'?['jsx']:[]});
  const constants=new Map(),values=new Set(),source=node=>code.slice(node.start,node.end);
@@ -28,7 +28,8 @@ function scanner(folder,file){
     const object=constants.get(items.arguments[0].name);
     if(object?.type==='ObjectExpression')items={type:'ArrayExpression',elements:object.properties.map(p=>({type:'ArrayExpression',elements:[{type:'StringLiteral',value:p.key.name??p.key.value},p.value]}))};
    }
-   if(items.type!=='ArrayExpression')continue;
+   // A list copied from a variable, as in [...reasons], holds nothing written here.
+   if(items.type!=='ArrayExpression'||items.elements.every(item=>item?.type==='SpreadElement'))continue;
    if(parameter?.type==='Identifier'&&parameter.name===name)return items.elements;
    const index=parameter?.type==='ArrayPattern'?parameter.elements.findIndex(e=>e?.type==='Identifier'&&e.name===name):-1;
    if(index>=0)return items.elements.map(item=>{if(item.type!=='ArrayExpression')throw Error('A '+file+' list item this scan cannot read: '+source(item));return item.elements[index];});
@@ -40,7 +41,10 @@ function scanner(folder,file){
   if(node.type==='TemplateLiteral'&&!node.expressions.length)return[node.quasis[0].value.cooked];
   if(node.type==='ConditionalExpression')return[...options(node.consequent,parents),...options(node.alternate,parents)];
   if(node.type==='LogicalExpression'&&node.operator!=='&&')return[...options(node.left,parents),...options(node.right,parents)];
-  if(node.type==='Identifier'){const items=mapped(node.name,parents);if(items)return items.flatMap(item=>options(item,parents));}
+  if(node.type==='Identifier'){
+   const items=mapped(node.name,parents);if(items)return items.flatMap(item=>options(item,parents));
+   const constant=constants.get(node.name);if(constant?.type==='StringLiteral')return[constant.value];
+  }
   if(node.type==='MemberExpression'&&node.computed&&node.object.type==='Identifier'&&constants.get(node.object.name)?.type==='ObjectExpression')
    return constants.get(node.object.name).properties.flatMap(p=>options(p.value,parents));
   values.add(source(node));return[];
@@ -65,14 +69,14 @@ function viewTexts(file){
 // Values lists any other expression, by file.
 function moduleTexts(){
  const texts=new Set(),values=new Set();
- for(const file of ['performance.cjs','securities.cjs','securities-domain.cjs']){
+ for(const file of ['performance.cjs','performance-period.cjs','securities.cjs','securities-domain.cjs']){
   const scan=scanner('electron',file);
   walk(scan.ast.program,(node,parents)=>{
    const take=expression=>{for(const text of scan.options(expression,[node,...parents]))texts.add(text);};
    if(calls(node,'Error')&&node.arguments[0]&&!replaced(parents))take(node.arguments[0]);
    if(node.type==='AssignmentExpression'&&node.left.type==='Identifier'&&node.left.name==='error')take(node.right);
    // A note list spread into another (push(...r.issues)) holds notes this scan finds where they are added.
-   if(node.type==='CallExpression'&&node.callee.type==='MemberExpression'&&node.callee.property.name==='push'&&scan.source(node.callee.object).endsWith('issues')&&node.arguments[0].type!=='SpreadElement')take(node.arguments[0]);
+   if(node.type==='CallExpression'&&node.callee.type==='MemberExpression'&&['push','add'].includes(node.callee.property.name)&&scan.source(node.callee.object).endsWith('issues')&&node.arguments[0].type!=='SpreadElement')take(node.arguments[0]);
    if(node.type==='ObjectProperty'&&!node.computed&&node.key.name==='kind'&&parents.some(p=>p.type==='FunctionDeclaration'&&p.id.name==='feeLedger'))take(node.value);
    if(node.type==='CallExpression'&&node.callee.type==='MemberExpression'&&node.callee.property.name==='includes'&&node.callee.object.type==='ArrayExpression'&&node.arguments[0]&&scan.source(node.arguments[0])==='v.distribution')node.callee.object.elements.forEach(take);
   });

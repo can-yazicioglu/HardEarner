@@ -4,7 +4,7 @@
 // large text. The vault is synthetic, restored from an encrypted test backup. No provider is contacted: account calls
 // are refused, market and research data are fixtures and every other host is blocked.
 const {chromium,webkit}=require('../../desktop/node_modules/playwright'),assert=require('node:assert/strict');
-const {version}=require('../../desktop/package.json');
+const {version}=require('../../desktop/package.json'),performanceCore=require('../../desktop/electron/performance.cjs');
 const URL='http://127.0.0.1:8794',password='Contrast fixture password';
 const H=3600000;
 // Self Analysis opens the research window in a new tab, which researchWindow() checks.
@@ -32,6 +32,12 @@ function fixtures(now){
  const binance=account('fixture-binance','binance','Binance',[['BTC',.03],['USDT',.5]],{events:[{id:'binance:trade:1',base:'BTC',quote:'USD',quantity:.02,paid:1000,time:start+H,source:'Spot',side:'BUY',fee:0,feeAsset:'USD'}]});
  const binancetr=account('fixture-binancetr','binancetr','Binance TR',[['LINK',10]],{complete:false});
  return [kraken,binance,binancetr];
+}
+// Daily closes for the result of a period: Bitcoin rose, apart from one day, and the other coins fell.
+function dailyCloses(connections,now){
+ const held=[...holdings,...connections.flatMap(c=>c.balances.map(b=>({...b,id:c.id+b.asset,connected:true,connectionId:c.id,sourceLabel:c.label})))];
+ const prices=days=>Object.fromEntries(Object.entries(market.crypto).map(([asset,{usd}])=>[asset,{usd:usd*(asset==='USDT'?1:asset==='BTC'?(days===4?.9:1-days/100):1+days/100)}]));
+ return [9,8,7,6,5,4,3,2,1].map(days=>performanceCore.observation(held,{...market,crypto:prices(days)},now-days*24*H,connections.map(c=>c.id))).reduce(performanceCore.record,performanceCore.empty());
 }
 function marketData(route){
  const {op,args}=route.request().postDataJSON()||{},now=Date.now(),hour=Math.floor(now/H)*3600;
@@ -126,7 +132,7 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  // Encrypt the synthetic vault in Node with the same format the browser uses, then restore it in the page.
  const {deriveKey,seal,newSalt}=await import('../client/crypto.mjs');
  const identity=await(await context.request.get(URL+'/api/session')).json(),state=(await page.evaluate(()=>hardearner.load())).state,salt=newSalt();
- const envelope=await seal({version:1,portfolio:{...state,holdings},connections:{connections:fixtures(Date.now())}},await deriveKey(password,salt),salt,identity.id);
+ const now=Date.now(),connections=fixtures(now),envelope=await seal({version:1,portfolio:{...state,holdings},connections:{connections},performance:dailyCloses(connections,now)},await deriveKey(password,salt),salt,identity.id);
  const backup={format:'hardearner-vault-backup-v1',identity:identity.id,createdAt:new Date().toISOString(),version,envelope};
  const preview=await page.evaluate(({backup,password})=>hardearner.inspectVaultBackup(backup,password),{backup,password});
  // Restoring restarts the app, which refreshes market data. Let that finish before reloading the page,
@@ -259,7 +265,14 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   for(const tab of ['Performance','Connections','Purchases','Goals','Snapshots']){
    await tabs.getByRole('button',{name:tab,exact:true}).click();
    await check(`${mode} Holdings ${tab}`);
-   if(tab==='Performance'){await page.locator('.performance-panel .tabs').getByRole('button',{name:'Fees & taxes',exact:true}).click();await check(`${mode} Holdings fees and taxes`);}
+   if(tab==='Performance'){
+    // A result with gains, losses and an asset left out, a day's assets, the chart's tooltip, and an asset without a
+    // result. With nine assets the breakdown starts closed.
+    const panel=page.locator('.performance-panel');await panel.locator('.period-assets summary').click();for(const part of ['.investment-facts .up','.investment-facts .down','.period-left-out','.period-assets .up','.period-assets .down'])await panel.locator(part).first().waitFor();
+    await panel.locator('.daily-log summary').first().click();await panel.locator('.period-chart .recharts-surface').hover();await panel.locator('.chart-tooltip').waitFor();await check(`${mode} period chart tooltip`);
+    await page.mouse.move(0,0);await page.getByLabel('Performance asset',{exact:true}).selectOption('crypto:LINK');await panel.locator('.period-result.period-left-out').waitFor();await check(`${mode} asset without a result`);
+    await panel.locator('.tabs').getByRole('button',{name:'Fees & taxes',exact:true}).click();await check(`${mode} Holdings fees and taxes`);
+   }
   }
   await tabs.getByRole('button',{name:'Assets',exact:true}).click();
   await page.getByRole('button',{name:'Cloud sync',exact:true}).click();await page.locator('.private-cloud-popover').waitFor();await check(`${mode} cloud sync panel`);
@@ -292,10 +305,12 @@ async function run(engine,name){const browser=await engine.launch({headless:true
   await page.getByRole('button',{name:'Navigation menu',exact:true}).click();
   for(const route of ROUTES){await go(route);await check(`${mode} ${route} on a phone`);}
   await go('Holdings');await page.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-'+mode+'-phone.png',fullPage:true});
+  await tabs.getByRole('button',{name:'Performance',exact:true}).click();await page.locator('.period-result .investment-facts').waitFor();await check(`${mode} Holdings Performance on a phone`);
+  await tabs.getByRole('button',{name:'Assets',exact:true}).click();
  }
  await researchWindow();
  await page.setViewportSize({width:1440,height:1000});await go('Holdings');await page.screenshot({path:'../.artifacts/screenshots/contrast-'+name+'-light.png',fullPage:true});
  assert.deepEqual(failures,[],'Text below WCAG AA contrast');assert.deepEqual(errors,[]);
- console.log(`PASS ${name}: ${checks} views meet WCAG AA text contrast in both themes: every portfolio route at desktop and phone widths, Holdings panels, tabs and editors, notices, chart tooltip, cloud sync, vault backup, the lock screen, password reset, and the research window's sections, Research Lab tools, market data panels, forms, dialogs and hover colours at desktop and phone widths`);
+ console.log(`PASS ${name}: ${checks} views meet WCAG AA text contrast in both themes: every portfolio route at desktop and phone widths, Holdings panels, tabs and editors, the result of a period, notices, chart tooltips, cloud sync, vault backup, the lock screen, password reset, and the research window's sections, Research Lab tools, market data panels, forms, dialogs and hover colours at desktop and phone widths`);
 }finally{await browser.close()}}
 (async()=>{if(process.env.TEST_ENGINE!=='webkit')await run(chromium,'chromium');if(process.env.TEST_ENGINE!=='chromium')await run(webkit,'webkit')})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,17 @@
+/* The result of a period in the Performance tab. Theme colours come from the shared theme variables. */
+.period-tabs,.period-tabs+small{align-self:flex-end}
+.period-tabs+small{padding-bottom:6px}
+.period-window{margin:0;padding:0 24px 18px;color:var(--muted);font-size:12px}
+.period-result .investment-facts small{color:var(--muted)}
+.period-chart{margin:0;padding:0 24px 20px}
+.period-chart figcaption{margin-bottom:8px;color:var(--text);font-size:12px;font-weight:600}
+.period-chart>div{height:230px}
+.period-left-out{margin:0 24px 22px;padding:14px 16px;background:var(--yellow-soft);border:1px solid var(--border);border-radius:9px;color:var(--muted);font-size:12px}
+.period-left-out h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--text)}
+.period-left-out p{margin:4px 0 0;line-height:1.6;overflow-wrap:anywhere}
+.period-left-out strong{color:var(--text);font-weight:500}
+.period-assets{margin-bottom:16px}
+.period-assets summary{padding:0 24px 12px;color:var(--yellow);font-size:12px;cursor:pointer}
+.period-method{margin:0;padding:0 24px 22px;color:var(--muted);font-size:11px;line-height:1.6}
+/* Phones: two short columns of figures instead of one long list. */
+@media(max-width:520px){.period-result .investment-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.period-result .investment-facts strong{font-size:16px}}

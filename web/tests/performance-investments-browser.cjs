@@ -2,21 +2,15 @@
 // daily observations, fees, listings, quotes and issuer facts. No provider is contacted: market data, investment data
 // and account calls are fixtures.
 const {chromium,webkit}=require('../../desktop/node_modules/playwright'),assert=require('node:assert/strict');
-const translations=require('../../desktop/src/translations.json'),webCopy=require('../client/web-copy.json');
 const performanceCore=require('../../desktop/electron/performance.cjs'),{key}=require('../../desktop/electron/history-values.cjs');
 const {viewTexts,moduleTexts}=require('../../desktop/tests/view-texts.cjs');
+const {web,say,literal,labelled,englishLeft,outside,split}=require('./view-checks.cjs');
 const URL='http://127.0.0.1:8794',password='Investments fixture password',fixtureKey='FIXTURE_ONLY_MARKET_KEY_1214',H=3600000,DAY=24*H;
 // Turkish is the default. Russian has the widest labels, and Spanish, French and German the longest sentences.
 const LANGUAGES=['tr','en','es','ru','fr','de'];
-// The web app shows its own version of a few desktop texts (client/web-copy.json).
-const web=english=>webCopy.find(copy=>copy.from===english)?.to??english;
-// What a language shows for an English text. English shows the text as it is.
-const say=(language,english)=>{if(language==='en')return english;const value=translations[english]?.[language]??webCopy.find(copy=>copy.to===english)?.[language];assert(value,'No '+language+' text for: '+english);return value;};
 // Every text these views and the modules behind them can show, as the web app writes it in English.
-const ENGLISH=[...new Set([...viewTexts('performance.jsx').texts,...viewTexts('investments.jsx').texts,...moduleTexts().texts].map(text=>web(text.trim())))];
-const literal=text=>text.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-// A label before its value, as desktop/src/i18n.js writes it: French puts a no-break space before the colon.
-const labelled=(language,english)=>say(language,english)+(language==='fr'?'\u00a0: ':': ');
+const ENGLISH=[...new Set([...viewTexts('performance.jsx').texts,...viewTexts('performance-period.jsx').texts,...viewTexts('investments.jsx').texts,...moduleTexts().texts].map(text=>web(text.trim())))];
+const english=englishLeft(ENGLISH);
 const market={fx:{USD:1,TRY:45,EUR:.85,GBP:.75},crypto:{BTC:{usd:99000},SOL:{usd:149}},metals:{XAU:{usd:3110}},status:{}};
 function fixtures(now){
  const lastSync=new Date(now).toISOString(),start=Math.floor(now/DAY)*DAY-4*DAY+10*H,early=start-2*DAY;
@@ -53,32 +47,6 @@ function investmentData(route){
  return route.fulfill({json:{meta:{symbol:'AAPL',exchange:'NASDAQ',currency:'USD'},values:Array.from({length:200},(_,i)=>({datetime:new Date((day-(199-i)*86400)*1000).toISOString().slice(0,10),open:90+i/20,high:91+i/20,low:89+i/20,close:90.5+i/20+(i%7)/20,volume:1000}))}});
 }
 async function unlock(page){await page.getByLabel(/^(Kasa şifresi|Vault password)$/).fill(password);const setup=page.getByLabel(/^(Kasa şifresini tekrarla|Confirm vault password)$/);if(await setup.isVisible()){await setup.fill(password);await page.getByRole('button',{name:/^(Özel kasayı oluştur|Create private vault)$/}).click();}else await page.getByRole('button',{name:/^(Kasayı aç|Unlock vault)$/}).click();await page.locator('.private-toolbar').waitFor();}
-// Text left in English where this language has its own: an element's own text or a label, placeholder or title that
-// is a text of these views, a part of one joined with " · ", or a short text followed by a symbol, as in "Compare AAPL".
-// Longer texts are also found inside other text.
-async function english(page,language,selector){
- if(language==='en')return[];
- const texts=ENGLISH.filter(text=>say(language,text)!==text);
- return page.evaluate(({selector,texts})=>{
-  const found=new Set();
-  for(const root of document.querySelectorAll(selector))for(const element of [root,...root.querySelectorAll('*')]){
-   const own=[...element.childNodes].filter(node=>node.nodeType===3).map(node=>node.textContent).join('').trim();
-   for(const shown of [own,...['aria-label','placeholder','title'].map(name=>element.getAttribute(name))].filter(Boolean))for(const text of texts)
-    if(text.length>=10?shown.includes(text):shown===text||shown.split(' · ').includes(text)||shown.startsWith(text+' '))found.add(element.tagName.toLowerCase()+': '+shown.slice(0,90));
-  }
-  return[...found];
- },{selector,texts});
-}
-// Everything in these parts stays on a phone screen. The page hides sideways overflow at this width, so each element
-// is measured. Tables scroll inside their own boxes and are left out.
-const outside=(page,parts)=>page.evaluate(parts=>[...document.querySelectorAll(parts)].flatMap(part=>[part,...part.querySelectorAll('h2,h3,h4,p,li,label,summary,button,input,select,textarea,strong,small,span')]).filter(e=>!e.closest('.table-wrap')).filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left<-1||r.right>innerWidth+1)}).map(e=>e.tagName+'.'+e.className+': '+e.textContent.trim().slice(0,50)),parts);
-// Words the layout breaks in the middle, as a long translated word can be in a narrow column. A word may still
-// break at a hyphen or slash, and tables scroll instead of wrapping.
-const split=(page,parts)=>page.evaluate(parts=>[...document.querySelectorAll(parts)].flatMap(part=>{const words=[],walker=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);
- for(let node;node=walker.nextNode();){if(!node.parentElement.getClientRects().length||node.parentElement.closest('.table-wrap,svg'))continue;
-  for(const word of node.textContent.matchAll(/[^\s\-/]+/g)){const range=document.createRange();range.setStart(node,word.index);range.setEnd(node,word.index+word[0].length);
-   const lines=[...range.getClientRects()].filter(r=>r.width>0);if(lines.some(r=>r.top>lines[0].top+lines[0].height/2))words.push(word[0])}}
- return words}),parts);
 async function run(engine,name){const browser=await engine.launch({headless:true});let page;try{
  const context=await browser.newContext({viewport:{width:1440,height:1000},reducedMotion:'reduce'});let accountCalls=0;
  await context.addCookies([{name:'test-user',value:'investments-'+name,url:URL}]);
@@ -140,11 +108,12 @@ async function run(engine,name){const browser=await engine.launch({headless:true
  await page.reload();await unlock(page);await page.locator('.portfolio-summary').waitFor();
  for(const language of LANGUAGES){
   const s=english=>say(language,english);await page.locator('.language-select').selectOption(language);
-  // Performance: the daily log, with a partial period, a day without a result and the notes on its assets.
+  // Performance: the daily log, with a partial period, a day of which only a part is known and the notes on its assets.
+  // performance-period-browser.cjs checks the result of a period above it.
   await openPerformance(s);
-  assert.deepEqual(await panel.locator('thead th').allTextContents(),['Day / observation window','Opening value','Closing value','Net money flows','Profit / loss','Details'].map(s));
+  const log=panel.locator('.daily-log');assert.deepEqual(await log.locator('thead th').allTextContents(),['Day / observation window','Opening value','Closing value','Net money flows','Profit / loss','Details'].map(s));
   assert.match(await panel.locator('.research-controls small').textContent(),new RegExp('^'+literal(s('Daily boundaries: UTC.'))+' '+literal(labelled(language,'Tracking started'))+'\\S'),language);
-  const day=date=>panel.locator('tbody tr').filter({has:page.locator('strong').getByText(date,{exact:true})});
+  const day=date=>log.locator('tbody tr').filter({has:page.locator('strong').getByText(date,{exact:true})});
   assert.doesNotMatch(await day(fixture.days[0]).locator('td').first().locator('small').textContent(),new RegExp(literal(s('Partial period'))));
   assert.match(await day(fixture.days[1]).locator('td').first().locator('small').textContent(),new RegExp(' · '+literal(s('Partial period'))+'$'),language);
   const later=day(fixture.days[1]);await later.locator('td').nth(4).getByText(s('Incomplete evidence'),{exact:true}).waitFor();

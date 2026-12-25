@@ -2,6 +2,7 @@
 const {unitUSD}=require('./domain.cjs');
 const {flow,fees}=require('./transaction-ledger.cjs');
 const {usdPrice,matchTransfers}=require('./portfolio-ledger.cjs');
+const {dayResult,gain}=require('./performance-period.cjs');
 const DAY=86400000,REPORTS=['USD','TRY','GBP','EUR'];
 const assetKey=h=>['stock','etf','fund'].includes(h.type)?`${h.type}:${h.securityId||h.asset}`:`${h.type}:${h.asset}`;
 const sourceKey=h=>h.connectionId||'manual:'+h.id;
@@ -50,34 +51,62 @@ function feeLedger(connections){
 function interval(start,end,connections,adjustments,currency='USD'){
  const rows={},changedSources=new Set(),startSources=new Set(start.accountIds),endSources=new Set(end.accountIds);
  for(const s of new Set([...startSources,...endSources]))if(startSources.has(s)!==endSources.has(s))changedSources.add(s);
- const ensure=(key,meta={})=>rows[key]||(rows[key]={key,...meta,flow:0,quantityFlow:0,issues:[]});
- const add=(key,qty,usd,rate,meta={})=>{const r=ensure(key,meta);r.quantityFlow+=qty;if(usd==null||usd!==0&&rate==null)r.issues.push('Missing historical flow price');else r.flow+=usd*(rate||1)};
- const within=t=>t>start.time&&t<=end.time;
- for(const a of adjustments.filter(a=>within(a.time)))add(a.key,a.quantity,a.usd,a.fx?.[currency]);
- const active=connections.filter(c=>!c.sandbox&&!changedSources.has(c.id)&&(startSources.has(c.id)||endSources.has(c.id))),links=matchTransfers(active),byId=new Map(active.map(c=>[c.id,c]));
+ // A tracking adjustment knows only the key of what it changed, a record also its name.
+ const ensure=(key,meta)=>Object.assign(rows[key]||(rows[key]={key,flow:0,quantityFlow:0,received:0,spent:0,issues:[]}),meta);
+ const change=(key,quantity,meta)=>{const r=ensure(key,meta);r.quantityFlow+=quantity;if(quantity>0)r.received+=quantity;else r.spent-=quantity};
+ // Money that moved from one asset to another, or into or out of the portfolio, which null stands for.
+ // Without a price neither side has a result of its own. The two sides of a transfer share its key.
+ const moves=[],pay=(time,from,to,usd,rate,transfer)=>{
+  const value=usd==null||usd!==0&&rate==null?null:usd*(rate||1);
+  for(const[key,sign]of[[from,-1],[to,1]])if(key){if(value==null)rows[key].issues.push('Missing historical flow price');else rows[key].flow+=sign*value}
+  if(value!==0)moves.push({time,from,to,value,transfer});
+ };
+ const within=t=>t>start.time&&t<=end.time,tracking=adjustments.filter(a=>within(a.time)),switched=new Map();
+ for(const a of tracking){
+  // Something added before its price was known counts from the price at the close, and something removed until the
+  // one at the close before. Neither is a trade, so no money was made or lost in between.
+  const known=a.usd!=null&&a.fx?.[currency]>0,close=end.entries[a.key]?end:start,unit=close.entries[a.key]?.unitUSD,usd=known?a.usd:unit==null?null:a.quantity*unit,out=a.quantity<0;
+  ensure(a.key).quantityFlow+=a.quantity;pay(a.time,out?a.key:null,out?null:a.key,usd==null?null:Math.abs(usd),(known?a:close).fx?.[currency]);
+  const id=a.key.split('|')[0];switched.set(id,(switched.get(id)||new Set()).add(a.time));
+ }
+ // The records of an account count from the observation that added it until the one that left it out, as its balance
+ // did. An account that was empty at that moment left no trace of it, and then all its records count.
+ const tracked=(id,time)=>{const times=[...(switched.get(id)||[])],after=n=>startSources.has(id)!==(n%2===1);return after(times.length)!==endSources.has(id)||after(times.filter(t=>t<time).length)};
+ const active=connections.filter(c=>!c.sandbox&&(startSources.has(c.id)||endSources.has(c.id))),links=matchTransfers(active),byId=new Map(active.map(c=>[c.id,c]));
+ const sent=new Map([...links.values()].map(l=>[l.from.key,l]));
  for(const c of active){
   const kind=a=>c.balances?.find(b=>b.asset===a)?.type||c.history?.events?.find(e=>e.base===a&&e.assetType)?.assetType||(['USD','TRY','GBP','EUR','CHF','CAD','AUD','JPY'].includes(a)?'cash':'crypto');
   const key=a=>c.id+'|'+kind(a)+':'+a;
   const meta=a=>({assetKey:kind(a)+':'+a,asset:a,name:a,type:kind(a),label:c.label});
-  for(const e of c.history?.events||[]){if(!within(e.time))continue;const f=flow(e),p=usdPrice(c,e.quote,e.time),v=p==null?null:e.paid*p,rate=historicalRate(c,currency,e.time);
+  for(const e of c.history?.events||[]){if(!within(e.time)||!tracked(c.id,e.time))continue;const f=flow(e),p=usdPrice(c,e.quote,e.time),v=p==null?null:e.paid*p,rate=historicalRate(c,currency,e.time);
    // Equal opposite gross trade flows cancel at portfolio level. Fees reduce NAV.
-   add(key(f.outgoing),-f.debit,v==null?null:-v,rate,meta(f.outgoing));add(key(f.incoming),f.credit,v,rate,meta(f.incoming));
-   for(const fee of fees(e))if(fee.amount>0){if(fee.asset!==f.outgoing&&fee.asset!==f.incoming)add(key(fee.asset),-fee.amount,0,1,meta(fee.asset));if(fee.asset!==e.base){const fp=usdPrice(c,fee.asset,e.time),fv=fp==null?null:fp*fee.amount;add(key(fee.asset),0,fv==null?null:-fv,rate,meta(fee.asset));add(key(e.base),0,fv,rate,meta(e.base));}}
+   change(key(f.outgoing),-f.debit,meta(f.outgoing));change(key(f.incoming),f.credit,meta(f.incoming));pay(e.time,key(f.outgoing),key(f.incoming),v,rate);
+   for(const fee of fees(e))if(fee.amount>0){if(fee.asset!==f.outgoing&&fee.asset!==f.incoming)change(key(fee.asset),-fee.amount,meta(fee.asset));if(fee.asset!==e.base){const fp=usdPrice(c,fee.asset,e.time);pay(e.time,key(fee.asset),key(e.base),fp==null?null:fp*fee.amount,rate);}}
   }
-  for(const m of c.history?.movements||[]){if(!within(m.time))continue;const link=links.get(c.id+':'+m.id),origin=link&&byId.get(link.from.cid),time=origin?link.from.time:m.time,p=usdPrice(origin||c,m.asset,time),income=/reward|staking|interest|dividend|earn/i.test(m.source||''),principal=m.delta<0?(m.netQuantity??Math.max(0,-m.delta-(m.fee||0))):m.delta+(m.fee||0);const dividend=m.source==='Dividend'&&m.security&&m.delta>0,amount=p==null?null:m.delta*p,rate=historicalRate(origin||c,currency,time);add(key(m.asset),m.delta,dividend?amount:income?0:p==null?null:Math.sign(m.delta)*principal*p,rate,meta(m.asset));if(dividend)add(key(m.security),0,amount==null?null:-amount,rate,meta(m.security));}
+  for(const m of c.history?.movements||[]){if(!within(m.time)||!tracked(c.id,m.time))continue;const link=links.get(c.id+':'+m.id),origin=link&&tracked(link.from.cid,link.from.time)?byId.get(link.from.cid):null,time=origin?link.from.time:m.time,p=usdPrice(origin||c,m.asset,time),income=/reward|staking|interest|dividend|earn/i.test(m.source||''),principal=m.delta<0?(m.netQuantity??Math.max(0,-m.delta-(m.fee||0))):m.delta+(m.fee||0);const dividend=m.source==='Dividend'&&m.security&&m.delta>0,rate=historicalRate(origin||c,currency,time),usd=q=>p==null?null:q*p;
+   change(key(m.asset),m.delta,meta(m.asset));
+   // Income is a gain, a dividend is a gain of its security, and any other movement is money in or out.
+   if(dividend){change(key(m.security),0,meta(m.security));pay(m.time,key(m.security),key(m.asset),usd(m.delta),rate)}
+   else if(!income)pay(m.time,m.delta<0?key(m.asset):null,m.delta<0?null:key(m.asset),usd(m.delta&&principal),rate,(link||sent.get(c.id+':'+m.id))?.to.key);}
  }
  const sf=start.fx?.[currency],ef=end.fx?.[currency];
  for(const k of new Set([...Object.keys(start.entries),...Object.keys(end.entries),...Object.keys(rows)])){
   const s=start.entries[k],e=end.entries[k],meta=e||s||rows[k];if(!meta?.assetKey){delete rows[k];continue}
-  const r=ensure(k),account=byId.get(meta.source||k.split('|')[0]);if(account?.history?.complete===false)r.issues.push('Transaction history is incomplete');if(account?.history?.corporateActions?.some(a=>a.asset===meta.asset&&within(a.time)))r.issues.push('Corporate action needs reconciliation');Object.assign(r,{assetKey:meta.assetKey,asset:meta.asset,name:meta.name,type:meta.type,source:meta.label});
+  const r=ensure(k),id=meta.source||k.split('|')[0],account=changedSources.has(id)?null:byId.get(id);if(account?.history?.complete===false)r.issues.push('Transaction history is incomplete');if(account?.history?.corporateActions?.some(a=>a.asset===meta.asset&&within(a.time)))r.issues.push('Corporate action needs reconciliation');Object.assign(r,{assetKey:meta.assetKey,asset:meta.asset,name:meta.name,type:meta.type,source:meta.label});
   r.opening=s?s.valueUSD==null||!sf?null:s.valueUSD*sf:0;r.closing=e?e.valueUSD==null||!ef?null:e.valueUSD*ef:0;
-  if(!near((s?.quantity||0)+r.quantityFlow,e?.quantity||0))r.issues.push('Unexplained quantity change');
+  // A trade just before a close can reach the balance after it, so a period result needs the size of the
+  // difference and how much of it can be a record of this day that the balance does not show yet.
+  const expected=(s?.quantity||0)+r.quantityFlow,actual=e?.quantity||0,difference=actual-expected;
+  if(!near(expected,actual)){r.issues.push('Unexplained quantity change');r.unexplained={position:k,quantity:difference,recorded:Math.min(Math.abs(difference),difference<0?r.received:r.spent),scale:Math.max(Math.abs(expected),Math.abs(actual))}}
   if(r.opening==null||r.closing==null)r.issues.push('Missing valuation');
-  r.change=r.opening==null||r.closing==null?null:r.closing-r.opening;r.pnl=r.issues.length?null:r.change-r.flow;
+  r.change=r.opening==null||r.closing==null?null:r.closing-r.opening;r.pnl=r.issues.length?null:gain(r);
  }
- const assets={};for(const r of Object.values(rows)){const a=assets[r.assetKey]||(assets[r.assetKey]={key:r.assetKey,asset:r.asset,name:r.name,type:r.type,opening:0,closing:0,flow:0,pnl:0,issues:[],sources:[]});for(const f of ['opening','closing','flow','pnl'])a[f]=a[f]==null||r[f]==null?null:a[f]+r[f];a.issues.push(...r.issues);a.sources.push(r.source)}
+ const assets={};for(const r of Object.values(rows)){const a=assets[r.assetKey]||(assets[r.assetKey]={key:r.assetKey,asset:r.asset,name:r.name,type:r.type,opening:0,closing:0,flow:0,pnl:0,issues:[],sources:[]});for(const f of ['opening','closing','flow','pnl'])a[f]=a[f]==null||r[f]==null?null:a[f]+r[f];a.issues.push(...r.issues);a.sources.push(r.source);if(r.unexplained)(a.unexplained||=[]).push(r.unexplained)}
  const list=Object.values(assets).map(a=>({...a,issues:[...new Set(a.issues)],sources:[...new Set(a.sources)]})),sum=f=>list.some(a=>a[f]==null)?null:list.reduce((s,a)=>s+a[f],0);
- return{day:end.day,from:start.time,to:end.time,currency,opening:sum('opening'),closing:sum('closing'),flow:sum('flow'),pnl:sum('pnl'),assets:list,partial:start.day===end.day||end.time-start.time>DAY*1.5,firstDay:start.day===end.day};
+ // In the order they happened, because the most money at work in a period depends on it.
+ const moved=moves.flatMap(m=>{const from=m.from&&rows[m.from]?.assetKey||null,to=m.to&&rows[m.to]?.assetKey||null;return from||to?[{time:m.time,from,to,value:m.value,...(m.transfer&&{transfer:m.transfer})}]:[]}).sort((a,b)=>a.time-b.time);
+ const known=dayResult(list,moved);
+ return{day:end.day,from:start.time,to:end.time,currency,opening:sum('opening'),closing:sum('closing'),flow:sum('flow'),pnl:known.counted<list.length?null:known.pnl,known,assets:list,moves:moved,partial:start.day===end.day||end.time-start.time>DAY*1.5,firstDay:start.day===end.day};
 }
 function daily(book,connections,currency='USD'){
  if(!REPORTS.includes(currency))throw Error('Unsupported reporting currency.');if(!book?.baseline)return[];
